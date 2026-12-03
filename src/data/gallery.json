@@ -1,0 +1,618 @@
+{
+  "greyhound": [
+    {
+      "src": "/images/gallery/greyhound-1.webp",
+      "kind": "photograph",
+      "author": "Supreme Chungus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_greyhound_sights_geese.jpg",
+      "file": "A greyhound sights geese.jpg",
+      "description": "A greyhound, a hunting sighthound, instinctively fixates on small animals.",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 554296
+    },
+    {
+      "src": "/images/gallery/greyhound-2.webp",
+      "kind": "photograph",
+      "author": "Sgroey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_male_domestic_greyhound.jpg",
+      "file": "A male domestic greyhound.jpg",
+      "description": "A male domestic greyhound",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 488426
+    }
+  ],
+  "whippet": [
+    {
+      "src": "/images/gallery/whippet-1.webp",
+      "kind": "photograph",
+      "author": "Winky , Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireworks_Whippets.jpg",
+      "file": "Fireworks Whippets.jpg",
+      "description": "\"Fireworks Whippets\" at NAWRA 2008 Nationals and WWD. Roy, WA, USA.",
+      "width": 1600,
+      "height": 1036,
+      "bytes": 212406
+    },
+    {
+      "src": "/images/gallery/whippet-2.webp",
+      "kind": "photograph",
+      "author": "WhippieGamer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_whippet_in_the_forests_of_Sweden.jpg",
+      "file": "A whippet in the forests of Sweden.jpg",
+      "description": "This image was uploaded as part of Wiki Loves Earth 2020 .",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 915336
+    }
+  ],
+  "italian-greyhound": [
+    {
+      "src": "/images/gallery/italian-greyhound-1.webp",
+      "kind": "photograph",
+      "author": "Tesori di Carli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:00000_Charcik_W%C5%82oski_b%C5%82%C4%99kitny.jpg",
+      "file": "00000 Charcik Włoski błękitny.jpg",
+      "description": "[FCI-registered] Italian Greyhound bred by Tesori di Carli",
+      "width": 1600,
+      "height": 1068,
+      "bytes": 97892
+    },
+    {
+      "src": "/images/gallery/italian-greyhound-2.webp",
+      "kind": "photograph",
+      "author": "Tesori di Carli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charciki_W%C5%82oskie_-_siwy_i_czarny.jpg",
+      "file": "Charciki Włoskie - siwy i czarny.jpg",
+      "description": "Charciki Włoskie z hodowli Tesori di Carli FCI http://www.tesoridicarli.pl/",
+      "width": 1600,
+      "height": 1265,
+      "bytes": 121566
+    }
+  ],
+  "saluki": [
+    {
+      "src": "/images/gallery/saluki-1.webp",
+      "kind": "photograph",
+      "author": "Przykuta",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chart_perski_bieg_licencyjny_19.09.09_p.jpg",
+      "file": "Chart perski bieg licencyjny 19.09.09 p.jpg",
+      "description": "Arabian Hound - Saluki during the dog's racing in Bytom - Szombierki, Poland.",
+      "width": 1600,
+      "height": 964,
+      "bytes": 151244
+    },
+    {
+      "src": "/images/gallery/saluki-2.webp",
+      "kind": "photograph",
+      "author": "Rebeccakhawk",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baby_saluki.jpg",
+      "file": "Baby saluki.jpg",
+      "description": "Baby saluki",
+      "width": 1600,
+      "height": 1066,
+      "bytes": 149468
+    }
+  ],
+  "afghan-hound": [
+    {
+      "src": "/images/gallery/afghan-hound-1.webp",
+      "kind": "photograph",
+      "author": "Flickr user Esparta",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afghan_Hound_blond_portrait.jpg",
+      "file": "Afghan Hound blond portrait.jpg",
+      "description": "A portrait of an Afghan Hound.",
+      "width": 1024,
+      "height": 683,
+      "bytes": 70100
+    },
+    {
+      "src": "/images/gallery/afghan-hound-2.webp",
+      "kind": "photograph",
+      "author": "Reba Spike",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afghan_Hound_(46041201775).jpg",
+      "file": "Afghan Hound (46041201775).jpg",
+      "description": "A Champion Afghan hound poses in wind",
+      "width": 1105,
+      "height": 1600,
+      "bytes": 143206
+    }
+  ],
+  "borzoi": [
+    {
+      "src": "/images/gallery/borzoi-1.webp",
+      "kind": "photograph",
+      "author": "Daniela Wille",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0C2A9965.jpg",
+      "file": "0C2A9965.jpg",
+      "description": "Barsois beim Spiel",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 165034
+    },
+    {
+      "src": "/images/gallery/borzoi-2.webp",
+      "kind": "photograph",
+      "author": "Cheshire Chan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_and_white_borzoi.jpg",
+      "file": "Black and white borzoi.jpg",
+      "description": "Black and white",
+      "width": 800,
+      "height": 532,
+      "bytes": 78700
+    }
+  ],
+  "irish-wolfhound": [
+    {
+      "src": "/images/gallery/irish-wolfhound-1.webp",
+      "kind": "photograph",
+      "author": "Irishwolfhound",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coursing_irish_wolfhounds.jpg",
+      "file": "Coursing irish wolfhounds.jpg",
+      "description": "Zwei Irish Wolfhounds beim Coursing",
+      "width": 560,
+      "height": 316,
+      "bytes": 10024
+    },
+    {
+      "src": "/images/gallery/irish-wolfhound-2.webp",
+      "kind": "photograph",
+      "author": "Tim Felce (Airwolfhound)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuthbert_%26_Ceileidh_(2424792099).jpg",
+      "file": "Cuthbert & Ceileidh (2424792099).jpg",
+      "description": "Brother and sister at rest.",
+      "width": 1024,
+      "height": 683,
+      "bytes": 169256
+    }
+  ],
+  "scottish-deerhound": [
+    {
+      "src": "/images/gallery/scottish-deerhound-1.webp",
+      "kind": "photograph",
+      "author": "Hanna Woźna - Gil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deerhound_w_biegu.jpg",
+      "file": "Deerhound w biegu.jpg",
+      "description": "Deerhound - Avalanche Ch Pl from kennel \"Festina\", Poland. The owner - Hanna Woźna - Gil",
+      "width": 640,
+      "height": 426,
+      "bytes": 42106
+    },
+    {
+      "src": "/images/gallery/scottish-deerhound-2.webp",
+      "kind": "photograph",
+      "author": "Hanna Woźna - Gil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmen_Festina%2C_Doris_Daniela_Festina.jpg",
+      "file": "Carmen Festina, Doris Daniela Festina.jpg",
+      "description": "Deerhounds - female and puppy from kennel \"Festina\", Poland. The owner - Hanna Woźna - Gil",
+      "width": 385,
+      "height": 480,
+      "bytes": 56010
+    }
+  ],
+  "azawakh": [
+    {
+      "src": "/images/gallery/azawakh-1.webp",
+      "kind": "photograph",
+      "author": "Przykuta",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azawakh_bieg_fina%C5%82owy_19.09.09_p.jpg",
+      "file": "Azawakh bieg finałowy 19.09.09 p.jpg",
+      "description": "Azawakh during the dog's racing in Bytom - Szombierki, Poland.",
+      "width": 1600,
+      "height": 1436,
+      "bytes": 183436
+    },
+    {
+      "src": "/images/gallery/azawakh-2.webp",
+      "kind": "photograph",
+      "author": "Canarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azawakh_2018.jpg",
+      "file": "Azawakh 2018.jpg",
+      "description": "Azawakh, red and white",
+      "width": 1262,
+      "height": 1381,
+      "bytes": 129890
+    }
+  ],
+  "sloughi": [
+    {
+      "src": "/images/gallery/sloughi-1.webp",
+      "kind": "photograph",
+      "author": "Britchi Mirela",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palestine%2C_Wadi_Qelt%2C_Landscape_with_the_dog_Sloughi.jpg",
+      "file": "Palestine, Wadi Qelt, Landscape with the dog Sloughi.jpg",
+      "description": "Palestine, Wadi Qelt, Landscape with the dog Sloughi;",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 602856
+    },
+    {
+      "src": "/images/gallery/sloughi-2.webp",
+      "kind": "photograph",
+      "author": "Canarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sloughi_at_show.jpg",
+      "file": "Sloughi at show.jpg",
+      "description": "A female Sloughi. Colour: fawn.",
+      "width": 587,
+      "height": 600,
+      "bytes": 44054
+    }
+  ],
+  "galgo-espanol": [
+    {
+      "src": "/images/gallery/galgo-espanol-1.webp",
+      "kind": "photograph",
+      "author": "Tux-Man",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galga_%C3%A0_poils_durs.JPG",
+      "file": "Galga à poils durs.JPG",
+      "description": "Galga (lévrier espagnol femelle) à poils durs, âge 6 ans.",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 253252
+    },
+    {
+      "src": "/images/gallery/galgo-espanol-2.webp",
+      "kind": "photograph",
+      "author": "Tux-Man",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galga_Galguitos_Galguitas.jpg",
+      "file": "Galga Galguitos Galguitas.jpg",
+      "description": "Galga (female Galgo Español) and her 4 puppies (galguitos and galguitas) aged 10 weeks.",
+      "width": 1533,
+      "height": 1116,
+      "bytes": 513346
+    }
+  ],
+  "pharaoh-hound": [
+    {
+      "src": "/images/gallery/pharaoh-hound-1.webp",
+      "kind": "photograph",
+      "author": "Jan Eduard at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klieb_tal-Fenek_hunting.jpg",
+      "file": "Klieb tal-Fenek hunting.jpg",
+      "description": "Description: Klieb-tal Fenek (Pharaoh Hounds according to FCI nomenclature), hunting for rabbits in a rubble stone wall in Malta. author (photographer): photo taken by myself in Malta, August 2000 -- Jan Eduard 18:18, 20 July 2006 (UTC)",
+      "width": 704,
+      "height": 511,
+      "bytes": 112982
+    },
+    {
+      "src": "/images/gallery/pharaoh-hound-2.webp",
+      "kind": "photograph",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malta_-_Mellieha_-_Triq_Selmun_-_Pharaoh_Hound_01_ies.jpg",
+      "file": "Malta - Mellieha - Triq Selmun - Pharaoh Hound 01 ies.jpg",
+      "description": "A Pharaoh Hound at Triq Selmun in Mellieħa , Malta",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 431584
+    }
+  ],
+  "ibizan-hound": [
+    {
+      "src": "/images/gallery/ibizan-hound-1.webp",
+      "kind": "photograph",
+      "author": "Canarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibizaduro-piebald1.jpg",
+      "file": "Ibizaduro-piebald1.jpg",
+      "description": "Ibizan Hound Rough-haired white & red male, BOB",
+      "width": 1569,
+      "height": 1600,
+      "bytes": 82884
+    },
+    {
+      "src": "/images/gallery/ibizan-hound-2.webp",
+      "kind": "photograph",
+      "author": "Canarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibizaliso-piebald1.jpg",
+      "file": "Ibizaliso-piebald1.jpg",
+      "description": "Ibizan Hound Smooth-haired red & white male",
+      "width": 1600,
+      "height": 1374,
+      "bytes": 106204
+    }
+  ],
+  "cirneco": [
+    {
+      "src": "/images/gallery/cirneco-1.webp",
+      "kind": "photograph",
+      "author": "Vignazzi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CIRNECO_DELL'ETNA%2C_FEMMINA_3_ANNI.jpg",
+      "file": "CIRNECO DELL'ETNA, FEMMINA 3 ANNI.jpg",
+      "description": "CIRNECO DELL'ETNA FEMMINA, ANDATURA",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 409760
+    },
+    {
+      "src": "/images/gallery/cirneco-2.webp",
+      "kind": "photograph",
+      "author": "AgataNYE",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agata_Cirneco_dell'Etna.jpg",
+      "file": "Agata Cirneco dell'Etna.jpg",
+      "description": "Portrait of a two years old Cirneco dell'Etna, born in Tuscany from Sicilian parents.",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 33090
+    }
+  ],
+  "magyar-agar": [
+    {
+      "src": "/images/gallery/magyar-agar-1.webp",
+      "kind": "photograph",
+      "author": "Hachieko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A9vrier_hongrois_dans_l'eau.jpg",
+      "file": "Lévrier hongrois dans l'eau.jpg",
+      "description": "Lévrier hongrois qui barbote dans une flasque d'eau par forte chaleur",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 227104
+    },
+    {
+      "src": "/images/gallery/magyar-agar-2.webp",
+      "kind": "photograph",
+      "author": "Canarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brindle_Hungarian_Greyhound.jpg",
+      "file": "Brindle Hungarian Greyhound.jpg",
+      "description": "A Hungarian Greyhound. Colour: light brindle.",
+      "width": 1600,
+      "height": 1568,
+      "bytes": 168082
+    }
+  ],
+  "chart-polski": [
+    {
+      "src": "/images/gallery/chart-polski-1.webp",
+      "kind": "photograph",
+      "author": "Przykuta",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chart_polski_bieg_fina%C5%82owy_Luk_full_seed_33%2C75_p.jpg",
+      "file": "Chart polski bieg finałowy Luk full seed 33,75 p.jpg",
+      "description": "Polish Greyhound during the dog's racing in Bytom - Szombierki, Poland.",
+      "width": 1600,
+      "height": 1208,
+      "bytes": 146386
+    },
+    {
+      "src": "/images/gallery/chart-polski-2.webp",
+      "kind": "photograph",
+      "author": "Anifotografia",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chart_Polski.jpg",
+      "file": "Chart Polski.jpg",
+      "description": "Chart Polski",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 102860
+    }
+  ],
+  "taigan": [
+    {
+      "src": "/images/gallery/taigan-1.webp",
+      "kind": "photograph",
+      "author": "Aiylchy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taigan_1.jpg",
+      "file": "Taigan 1.jpg",
+      "description": "Taigan lives in Tian Shan mountains and can accelerate up to 60 km per hour",
+      "width": 1600,
+      "height": 900,
+      "bytes": 297686
+    },
+    {
+      "src": "/images/gallery/taigan-2.webp",
+      "kind": "photograph",
+      "author": "Marcin Błaszkowski",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajgan_MB_002.jpg",
+      "file": "Tajgan MB 002.jpg",
+      "description": "Taigan in Issyk-Kul , Kyrgyzstan",
+      "width": 461,
+      "height": 433,
+      "bytes": 54620
+    }
+  ],
+  "kazakh-tazy": [
+    {
+      "src": "/images/gallery/kazakh-tazy-1.webp",
+      "kind": "photograph",
+      "author": "Marcin Błaszkowski",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chart_%C5%9Brodkowoazjatycki_Unur_1.jpg",
+      "file": "Chart środkowoazjatycki Unur 1.jpg",
+      "description": "Middleasian greyhound Tazi, male \"Unur\" from kennel \"Tulpar\", owner: Marcin Błaszkowski in Poland.",
+      "width": 500,
+      "height": 415,
+      "bytes": 54602
+    },
+    {
+      "src": "/images/gallery/kazakh-tazy-2.webp",
+      "kind": "photograph",
+      "author": "Erin Brierley",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kazakh_Tazies_compete_at_the_World_Dog_Show_2026%2C_Bologna%2C_Italy_(55331763862).jpg",
+      "file": "Kazakh Tazies compete at the World Dog Show 2026, Bologna, Italy (55331763862).jpg",
+      "description": "Kazakh Tazies compete at the World Dog Show 2026, Bologna, Italy (55331763862)",
+      "width": 1067,
+      "height": 1600,
+      "bytes": 92944
+    }
+  ],
+  "lurcher": [
+    {
+      "src": "/images/gallery/lurcher-1.webp",
+      "kind": "photograph",
+      "author": "andy carter",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_stretch.jpg",
+      "file": "Full stretch.jpg",
+      "description": "Lurcher racing",
+      "width": 1600,
+      "height": 1056,
+      "bytes": 116142
+    },
+    {
+      "src": "/images/gallery/lurcher-2.webp",
+      "kind": "photograph",
+      "author": "Marilyn Peddle",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_lurcher.jpg",
+      "file": "Brown lurcher.jpg",
+      "description": "A friendly lurcher we met at the local 3 Okefords rally. New friend!",
+      "width": 1024,
+      "height": 983,
+      "bytes": 78216
+    }
+  ],
+  "silken-windhound": [
+    {
+      "src": "/images/gallery/silken-windhound-1.webp",
+      "kind": "photograph",
+      "author": "Canarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silkenwindhoundsilken-b%26w1.jpg",
+      "file": "Silkenwindhoundsilken-b&w1.jpg",
+      "description": "Silken Windhound.",
+      "width": 1600,
+      "height": 1576,
+      "bytes": 233772
+    },
+    {
+      "src": "/images/gallery/silken-windhound-2.webp",
+      "kind": "photograph",
+      "author": "Canarian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silkenwindhoundsilken-r%26w2.jpg",
+      "file": "Silkenwindhoundsilken-r&w2.jpg",
+      "description": "Silken Windhound.",
+      "width": 1558,
+      "height": 1386,
+      "bytes": 126368
+    }
+  ],
+  "culture": [
+    {
+      "src": "/images/gallery/culture-1.webp",
+      "kind": "artwork",
+      "author": "Charles Henry Schwanfelder",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Greyhound_in_a_Landscape.jpg",
+      "file": "A Greyhound in a Landscape.jpg",
+      "description": "A Greyhound in a Landscape, painted by Charles Henry Schwanfelder.",
+      "width": 1600,
+      "height": 1249,
+      "bytes": 217660
+    },
+    {
+      "src": "/images/gallery/culture-2.webp",
+      "kind": "artwork",
+      "author": "Carl Reichert",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carl_Reichert_Persian_Greyhounds.jpg",
+      "file": "Carl Reichert Persian Greyhounds.jpg",
+      "description": "Persian Greyhounds, painted by Carl Reichert.",
+      "width": 1200,
+      "height": 916,
+      "bytes": 163000
+    }
+  ],
+  "mixes": [
+    {
+      "src": "/images/gallery/mixes-1.webp",
+      "kind": "photograph",
+      "author": "Bugsybanana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hi_Dad.jpg",
+      "file": "Hi Dad.jpg",
+      "description": "A first-cross Greyhound–Collie lurcher.",
+      "width": 720,
+      "height": 1184,
+      "bytes": 252244
+    },
+    {
+      "src": "/images/gallery/mixes-2.webp",
+      "kind": "photograph",
+      "author": "John Hurn",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brindlelurcher.jpg",
+      "file": "Brindlelurcher.jpg",
+      "description": "Lurcher \"Bran\".",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 413398
+    }
+  ]
+}

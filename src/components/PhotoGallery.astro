@@ -1,0 +1,40 @@
+---
+import { withBase } from '../lib/paths';
+import type { ImageCredit } from '../lib/types';
+
+interface Props {
+  images: ImageCredit[];
+  name: string;
+  id?: string;
+  heading?: string;
+}
+
+const { images, name, id = 'photo-gallery', heading = 'Photo gallery' } = Astro.props;
+---
+{images.length > 0 && (
+  <section id={id} class="photo-gallery">
+    <h2>{heading}</h2>
+    <div class="gallery-grid">
+      {images.map((image) => (
+        <figure>
+          <img
+            src={withBase(image.src)}
+            alt={`${name}: ${image.description}`}
+            width={image.width}
+            height={image.height}
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>
+            {image.description}
+            <span class="credit">
+              {image.kind === 'artwork' ? 'Credit' : 'Photo'}: {image.author}. License:{' '}
+              <a href={image.licenseUrl || image.sourceUrl}>{image.license}</a>.{' '}
+              <a href={image.sourceUrl}>Source</a>.
+            </span>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+)}
