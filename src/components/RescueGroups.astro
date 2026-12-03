@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/paths';
 import { rescuesFor } from '../lib/content';
 import type { Rescue } from '../lib/types';
 
@@ -41,6 +42,7 @@ function inState(rescue: Rescue, state: string) {
   <h2>Rescues</h2>
   <p>
     Organizations below were checked against their own websites on 3 December 2026. Personal volunteer phone lists are not copied here. If a country or state is missing, this edition did not verify a group there.
+    <a href={withBase(`/rescues?breed=${slug}#directory`)}>Browse the directory filtered to {name}</a>.
   </p>
   {specific.length === 0 ? (
     <p>No {name}-specific rescue was verified.</p>

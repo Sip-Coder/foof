@@ -5,7 +5,7 @@ import Figure from '../../components/Figure.astro';
 import FactBox from '../../components/FactBox.astro';
 import Gsod from '../../components/Gsod.astro';
 import RescueGroups from '../../components/RescueGroups.astro';
-import { breeds, images, labelFor } from '../../lib/content';
+import { breeds, images, labelFor, relatedBreedsFor } from '../../lib/content';
 import { captions } from '../../data/captions';
 
 export function getStaticPaths() {
@@ -18,6 +18,7 @@ if (!breed) throw new Error(`Missing breed ${slug}`);
 const image = images[breed.slug];
 const caption = captions[breed.slug];
 const alt = image?.description || `${breed.name}, a sighthound`;
+const related = relatedBreedsFor(breed);
 ---
 <Base title={breed.name} description={breed.summary}>
   <article class="wrap">
@@ -47,6 +48,7 @@ const alt = image?.description || `${breed.name}, a sighthound`;
               <li><a href={`#${section.id}`}>{section.heading}</a></li>
             ))}
             <li><a href="#facts">Details that surprise people</a></li>
+            <li><a href="#related">Related breeds</a></li>
             {breed.gsod && <li><a href="#scream">The scream of death</a></li>}
             <li><a href="#rescues">Rescues</a></li>
             <li><a href="#sources">Sources</a></li>
@@ -62,6 +64,15 @@ const alt = image?.description || `${breed.name}, a sighthound`;
           <h2>Details that surprise people</h2>
           <ul class="facts">
             {breed.facts.map((fact) => <li>{fact}</li>)}
+          </ul>
+        </section>
+        <section id="related">
+          <h2>Related breeds</h2>
+          <p>These entries share this breed's region, classification, or both.</p>
+          <ul>
+            {related.map((candidate) => (
+              <li><a href={withBase(`/breeds/${candidate.slug}`)}>{candidate.name}</a></li>
+            ))}
           </ul>
         </section>
         {breed.gsod && <Gsod />}

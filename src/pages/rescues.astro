@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/paths';
 import Base from '../layouts/Base.astro';
 import { breeds, countries, rescues, usStates } from '../lib/content';
 ---
@@ -6,7 +7,7 @@ import { breeds, countries, rescues, usStates } from '../lib/content';
   title="Rescue directory"
   description="Sighthound and breed rescue organizations verified against their own websites, filterable by breed, country, and US state."
 >
-  <div class="wrap">
+  <div class="wrap" id="directory">
     <p class="kicker">Directory · checked 3 December 2026</p>
     <h1>Rescues</h1>
     <p class="lede">
@@ -36,6 +37,7 @@ import { breeds, countries, rescues, usStates } from '../lib/content';
     <div id="rescue-list">
       {rescues.map((rescue) => (
         <article
+          id={`rescue-${rescue.id}`}
           class="rescue-card"
           data-rescue
           data-breeds={rescue.breeds.join(' ')}
@@ -45,6 +47,16 @@ import { breeds, countries, rescues, usStates } from '../lib/content';
         >
           <h2><a href={rescue.url}>{rescue.name}</a></h2>
           <p>{rescue.summary}</p>
+          {rescue.breeds.length > 0 && (
+            <p>
+              Breeds: {rescue.breeds.map((slug, index) => {
+                const matched = breeds.find((breed) => breed.slug === slug);
+                return matched && (
+                  <><a href={withBase(`/breeds/${matched.slug}`)}>{matched.name}</a>{index < rescue.breeds.length - 1 ? ', ' : ''}</>
+                );
+              })}
+            </p>
+          )}
           <p class="credit">
             {rescue.country}{rescue.states.length ? ` · ${rescue.states.join(', ')}` : ''} · {rescue.area} · Verified {rescue.lastVerified}
           </p>
@@ -61,6 +73,11 @@ import { breeds, countries, rescues, usStates } from '../lib/content';
   const state = document.querySelector<HTMLSelectElement>('#state');
   const count = document.querySelector('#rescue-count');
   const empty = document.querySelector<HTMLElement>('#rescue-empty');
+
+  const requestedBreed = new URLSearchParams(window.location.search).get('breed');
+  if (breed && requestedBreed && [...breed.options].some((option) => option.value === requestedBreed)) {
+    breed.value = requestedBreed;
+  }
 
   function apply() {
     let shown = 0;
