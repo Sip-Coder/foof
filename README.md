@@ -16,6 +16,7 @@ npm run build       # static site in dist/ (defaults to the /foof project site)
 npm run preview     # serve dist/
 npm run check:images
 BASE=/foof npm run check:base
+BASE=/foof npm run check:links
 ```
 
 `SITE` and `BASE` configure the build. Defaults are `https://sip-coder.github.io` and `/foof`, which is what GitHub Pages serves. Local preview is then `http://127.0.0.1:4321/foof/`.
@@ -27,8 +28,9 @@ BASE=/foof npm run check:base
 - Culture: Egypt, the desert and the hawk, Arrian, medieval greyhounds, Ireland, Britain, the Russian hunt, Central Asia, Iberia, modern tracks
 - Lurchers, longdogs, staghounds, and the modern feathered breeds
 - Rescue directory, filterable by breed, country, and US state, fed by `src/data/rescues.json`
+- Related-breed links and breed-specific/general rescue cross-links on every breed page
 
-Photographs are files in `public/images/breeds/`, downloaded from Wikimedia Commons. Each figure shows the author, license, and a link to the file page. A breed with no acceptable license has an explicit empty frame instead of a guessed URL.
+All 49 entries have a lead image. Verified Wikimedia Commons photographs and historical artwork are stored in `public/images/breeds/`; Mahratta Greyhound, Levriero Sardo, Old Croatian Sighthound, and Patagonian Greyhound use four clearly labeled original illustrations in `public/images/illustrations/`. Selected breeds also have licensed galleries in `public/images/gallery/`, and `/photo-credits` lists every author, license, and source. Run `npm run check:images` after image changes and `BASE=/foof npm run check:links -- dist` after building.
 
 ## Greyhound scream
 
