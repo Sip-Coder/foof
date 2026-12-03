@@ -8,6 +8,9 @@
     "file": "GraceTheGreyhound.jpg",
     "description": "This is a photograph of a 4 year old, female greyhound named Grace.",
     "wikipediaTitle": "Greyhound",
+    "kind": "photograph",
+    "width": 1024,
+    "height": 768,
     "bytes": 686872
   },
   "whippet": {
@@ -19,6 +22,9 @@
     "file": "Whippet_2018_6.jpg",
     "description": "Whippet, fawn brindle",
     "wikipediaTitle": "Whippet",
+    "kind": "photograph",
+    "width": 1504,
+    "height": 1205,
     "bytes": 351970
   },
   "italian-greyhound": {
@@ -30,6 +36,9 @@
     "file": "Italian_Greyhound_standing_gray_(cropped).jpg",
     "description": "A male Italian Greyhound.",
     "wikipediaTitle": "Italian Greyhound",
+    "kind": "photograph",
+    "width": 1744,
+    "height": 2322,
     "bytes": 2555159
   },
   "saluki": {
@@ -41,6 +50,9 @@
     "file": "Red_Smooth_Saluki.jpg",
     "description": "Five year old red smooth saluki male.",
     "wikipediaTitle": "Saluki",
+    "kind": "photograph",
+    "width": 2266,
+    "height": 1843,
     "bytes": 460040
   },
   "afghan-hound": {
@@ -52,6 +64,9 @@
     "file": "Afghan_dog_-_cropped.jpg",
     "description": "A cream Afghan Hound. Cropped from File:Afghan dog.jpg",
     "wikipediaTitle": "Afghan Hound",
+    "kind": "photograph",
+    "width": 397,
+    "height": 350,
     "bytes": 26927
   },
   "borzoi": {
@@ -63,6 +78,9 @@
     "file": "Chart_rosyjski_borzoj_rybnik-kamien_pl.jpg",
     "description": "Barzoï during show of dogs in Rybnik - Kamień, Poland",
     "wikipediaTitle": "Borzoi",
+    "kind": "photograph",
+    "width": 1920,
+    "height": 1668,
     "bytes": 819535
   },
   "irish-wolfhound": {
@@ -74,6 +92,9 @@
     "file": "(2)_Irish_Wolfhound_4.jpg",
     "description": "Irish Wolfhound",
     "wikipediaTitle": "Irish Wolfhound",
+    "kind": "photograph",
+    "width": 768,
+    "height": 611,
     "bytes": 184586
   },
   "scottish-deerhound": {
@@ -85,6 +106,9 @@
     "file": "Karrie.JPG",
     "description": "Am.Int.Nord.Ch NV-01/02/03. NordV-02.SV-02, KbhV-01 Jaraluv Karaoke (Karrie)",
     "wikipediaTitle": "Scottish Deerhound",
+    "kind": "photograph",
+    "width": 1920,
+    "height": 1277,
     "bytes": 549539
   },
   "sloughi": {
@@ -96,6 +120,9 @@
     "file": "Sloughi_male.jpg",
     "description": "Sloughi male in sunset",
     "wikipediaTitle": "Sloughi",
+    "kind": "photograph",
+    "width": 600,
+    "height": 751,
     "bytes": 142770
   },
   "azawakh": {
@@ -107,6 +134,9 @@
     "file": "Bistrita_2015_(22).jpg",
     "description": "breed: Azawakh, name: Arabica Atletico for Insolens, picture taken in 2015 in Bistrita, Romania",
     "wikipediaTitle": "Azawakh",
+    "kind": "photograph",
+    "width": 1727,
+    "height": 1727,
     "bytes": 3220370
   },
   "pharaoh-hound": {
@@ -118,6 +148,9 @@
     "file": "Pies_faraona_e34.jpg",
     "description": "Pies faraona",
     "wikipediaTitle": "Pharaoh Hound",
+    "kind": "photograph",
+    "width": 1788,
+    "height": 1788,
     "bytes": 684623
   },
   "ibizan-hound": {
@@ -129,6 +162,9 @@
     "file": "Podenco_z_ibizy_645.jpg",
     "description": "Ibizan Hound",
     "wikipediaTitle": "Ibizan Hound",
+    "kind": "photograph",
+    "width": 800,
+    "height": 712,
     "bytes": 303204
   },
   "cirneco": {
@@ -140,6 +176,9 @@
     "file": "Cirneco_dell_Etna_611.jpg",
     "description": "Cirneco_dell_Etna",
     "wikipediaTitle": "Cirneco dell'Etna",
+    "kind": "photograph",
+    "width": 850,
+    "height": 808,
     "bytes": 380379
   },
   "galgo-espanol": {
@@ -151,6 +190,9 @@
     "file": "Galgo_espagnol_006_(lightened).jpg",
     "description": "Spanish Galgo (female), 2 years.",
     "wikipediaTitle": "Galgo Español",
+    "kind": "photograph",
+    "width": 1412,
+    "height": 1532,
     "bytes": 825637
   },
   "magyar-agar": {
@@ -162,6 +204,9 @@
     "file": "Magyar_agár_male.jpg",
     "description": "Multiple show winner male Magyar agár",
     "wikipediaTitle": "Magyar Agár",
+    "kind": "photograph",
+    "width": 480,
+    "height": 326,
     "bytes": 83059
   },
   "chart-polski": {
@@ -173,6 +218,9 @@
     "file": "Chart_polski_200_LM.jpg",
     "description": "Chart Polski XXXIII dogs show in Ustroń, Poland",
     "wikipediaTitle": "Polish Greyhound",
+    "kind": "photograph",
+    "width": 2244,
+    "height": 1479,
     "bytes": 832430
   },
   "kazakh-tazy": {
@@ -184,6 +232,9 @@
     "file": "Chart_środkowoazjatycki_Zeila.jpg",
     "description": "Middleasian greyhound Tazi, female \"Zeila\" from kennel in Estonia, owner: Marianna Reinas.",
     "wikipediaTitle": "Kazakh Tazy",
+    "kind": "photograph",
+    "width": 500,
+    "height": 470,
     "bytes": 215843
   },
   "silken-windhound": {
@@ -195,6 +246,9 @@
     "file": "Fallon_the_Silken_Windhound.jpg",
     "description": "A Silken Windhound.",
     "wikipediaTitle": "Silken Windhound",
+    "kind": "photograph",
+    "width": 2957,
+    "height": 2375,
     "bytes": 1562669
   },
   "basenji": {
@@ -206,6 +260,9 @@
     "file": "Basenji_Profile_(loosercrop).jpg",
     "description": "camminare da... basenji",
     "wikipediaTitle": "Basenji",
+    "kind": "photograph",
+    "width": 727,
+    "height": 667,
     "bytes": 159768
   },
   "lurcher": {
@@ -217,28 +274,37 @@
     "file": "Lurcher_on_Mountain.jpg",
     "description": "Long haired Lurcher",
     "wikipediaTitle": "Lurcher",
+    "kind": "photograph",
+    "width": 1920,
+    "height": 1440,
     "bytes": 1019328
   },
   "longdog": {
     "src": "/images/breeds/longdog.jpg",
     "author": "Rebeccahburns",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longdog.jpg",
     "file": "Longdog.jpg",
     "description": "A longdog: greyhound x deerhound",
     "wikipediaTitle": "Longdog",
+    "kind": "photograph",
+    "width": 500,
+    "height": 406,
     "bytes": 169645
   },
   "taigan": {
     "src": "/images/breeds/taigan.jpg",
     "author": "Jan Scotland ( Jan Eduard )",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taigan.jpg",
     "file": "Taigan.jpg",
     "description": "Taigan (Hunderasse, Ursprung Kirgisistan, keine FCI-Anerkennung), Rüde, aufgenommen in Bischkek, Kirgisistan",
     "wikipediaTitle": "Taigan",
+    "kind": "photograph",
+    "width": 1344,
+    "height": 972,
     "bytes": 1058052
   },
   "hortaya": {
@@ -248,19 +314,25 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortaya_Borzaya.jpg",
     "file": "Hortaya_Borzaya.jpg",
-    "description": "",
+    "description": "A Hortaya Borzaya standing outdoors.",
     "wikipediaTitle": "Chortai",
+    "kind": "photograph",
+    "width": 250,
+    "height": 213,
     "bytes": 22961
   },
   "rampur-greyhound": {
     "src": "/images/breeds/rampur-greyhound.jpg",
     "author": "P.Marlow at English Wikipedia",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rampurgreyhound.jpg",
     "file": "Rampurgreyhound.jpg",
     "description": "Rampur Hound (a Reza type bitch, the smaller of the three types that exists)",
     "wikipediaTitle": "Rampur Greyhound",
+    "kind": "photograph",
+    "width": 350,
+    "height": 277,
     "bytes": 30210
   },
   "mudhol-hound": {
@@ -272,17 +344,23 @@
     "file": "Mudhol_hound_dog.png",
     "description": "Mudhol hound dog",
     "wikipediaTitle": "Mudhol Hound",
+    "kind": "photograph",
+    "width": 720,
+    "height": 696,
     "bytes": 426322
   },
   "banjara-hound": {
     "src": "/images/breeds/banjara-hound.jpg",
     "author": "not specified (except those with signature on image)",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banjara_from_1915.JPG",
     "file": "Banjara_from_1915.JPG",
     "description": "This dog is indigenous to the North of India, is as hard as nails in con- stitution, somewhat rough and rugged in outlook, but a well-built, sym- metrical dog, possessed of consider- able speed. His expression should be very' keen and wicked, especially when roused. Head is long ",
     "wikipediaTitle": "Banjara Hound",
+    "kind": "photograph",
+    "width": 1212,
+    "height": 924,
     "bytes": 553473
   },
   "rajapalayam": {
@@ -294,6 +372,9 @@
     "file": "Rajapaalayam_Dog.jpg",
     "description": "Rajapaalayam, the vibrant breed of Tamil Nadu.",
     "wikipediaTitle": "Rajapalayam dog",
+    "kind": "photograph",
+    "width": 711,
+    "height": 632,
     "bytes": 373532
   },
   "kanni": {
@@ -305,6 +386,9 @@
     "file": "Kanni.jpg",
     "description": "Kanni Breed Dogs in Pannamparai",
     "wikipediaTitle": "Kanni",
+    "kind": "photograph",
+    "width": 1650,
+    "height": 1057,
     "bytes": 141172
   },
   "kaikadi": {
@@ -316,6 +400,9 @@
     "file": "Kaikadi.jpg",
     "description": "Digital drawing of a Kaikadi. This dog breed belongs to the Terrier group, but it shows some similarities with the Whippet.",
     "wikipediaTitle": "Kaikadi dog",
+    "kind": "photograph",
+    "width": 1620,
+    "height": 2160,
     "bytes": 135046
   },
   "sarail-hound": {
@@ -327,6 +414,9 @@
     "file": "Sarail_Hound_dog.jpg",
     "description": "Dogs",
     "wikipediaTitle": "Sarail Hound",
+    "kind": "photograph",
+    "width": 1920,
+    "height": 1297,
     "bytes": 272740
   },
   "portuguese-podengo": {
@@ -338,17 +428,23 @@
     "file": "Evitarocks_(cropped).jpg",
     "description": "Wirehaired Portuguese Podengo Medio at Vermilion Cliffs- Lake Powell, Arizona",
     "wikipediaTitle": "Portuguese Podengo",
+    "kind": "photograph",
+    "width": 1579,
+    "height": 1323,
     "bytes": 369618
   },
   "peruvian-inca-orchid": {
     "src": "/images/breeds/peruvian-inca-orchid.jpg",
     "author": "No machine-readable author provided. Brunobarreto~commonswiki assumed (based on copyright claims).",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PHDStandardStanding_-_Perro_Sin_Pelo_del_Perú.jpg",
     "file": "PHDStandardStanding_-_Perro_Sin_Pelo_del_Perú.jpg",
     "description": "Peruvian Hairless Dog Perro Sin Pelo del Perú Inca Hairless Dog Viringo Author : Sonja Kolijn - email : sonja@naakthonden.nl",
     "wikipediaTitle": "Peruvian Hairless Dog",
+    "kind": "photograph",
+    "width": 290,
+    "height": 240,
     "bytes": 48702
   },
   "rhodesian-ridgeback": {
@@ -360,6 +456,9 @@
     "file": "Rhodesian_ridgeback.jpg",
     "description": "Rhodesian Ridgeback.",
     "wikipediaTitle": "Rhodesian Ridgeback",
+    "kind": "photograph",
+    "width": 500,
+    "height": 332,
     "bytes": 52427
   },
   "podenco-canario": {
@@ -370,6 +469,9 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podenco_canario_hembra_(cropped).jpg",
     "file": "Podenco_canario_hembra_(cropped).jpg",
     "description": "Female Podenco Canario abandoned in the countryside (now happily adopted in Germany).",
+    "kind": "photograph",
+    "width": 1444,
+    "height": 1077,
     "bytes": 605990
   },
   "kombai": {
@@ -380,26 +482,35 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Combai_Dog.jpg",
     "file": "Combai_Dog.jpg",
     "description": "Combai Dog Breed",
+    "kind": "photograph",
+    "width": 678,
+    "height": 522,
     "bytes": 277417
   },
   "kangaroo-hound": {
     "src": "/images/breeds/kangaroo-hound.jpg",
     "author": "not specified (except those with signature on image)",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangaroo_Greyhound_from_1915.JPG",
     "file": "Kangaroo_Greyhound_from_1915.JPG",
     "description": "Kangaroo Greyhound from 1915",
+    "kind": "illustration",
+    "width": 1534,
+    "height": 878,
     "bytes": 481716
   },
   "tesem": {
     "src": "/images/breeds/tesem.png",
     "author": "Wikimedia Commons contributor",
     "license": "Public domain",
-    "licenseUrl": "",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesem_couple.png",
     "file": "Tesem_couple.png",
-    "description": "",
+    "description": "Line drawing of two prick-eared, curled-tail Tesem-type dogs known from ancient Egyptian art.",
+    "kind": "illustration",
+    "width": 400,
+    "height": 297,
     "bytes": 71523
   },
   "thai-ridgeback": {
@@ -410,6 +521,9 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thai-Ridgeback.jpg",
     "file": "Thai-Ridgeback.jpg",
     "description": "Thai-Ridgeback Taptim Siam Paitoon NEO",
+    "kind": "photograph",
+    "width": 601,
+    "height": 414,
     "bytes": 49741
   },
   "xigou": {
@@ -420,6 +534,139 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E9%9A%BB%E9%81%A0%E8%99%95%E7%9A%84%E9%BB%91%E8%89%B2%E9%99%9D%E8%A5%BF%E7%B4%B0%E7%8A%AC.jpg",
     "file": "一隻遠處的黑色陝西細犬.jpg",
     "description": "​遠處一隻正在活動的黑色陝西細犬",
+    "kind": "photograph",
+    "width": 780,
+    "height": 469,
     "bytes": 89196
+  },
+  "american-staghound": {
+    "src": "/images/breeds/american-staghound.webp",
+    "kind": "photograph",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Custer_Staghounds.jpg",
+    "file": "Custer Staghounds.jpg",
+    "description": "General Custer with documented American Staghounds in the foreground.",
+    "width": 1000,
+    "height": 838,
+    "bytes": 99140
+  },
+  "bakhmull": {
+    "src": "/images/breeds/bakhmull.webp",
+    "kind": "photograph",
+    "author": "Radobark",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christopher-el-Bark.jpg",
+    "file": "Christopher-el-Bark.jpg",
+    "description": "Use of picture granted by Mrs. Natalia Gherasiova",
+    "width": 800,
+    "height": 817,
+    "bytes": 144282
+  },
+  "chippiparai": {
+    "src": "/images/breeds/chippiparai.webp",
+    "kind": "photograph",
+    "author": "Pankajakshannair Manoj",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nipper._14_months_old_Chippiparai_dog.jpg",
+    "file": "Nipper. 14 months old Chippiparai dog.jpg",
+    "description": "Nipper. 14 months old Chippiparai dog",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 331518
+  },
+  "kritikos-lagonikos": {
+    "src": "/images/breeds/kritikos-lagonikos.webp",
+    "kind": "photograph",
+    "author": "Philbutler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_female_Kritikos_Lagonikos_Artemis.jpg",
+    "file": "The female Kritikos Lagonikos Artemis.jpg",
+    "description": "A female Cretan Hound hunting on Crete",
+    "width": 1056,
+    "height": 992,
+    "bytes": 145124
+  },
+  "mahratta-greyhound": {
+    "src": "/images/breeds/mahratta-greyhound.webp",
+    "kind": "photograph",
+    "author": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pashmi_Hound_Dog_Show_2026_Ooty_May26_A7CR_10774.jpg",
+    "file": "Pashmi Hound Dog Show 2026 Ooty May26 A7CR 10774.jpg",
+    "description": "Pashmi hound, Dog Show 2026, Govt Arts College, Ooty, The Nilgiris, Tamil Nadu, India",
+    "width": 1600,
+    "height": 1280,
+    "bytes": 357330
+  },
+  "podenco-andaluz": {
+    "src": "/images/breeds/podenco-andaluz.webp",
+    "kind": "photograph",
+    "author": "Manu199624",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podenco_andaluz.jpg",
+    "file": "Podenco andaluz.jpg",
+    "description": "Podenco andaluz carteto",
+    "width": 758,
+    "height": 1600,
+    "bytes": 246398
+  },
+  "silken-windsprite": {
+    "src": "/images/breeds/silken-windsprite.webp",
+    "kind": "photograph",
+    "author": "Canarian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windsprite-red1.jpg",
+    "file": "Windsprite-red1.jpg",
+    "description": "Silken Windsprite.",
+    "width": 1600,
+    "height": 1293,
+    "bytes": 103896
+  },
+  "levriero-sardo": {
+    "src": "/images/illustrations/levriero-sardo-illustration.webp",
+    "description": "Editorial illustration of a short-coated Sardinian sighthound in Mediterranean scrub; no verified breed photograph was available.",
+    "kind": "illustration",
+    "author": "Illustration generated for Foof",
+    "license": "Original illustration",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "file": "levriero-sardo-illustration.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 426942
+  },
+  "old-croatian-sighthound": {
+    "src": "/images/illustrations/old-croatian-sighthound-illustration.webp",
+    "description": "Cautious editorial reconstruction of a generalized historical Balkan sighthound; the extinct breed has no verified photograph or complete standard.",
+    "kind": "illustration",
+    "author": "Illustration generated for Foof",
+    "license": "Original illustration",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "file": "old-croatian-sighthound-illustration.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 372284
+  },
+  "patagonian-greyhound": {
+    "src": "/images/illustrations/patagonian-greyhound-illustration.webp",
+    "description": "Editorial illustration of a wire-coated Patagonian hunting sighthound in open steppe; no licensed verified breed photograph was found.",
+    "kind": "illustration",
+    "author": "Illustration generated for Foof",
+    "license": "Original illustration",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "file": "patagonian-greyhound-illustration.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 378738
   }
 }
