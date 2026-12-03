@@ -1,0 +1,91 @@
+---
+import { rescuesFor } from '../lib/content';
+import type { Rescue } from '../lib/types';
+
+interface Props {
+  slug: string;
+  name: string;
+}
+const { slug, name } = Astro.props;
+const { specific, general } = rescuesFor(slug);
+
+function byCountry(list: Rescue[]) {
+  const map = new Map<string, Rescue[]>();
+  for (const rescue of list) {
+    const bucket = map.get(rescue.country) ?? [];
+    bucket.push(rescue);
+    map.set(rescue.country, bucket);
+  }
+  return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+function statesIn(list: Rescue[]) {
+  const names = new Set<string>();
+  for (const rescue of list) {
+    if (rescue.states.length === 0) names.add('Nationwide');
+    for (const state of rescue.states) names.add(state);
+  }
+  return [...names].sort((a, b) => {
+    if (a === 'Nationwide') return -1;
+    if (b === 'Nationwide') return 1;
+    return a.localeCompare(b);
+  });
+}
+
+function inState(rescue: Rescue, state: string) {
+  if (state === 'Nationwide') return rescue.states.length === 0;
+  return rescue.states.includes(state);
+}
+---
+<section id="rescues">
+  <h2>Rescues</h2>
+  <p>
+    Organizations below were checked against their own websites on 3 December 2026. Personal volunteer phone lists are not copied here. If a country or state is missing, this edition did not verify a group there.
+  </p>
+  {specific.length === 0 ? (
+    <p>No {name}-specific rescue was verified.</p>
+  ) : (
+    byCountry(specific).map(([country, list]) => (
+      <div class="rescue-group">
+        <h3>{country}</h3>
+        {country === 'United States' ? (
+          statesIn(list).map((state) => (
+            <div>
+              <h4>{state}</h4>
+              {list.filter((rescue) => inState(rescue, state)).map((rescue) => (
+                <article class="rescue-card">
+                  <h4><a href={rescue.url}>{rescue.name}</a></h4>
+                  <p>{rescue.summary}</p>
+                  <p class="credit">{rescue.area} · Verified {rescue.lastVerified}</p>
+                </article>
+              ))}
+            </div>
+          ))
+        ) : (
+          list.map((rescue) => (
+            <article class="rescue-card">
+              <h4><a href={rescue.url}>{rescue.name}</a></h4>
+              <p>{rescue.summary}</p>
+              <p class="credit">{rescue.area} · Verified {rescue.lastVerified}</p>
+            </article>
+          ))
+        )}
+      </div>
+    ))
+  )}
+  {specific.length === 0 && general.length > 0 && (
+    <div class="rescue-group">
+      <h3>Broader sighthound rescues</h3>
+      <p>
+        These groups say they take sighthounds beyond a single breed. They are not specialists in the {name}, and they may be in another country.
+      </p>
+      {general.map((rescue) => (
+        <article class="rescue-card">
+          <h4><a href={rescue.url}>{rescue.name}</a></h4>
+          <p>{rescue.summary}</p>
+          <p class="credit">{rescue.country}. {rescue.area} · Verified {rescue.lastVerified}</p>
+        </article>
+      ))}
+    </div>
+  )}
+</section>

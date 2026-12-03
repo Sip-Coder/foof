@@ -1,0 +1,36 @@
+---
+import type { Breed } from '../lib/types';
+interface Props { breed: Breed }
+const { breed } = Astro.props;
+const rows = [
+  ['Origin', breed.originPlace],
+  ['Recognition', breed.recognition],
+  ['Use', breed.use],
+  ['Height / size', breed.size],
+  ['Weight', breed.weight],
+  ['Coat', breed.coat],
+  ['Lifespan', breed.lifespan],
+  ['Temperament', breed.temperament],
+];
+---
+<aside class="fact-box" aria-label="Breed facts">
+  <h2>Field card</h2>
+  <dl>
+    {rows.map(([label, value]) => (
+      <>
+        <dt>{label}</dt>
+        <dd>{value}</dd>
+      </>
+    ))}
+  </dl>
+  {breed.culture && breed.culture.length > 0 && (
+    <div class="toc">
+      <h2>In culture</h2>
+      <ul>
+        {breed.culture.map((link) => (
+          <li><a href={link.href}>{link.label}</a></li>
+        ))}
+      </ul>
+    </div>
+  )}
+</aside>

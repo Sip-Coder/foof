@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import { breeds, images, labelFor, rescues } from '../lib/content';
+
+const hero = images.greyhound;
+const featured = ['saluki', 'borzoi', 'azawakh', 'galgo-espanol', 'afghan-hound', 'whippet']
+  .map((slug) => breeds.find((breed) => breed.slug === slug))
+  .filter((breed) => breed !== undefined);
+const fullCount = breeds.filter((breed) => breed.status === 'full').length;
+---
+<Base
+  title="Foof"
+  description="Foof is an encyclopedia of sighthounds: every breed and landrace we could document, with photographs, history, and verified rescues."
+>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Tape 01 · field guide</p>
+        <h1>The dogs who hunt by sight.</h1>
+        <p class="lede">
+          Foof is a sighthound encyclopedia for foof.com. Greyhounds, desert hounds, steppe hounds, podencos, and the crosses people actually live with. Long articles where the record is solid. Short entries where it is not. No invented rescues and no borrowed photographs.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/breeds">Browse {breeds.length} breeds</a>
+          <a class="btn btn-ghost" href="/about">What makes a sighthound</a>
+        </div>
+      </div>
+      {hero && (
+        <figure class="viewfinder">
+          <img src={hero.src} alt="Grace, a female Greyhound, standing in profile on grass." />
+          <div class="scanlines" aria-hidden="true"></div>
+          <figcaption>
+            Greyhound. {hero.author}. <a href={hero.licenseUrl}>{hero.license}</a>. <a href={hero.sourceUrl}>Source</a>.
+          </figcaption>
+        </figure>
+      )}
+    </div>
+  </section>
+  <section class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Start here</p>
+        <h2>Three ways in</h2>
+      </div>
+    </div>
+    <div class="grid-3">
+      <a class="panel" href="/about#gallop">
+        <h3>The double suspension</h3>
+        <p>Why a sighthound's gallop has two moments with nothing touching the ground, and what that does and does not say about their eyes.</p>
+      </a>
+      <a class="panel" href="/culture">
+        <h3>Hounds in the record</h3>
+        <p>Egyptian paintings, Arrian's vertragus, Chaucer's Monk, a Russian wolf hunt, and the dogs who are not actually in those pictures.</p>
+      </a>
+      <a class="panel" href="/rescues">
+        <h3>{rescues.length} checked rescues</h3>
+        <p>Breed by breed, country by country, and US state where a group says which state it serves. Greyhounds are covered. Most landraces are not.</p>
+      </a>
+    </div>
+  </section>
+  <section class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker">{fullCount} long-form · {breeds.length - fullCount} short entries</p>
+        <h2>A few of the dogs</h2>
+      </div>
+      <a href="/breeds">Whole index</a>
+    </div>
+    <div class="card-grid">
+      {featured.map((breed) => {
+        const image = images[breed.slug];
+        return (
+          <article class="card">
+            <a href={`/breeds/${breed.slug}`}>
+              {image ? <img src={image.src} alt="" /> : <div class="ph">No verified photo</div>}
+              <div class="card-body">
+                <h3>{breed.name}</h3>
+                <p>{breed.originPlace}</p>
+                <div class="chips"><span class="chip">{labelFor(breed)}</span></div>
+              </div>
+            </a>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+</Base>

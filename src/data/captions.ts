@@ -1,0 +1,15 @@
+export const captions: Record<string, string> = {
+  greyhound: 'Grace, a four-year-old female Greyhound. The rose ear, deep chest, and long second thigh are the working silhouette.',
+  kanni: 'Two South Indian sighthounds in the Commons file titled Kanni.jpg. Kanni are typically black and tan, like the dog in front. Fawn dogs from the same Tamil tradition are often called Chippiparai, and the file does not label the two dogs separately.',
+  'kazakh-tazy': 'Feathered sighthound used as the lead image on the English Wikipedia article for the Tazy. The Commons file name identifies the dog as a Central Asian sighthound.',
+  'banjara-hound': 'A 1915 published photograph identified as a Banjara hound. It shows a young dog, not a present-day specimen.',
+  'kangaroo-hound': 'A 1915 illustration labeled as kangaroo greyhounds. It is a historical drawing, not a photograph of a living dog.',
+  tesem: 'A line drawing of the prick-eared, curled-tail Tesem type known from ancient Egyptian art. It is an illustration, not a photograph of a living breed.',
+  xigou: 'A distant, low-resolution photograph whose Commons file name identifies a black Shaanxi xigou, one of the Chinese "thin dog" sighthounds. Detail is limited.',
+  'portuguese-podengo': 'A wire-haired Portuguese Podengo. The breed is one standard with three sizes; this file does not state which size is shown.',
+  hortaya: 'A Hortaya Borzaya, also called Chortai or Chortaj in other transliterations. The Commons original is small, so this reproduction is soft.',
+  longdog: 'A longdog: a sighthound crossed with another sighthound, rather than with a herding dog or terrier.',
+  lurcher: 'A lurcher in open country. The outline is sighthound; the coat and head often show the non-sighthound parent.',
+  kombai: 'A Kombai. The breed is shorter and more substantial than a Greyhound and is as much a guard and catch dog as a gazehound.',
+  'thai-ridgeback': 'A Thai Ridgeback. The ridge of hair along the spine, which gives the breed its name, is not clearly visible from this side view.',
+};

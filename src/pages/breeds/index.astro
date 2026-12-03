@@ -1,0 +1,109 @@
+---
+import Base from '../../layouts/Base.astro';
+import { breeds, images, labelFor } from '../../lib/content';
+import { categoryLabel, regions } from '../../lib/types';
+
+const categories = Object.entries(categoryLabel);
+---
+<Base
+  title="Breeds"
+  description="Every sighthound, primitive hunter, landrace, and sighthound cross in the Foof encyclopedia, with filters for kind and region."
+>
+  <div class="wrap">
+    <p class="kicker">Index</p>
+    <h1>All the hounds</h1>
+    <p class="lede">
+      {breeds.length} entries. FCI Group 10 is the core. Around it are provisional breeds, landraces, primitive hunters people file with sighthounds, historical types, and the crosses. Short entries are marked and are not pretending to be finished articles.
+    </p>
+    <div class="filters">
+      <label class="meta-label" for="q">Search</label>
+      <input id="q" class="search" type="search" placeholder="Name, alias, or country" autocomplete="off" />
+      <div class="filter-row" role="group" aria-label="Kind of hound">
+        <button type="button" data-filter="category" data-value="all" aria-pressed="true">All kinds</button>
+        {categories.map(([id, label]) => (
+          <button type="button" data-filter="category" data-value={id} aria-pressed="false">{label}</button>
+        ))}
+      </div>
+      <div class="filter-row" role="group" aria-label="Region">
+        <button type="button" data-filter="region" data-value="all" aria-pressed="true">All regions</button>
+        {regions.map((region) => (
+          <button type="button" data-filter="region" data-value={region} aria-pressed="false">{region}</button>
+        ))}
+      </div>
+      <p class="count" id="breed-count" aria-live="polite"></p>
+    </div>
+    <div class="card-grid" id="breed-grid">
+      {breeds.map((breed) => {
+        const image = images[breed.slug];
+        return (
+          <article
+            class="card"
+            data-breed
+            data-name={`${breed.name} ${breed.aka.join(' ')} ${breed.originPlace}`.toLowerCase()}
+            data-category={breed.category}
+            data-regions={breed.regions.join('|')}
+          >
+            <a href={`/breeds/${breed.slug}`}>
+              {image ? (
+                <img src={image.src} alt="" />
+              ) : (
+                <div class="ph">No verified photo</div>
+              )}
+              <div class="card-body">
+                <h2>{breed.name}</h2>
+                <p>{breed.originPlace}</p>
+                <div class="chips">
+                  <span class="chip">{labelFor(breed)}</span>
+                  <span class="chip">{breed.status === 'full' ? 'Long-form' : 'Short entry'}</span>
+                </div>
+              </div>
+            </a>
+          </article>
+        );
+      })}
+    </div>
+    <p class="empty" id="breed-empty" hidden>No breeds match those filters.</p>
+  </div>
+</Base>
+<script>
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('.filter-row button')];
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-breed]')];
+  const search = document.querySelector<HTMLInputElement>('#q');
+  const count = document.querySelector('#breed-count');
+  const empty = document.querySelector<HTMLElement>('#breed-empty');
+  const state = { category: 'all', region: 'all', q: '' };
+
+  function apply() {
+    let shown = 0;
+    const query = state.q.trim().toLowerCase();
+    for (const card of cards) {
+      const categoryOk = state.category === 'all' || card.dataset.category === state.category;
+      const regions = (card.dataset.regions || '').split('|');
+      const regionOk = state.region === 'all' || regions.includes(state.region);
+      const textOk = !query || (card.dataset.name || '').includes(query);
+      const visible = categoryOk && regionOk && textOk;
+      card.hidden = !visible;
+      if (visible) shown += 1;
+    }
+    if (count) count.textContent = `${shown} of ${cards.length} shown`;
+    if (empty) empty.hidden = shown !== 0;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const kind = button.dataset.filter;
+      const value = button.dataset.value || 'all';
+      if (kind === 'category') state.category = value;
+      if (kind === 'region') state.region = value;
+      for (const peer of buttons) {
+        if (peer.dataset.filter === kind) peer.setAttribute('aria-pressed', peer === button ? 'true' : 'false');
+      }
+      apply();
+    });
+  }
+  search?.addEventListener('input', () => {
+    state.q = search.value;
+    apply();
+  });
+  apply();
+</script>

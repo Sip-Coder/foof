@@ -1,0 +1,699 @@
+[
+  {
+    "slug": "taigan",
+    "name": "Taigan",
+    "aka": ["Kyrgyz Taighany", "Kyrgyzskaya Borzaya"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["Central Asia"],
+    "originPlace": "Kyrgyzstan, Tian Shan",
+    "originNote": "A mountain sighthound of Kyrgyzstan, built for steep country and altitude rather than a flat racetrack.",
+    "recognition": "Recognized by the Russian Kynological Federation and discussed by the German kennel club. Not recognized by the FCI. Not the Kazakh Tazy.",
+    "summary": "The Taigan is the sighthound of the Kyrgyz mountains. It is a cousin of the Central Asian tazy, with more coat and a body asked to work between roughly 2,000 and 4,000 metres. FCI recognition is a stated goal of breeders and is not a current fact.",
+    "temperament": "Working accounts describe a hardy hunter, reserved with strangers, and capable of hunting alone or with a group. Pet temperament in the West is thinly documented.",
+    "size": "A large sighthound. RKF material describes a dog adapted to high mountain terrain. Quote a current RKF standard rather than a converted show rumor.",
+    "weight": "Not an FCI figure. Substantial enough for mountain game, lighter than a livestock guardian.",
+    "coat": "A thicker coat than a steppe tazy, with feathering that fits cold altitude. Color varies: white, fawn, grey, black.",
+    "lifespan": "Not established in a published multi-country survey.",
+    "use": "Hunting in the Tian Shan, including animals larger than a hare.",
+    "sections": [
+      {"id": "origin", "heading": "Mountains, not the steppe", "paragraphs": ["The Taigan belongs to Kyrgyzstan. Russian and Kyrgyz breed descriptions place it in the Tian Shan, at altitudes where a short-coated desert hound is the wrong tool. It is related, in the broad Central Asian sighthound family, to the Kazakh Tazy. Related is not the same breed. The Tazy received provisional FCI recognition in 2024. The Taigan has not.", "Some detractors have called the Taigan an Afghan-Tazy cross rather than a population of its own. Breeders and the RKF treat it as a breed. This page reports the disagreement and does not settle it from a photograph."]},
+      {"id": "status", "heading": "What is and is not true about papers", "paragraphs": ["National recognition in Kyrgyzstan and recognition by the Russian Kynological Federation are real. FCI Group 10 does not currently include the Taigan. A show catalog that prints 'FCI' next to the name is ahead of the federation. Numbers fell after the Soviet collapse, which is why the preservation talk is urgent and also why exported dogs need papers you can actually read."]}
+    ],
+    "facts": ["Not the Kazakh Tazy, and not an FCI breed as of the 2024 nomenclature.", "The coat and the altitude are the practical difference from a steppe tazy.", "The 'just an Afghan cross' claim exists and is contested. Do not repeat it as fact."],
+    "sources": [
+      {"title": "English Wikipedia, Taigan", "url": "https://en.wikipedia.org/wiki/Taigan"},
+      {"title": "FCI Kazakh Tazy entry, for the contrast", "url": "https://www.fci.be/en/nomenclature/KAZAKH-TAZY-372.html"}
+    ]
+  },
+  {
+    "slug": "hortaya",
+    "name": "Hortaya Borzaya",
+    "aka": ["Chortai", "Chortaj", "Chortaya", "Khortaya Borzaya"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["Europe", "Central Asia"],
+    "originPlace": "The steppe of southern Russia and Ukraine",
+    "originNote": "One short-haired steppe sighthound under several transliterations. This page covers Hortaya and Chortai together because they are the same Russian name, not two breeds.",
+    "recognition": "Recognized by the Russian Kynological Federation in Group 10. Not recognized by the FCI. The RKF standard's 2022 edition says the FCI has not recognized the breed.",
+    "summary": "Hortaya means short-haired, and borzaya means a swift hound. English also spells the name Chortai or Chortaj, which is how the same Russian word sounds. It is the working steppe sighthound, not the long-coated Borzoi.",
+    "temperament": "RKF and breed descriptions emphasize a calm dog at home and an immediate response to running game. They are hunting dogs, not a softened Borzoi variety.",
+    "size": "RKF descriptions put males roughly in the mid-60s to mid-70s of centimeters, females a little less, with real variation. The breed was not selected to one show centimeter.",
+    "weight": "Heavier than it looks. Working descriptions often fall between about 18 and 35 kg.",
+    "coat": "Short and close. That is the meaning of the name. A long coat is a Borzoi conversation.",
+    "lifespan": "Not well surveyed in English. Working dogs of this type are generally hardy; that is a reputation, not a study.",
+    "use": "Hare, fox, and sometimes wolf on the steppe, valued for endurance as well as speed. Hunters also mention use of scent while searching, which a pure 'eyes only' slogan leaves out.",
+    "sections": [
+      {"id": "names", "heading": "One breed, several passports", "paragraphs": ["Хортая борзая is the Russian name. Hortaya, Chortaya, Chortai, and Chortaj are attempts to write it in Latin letters. English Wikipedia has a page titled Chortai and describes a Ukrainian and Russian sighthound; German speakers often say Chortaj; the RKF standard is the Hortaya. This site uses one page so the encyclopedia does not invent a second animal. If a future breed club splits a Ukrainian population with its own stud book, the pages can split then.", "The long-haired Russian hunting sighthound is the Borzoi, FCI No. 193. The Hortaya is the short-haired hound of the southern steppe. Older English also says South Russian Steppe Hound. Treat that as another alias unless a source is clearly describing a different, documented population."]},
+      {"id": "work", "heading": "What the hunters say the dog is for", "paragraphs": ["The RKF standard calls it a hunting dog for hare, fox, and small hoofed game, sometimes wolf, and it praises a combination of speed, endurance, and a catch that does not ruin a skin. It also notes that the dogs use scent while searching. That is a useful correction to the idea that every sighthound hunts with its eyes slammed shut to every other sense. The first Soviet-era standard is dated 1951 in RKF historical notes. The breed is still rare in western Europe and was barely known in the United States before the twenty-first century."]}
+    ],
+    "facts": ["Chortai and Hortaya Borzaya are transliterations, filed here as one breed.", "Short coat. The Borzoi is the long-coated Russian hound.", "RKF yes. FCI no.", "Endurance on the steppe is the job, not a 300-metre track dash."],
+    "sources": [
+      {"title": "English Wikipedia, Chortai", "url": "https://en.wikipedia.org/wiki/Chortai"},
+      {"title": "RKF Hortaya standard notes (via the federation's published breed text)", "url": "https://help.rkf.online/ru/knowledge_base/art/1367/cat/23/hortaja-borzaja-poroda-priznana-rkf"}
+    ]
+  },
+  {
+    "slug": "rampur-greyhound",
+    "name": "Rampur Greyhound",
+    "aka": ["Rampuri", "North Indian Greyhound"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "Rampur, Uttar Pradesh, India",
+    "originNote": "A large northern Indian sighthound associated with the court of Rampur and with British-era sporting accounts.",
+    "recognition": "Not an FCI breed. Not on the NBAGR registered-dog list consulted for this edition (that list names Rajapalayam, Chippiparai, Mudhol, and Kombai among others). Treat kennel-club claims with the actual registry document.",
+    "summary": "The Rampur Greyhound is a large, strong sighthound of northern India, greyer and more substantial in old descriptions than a Mudhol. Colonial sportsmen wrote about hounds kept by the nawabs of Rampur. A modern, tightly documented population is harder to find than the name.",
+    "temperament": "Hunting accounts say bold and fast. Reliable modern temperament studies are scarce.",
+    "size": "Large. Historical descriptions put it among the bigger Indian sighthounds. Do not quote a fake standard height.",
+    "weight": "Heavier in bone than a Mudhol, in the accounts that bother to compare them.",
+    "coat": "Short. Often grey, fawn, or brindle in descriptions and in the Commons photograph filed under this name.",
+    "lifespan": "Not established.",
+    "use": "Coursing and hunting in northern India, including larger quarry than a rabbit hound is asked to take.",
+    "sections": [
+      {"id": "origin", "heading": "A court hound of northern India", "paragraphs": ["Rampur, in what is now Uttar Pradesh, was a princely state whose hunters kept greyhound-type dogs. British sporting writers described a large hound used on blackbuck and other game, and they speculated about English Greyhound crosses, which is a habit of those writers and not always a pedigree. David Hancock's sighthound survey treats the Rampur dog as a real northern type. It should not be folded into the Mudhol, which is the Deccan dog.", "The photograph on this page is the public-domain Commons file named for the breed. It is a small, older image. It is what could be verified, and it is labeled as such."]}
+    ],
+    "facts": ["Northern India, not the Deccan. Mudhol is a different page.", "Not an FCI breed.", "English Greyhound blood is a colonial-era claim. Treat it as a claim.", "The available licensed photo is low resolution."],
+    "sources": [
+      {"title": "English Wikipedia, list of Indian dog breeds (Rampur Greyhound row)", "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds_from_India"},
+      {"title": "ICAR-NBAGR, registered Indian dog breeds", "url": "https://nbagr.res.in/dog"}
+    ]
+  },
+  {
+    "slug": "mudhol-hound",
+    "name": "Mudhol Hound",
+    "aka": ["Caravan Hound", "Pashmi (feathered variety)"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "The Deccan, especially around Mudhol in Karnataka",
+    "originNote": "The sighthound of the Deccan plateau. Caravan Hound is the wider English name; Mudhol is the strain and the registry name. Pashmi means the feathered variety.",
+    "recognition": "Recognized by the Kennel Club of India. Registered by ICAR-NBAGR as an Indian dog breed. Not an FCI breed.",
+    "summary": "The Mudhol Hound is the best-documented Deccan sighthound, named for the town of Mudhol whose rulers promoted the local hunting dog. Caravan Hound is the older English name for the same tradition, linked to the Banjara caravans. This page uses Mudhol as the title and keeps Banjara as its own note because some writers still split them.",
+    "temperament": "Indian breed descriptions say a reserved hunter, loyal to its household, and not a noisy guard in the mastiff sense.",
+    "size": "A medium-large sighthound, lighter than a Rampur dog. Published Indian standards exist through KCI; quote those rather than a converted Greyhound chart.",
+    "weight": "Light and racy. See the KCI standard for a number.",
+    "coat": "Short and smooth, or feathered in the variety called Pashmi. Fawn, cream, brindle, and patched dogs occur.",
+    "lifespan": "Not well quantified in international papers. Working dogs of this type are expected to last as long as other medium sighthounds if they are fed.",
+    "use": "Coursing blackbuck and hare on the Deccan, and traveling with pastoral communities.",
+    "sections": [
+      {"id": "names", "heading": "Mudhol, Caravan, Pashmi, Banjara", "paragraphs": ["These names overlap and are not nonsense. Mudhol is a place in Karnataka and the name KCI and NBAGR use. Caravan Hound is what English writers called the sighthound that moved with Banjara caravans across the plateau. Pashmi is the feathered coat, not a separate species. The Banjara Hound page on this site is the wider community name, cross-linked here so the encyclopedia does not pretend the dogs are unrelated or that the paperwork is identical.", "NBAGR's registered list includes the Mudhol Hound with an accession number. That is an Indian agricultural-breed registration, not an FCI group number. Both facts are worth having."]}
+    ],
+    "facts": ["KCI and NBAGR recognize the Mudhol Hound. The FCI does not.", "Pashmi is a feathered variety, not another breed.", "Caravan Hound is the older English umbrella name.", "A visible waist on a working Deccan hound is normal. Starvation is a separate question, answered by the coat and the eye."],
+    "sources": [
+      {"title": "ICAR-NBAGR, dog breeds of India", "url": "https://nbagr.res.in/dog"},
+      {"title": "English Wikipedia, Mudhol Hound", "url": "https://en.wikipedia.org/wiki/Mudhol_Hound"}
+    ]
+  },
+  {
+    "slug": "banjara-hound",
+    "name": "Banjara Hound",
+    "aka": ["Banjara"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "Central and southern India, with the Banjara people",
+    "originNote": "The sighthound associated with the Banjara (Lamani) caravan communities. Often treated as the wider landrace of which the Mudhol is the named strain.",
+    "recognition": "No major international kennel club. Not a separate NBAGR breed in the list consulted, which registers Mudhol Hound instead.",
+    "summary": "Banjara Hound is the community name for the sighthounds that traveled with Banjara caravans. In many accounts it is the same tradition as the Caravan Hound and the parent population of the Mudhol. This page exists so the name is not lost, and so it is not silently duplicated as a second animal with invented measurements.",
+    "temperament": "Not separately studied. Working sighthound of the Deccan: reserved, fast, and kept for the hunt.",
+    "size": "See Mudhol Hound. Publishing a second height for a name that may be the same population would be fiction.",
+    "weight": "Not separately standardized.",
+    "coat": "Short, or feathered. The 1915 photograph on this page shows a young, light-colored dog and is a historical document, not a type specimen.",
+    "lifespan": "Unknown as a separate figure.",
+    "use": "Hunting and life on the road with pastoral caravans.",
+    "sections": [
+      {"id": "why", "heading": "Why this page is short on purpose", "paragraphs": ["Indian breed lists sometimes give the Banjara Hound its own line and the Mudhol Hound another. Looking at the dogs and at NBAGR's choice, the responsible summary is that Banjara names the people and the wider sighthound, and Mudhol names the Deccan strain that received a written registration. A reader who came for one and found the other has not been cheated. They have been shown the overlap.", "The Commons photograph is a 1915 published image identified as a Banjara. It is grainy and the dog is young. It is included because it is licensed and labeled, not because it defines the living dogs."]}
+    ],
+    "facts": ["Read this page together with the Mudhol Hound.", "No separate FCI or NBAGR standard under this exact name.", "The photo is from 1915 and shows a puppy or adolescent."],
+    "sources": [
+      {"title": "English Wikipedia, list of Indian dog breeds", "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds_from_India"},
+      {"title": "ICAR-NBAGR dog list, which registers Mudhol rather than a separate Banjara", "url": "https://nbagr.res.in/dog"}
+    ]
+  },
+  {
+    "slug": "rajapalayam",
+    "name": "Rajapalayam",
+    "aka": ["Rajapalayam dog", "Indian Ghost Hound"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "Rajapalayam, Tamil Nadu, India",
+    "originNote": "A white sighthound of southern Tamil Nadu, also used as a guard. NBAGR registered.",
+    "recognition": "Kennel Club of India and ICAR-NBAGR. Not FCI.",
+    "summary": "A white, pink-nosed hound from Rajapalayam in Tamil Nadu. It hunts by sight and is also kept to guard, which makes it a poor fit for a slogan that says sighthounds only chase. The 'ghost hound' nickname comes from the white coat.",
+    "temperament": "Indian descriptions say loyal, reserved with strangers, and brave. Guard use means a Rajapalayam may be more territorial than a Greyhound.",
+    "size": "A substantial hound, larger and more bone than a Chippiparai. Use the KCI or NBAGR description rather than a guessed centimeter.",
+    "weight": "Heavier than the other Tamil sighthounds. Not an FCI number.",
+    "coat": "Short and white. The nose is pink, and the eyes are often light. Skin can show pink at the muzzle.",
+    "lifespan": "Not well surveyed.",
+    "use": "Hunting wild boar and other game, and guarding property. Sight and some scent.",
+    "sections": [
+      {"id": "origin", "heading": "A white hound from Tamil Nadu", "paragraphs": ["Rajapalayam is a town and the dog named for it. NBAGR registers it as an Indian breed with a published home tract in Tamil Nadu. The white coat, pink nose, and sighthound outline are the identification. Hunters used the dogs on boar, which asks for more courage and more substance than a hare dash, and families also kept them as watchdogs. That double job is why some sighthound purists hesitate and why the dog still belongs in a complete list.", "Ghost Hound is a nickname, not a registry. It describes color. It does not describe a supernatural breed and it should not be used to sell puppies."]}
+    ],
+    "facts": ["NBAGR and KCI, not FCI.", "White coat and pink nose are the visual test.", "Guard work as well as hunting. More territorial than a track Greyhound.", "Boar hunting, not only hare, is part of the local use."],
+    "sources": [
+      {"title": "ICAR-NBAGR, dog breeds of India", "url": "https://nbagr.res.in/dog"},
+      {"title": "English Wikipedia, Rajapalayam dog", "url": "https://en.wikipedia.org/wiki/Rajapalayam_dog"}
+    ]
+  },
+  {
+    "slug": "chippiparai",
+    "name": "Chippiparai",
+    "aka": [],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "Tamil Nadu, India",
+    "originNote": "A fawn or light-colored sighthound of southern Tamil Nadu. NBAGR registered. Some specialists think it and the Kanni are one breed in two colors.",
+    "recognition": "Kennel Club of India and ICAR-NBAGR. Not FCI.",
+    "summary": "The Chippiparai is the slim, usually fawn sighthound of Tamil Nadu. It is faster in local reputation than it is famous abroad. Whether it is a separate breed from the black-and-tan Kanni is an active disagreement, so this page stays careful and does not use a file named Kanni as its portrait.",
+    "temperament": "Local descriptions say a reserved, high-endurance hunter. Not a demonstration dog.",
+    "size": "Medium-large and very light in bone. A 2014 physical survey of the breed exists in the Indian veterinary literature; quote that paper rather than a blog height.",
+    "weight": "Light. See the Karthickeyan, Ravimurugan, Hisham, and Sivaselvam survey (2014) for measured dogs.",
+    "coat": "Short. Fawn, red, or similar solid colors are the usual description. Black-and-tan dogs are generally called Kanni.",
+    "lifespan": "Not established.",
+    "use": "Coursing hare and other small game in Tamil country.",
+    "sections": [
+      {"id": "kanni", "heading": "One breed or two", "paragraphs": ["KCI and NBAGR list Chippiparai as its own breed, and KCI also recognizes Kanni. Researchers and hunters do not all agree that the split is biological rather than a color name. This encyclopedia keeps two pages because the registries do, and it says the doubt in both places. The Commons lead image currently attached to the English Wikipedia Chippiparai article is a file titled Big Head Kanni. That is the wrong label to put on this page, so there is no photograph here until a clearly identified, licensed Chippiparai image is in the repository.", "The Kanni page shows that two-dog photograph and explains which dog is which color. Use it as a comparison, not as a substitute portrait."]}
+    ],
+    "facts": ["NBAGR accession exists for Chippiparai.", "Usually fawn or red, short-coated, and fine.", "The Kanni split is disputed. Both pages admit that.", "No photograph on this page: the obvious Commons file is named for the Kanni."],
+    "sources": [
+      {"title": "ICAR-NBAGR, dog breeds of India", "url": "https://nbagr.res.in/dog"},
+      {"title": "Karthickeyan et al., Chippiparai breed of dogs in Tamil Nadu, Indian Journal of Veterinary Science and Biotechnology, 2014", "url": "https://en.wikipedia.org/wiki/Chippiparai", "note": "The Wikipedia article cites the survey. Use the journal for the measurements."}
+    ]
+  },
+  {
+    "slug": "kanni",
+    "name": "Kanni",
+    "aka": ["Maiden's beast"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "Tamil Nadu, India",
+    "originNote": "The black-and-tan or black-and-sable sighthound of Tamil Nadu. The name is linked in local telling to a gift associated with a bride.",
+    "recognition": "Kennel Club of India. Not on the short NBAGR list consulted, which does register Chippiparai. Not FCI.",
+    "summary": "Kanni means a maiden in Tamil, and the dog's name is tied to a story of a hound given with a bride. The dogs are black and tan sighthounds of the same southern hunting culture as the fawn Chippiparai. Some experts think the names are colors of one breed.",
+    "temperament": "Hunters describe a fast, reserved dog. Companion temperament in cities is thinly described.",
+    "size": "Similar range to the Chippiparai: a fine, medium-large sighthound. Do not invent a separate standard height.",
+    "weight": "Light.",
+    "coat": "Short. Black and tan, or black and sable. The fawn dog beside a Kanni in a photograph may be a Chippiparai.",
+    "lifespan": "Not established.",
+    "use": "Coursing in Tamil Nadu.",
+    "sections": [
+      {"id": "photo", "heading": "How to read the photograph", "paragraphs": ["The Commons file on this page shows two dogs. The black-and-tan dog in front matches the color Kanni are known for. The fawn dog beside it is the color associated with the Chippiparai. The file title does not label them separately, so the caption says so. That honesty matters more than a clean studio portrait of one breed.", "KCI's recognition of both names, and NBAGR's registration of Chippiparai without a matching Kanni line on the list checked in 2026, is exactly the kind of paperwork mismatch this site should show rather than smooth over."]}
+    ],
+    "facts": ["Typically black and tan. Fawn dogs are usually called Chippiparai.", "The maiden story is a local etymology of the name, not a genetic paper.", "KCI recognizes Kanni. Confirm NBAGR separately; it was not on the accession table used here.", "The debate with Chippiparai is unresolved."],
+    "sources": [
+      {"title": "English Wikipedia, list of Indian dog breeds", "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds_from_India"},
+      {"title": "ICAR-NBAGR dog list", "url": "https://nbagr.res.in/dog"}
+    ]
+  },
+  {
+    "slug": "kaikadi",
+    "name": "Kaikadi",
+    "aka": [],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "Maharashtra, India, with the Kaikadi community",
+    "originNote": "A rare sighthound kept by the Kaikadi people. Very little is published in English beyond breed lists.",
+    "recognition": "No FCI recognition and no NBAGR accession on the list consulted.",
+    "summary": "The Kaikadi is a sighthound of Maharashtra, named for the community that kept it. English sources are thin. This page records the name, the region, and the limit of what can be said without inventing a standard.",
+    "temperament": "Not documented well enough to summarize.",
+    "size": "Described as a sighthound. No verified height band is repeated here.",
+    "weight": "Unknown.",
+    "coat": "Short, in the photographs identified as Kaikadi.",
+    "lifespan": "Unknown.",
+    "use": "Hunting. Detail beyond that would be guessed.",
+    "sections": [
+      {"id": "limit", "heading": "What this edition will not invent", "paragraphs": ["Indian dog lists include the Kaikadi as a sighthound of the Kaikadi community. That sentence, a region, and a licensed photograph are the solid part. Heights, founding dates, and temperament essays copied from Greyhounds would be decoration. The long-form article is still to be written from Marathi sources and from people who keep the dogs, not from a template."]}
+    ],
+    "facts": ["Named for the Kaikadi community of Maharashtra.", "Not FCI and not on the NBAGR list checked for this edition.", "A full article needs better sources than a breed-list row."],
+    "sources": [{"title": "English Wikipedia, list of Indian dog breeds", "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds_from_India"}]
+  },
+  {
+    "slug": "kombai",
+    "name": "Kombai",
+    "aka": ["Combai"],
+    "status": "brief",
+    "category": "contested",
+    "regions": ["South Asia"],
+    "originPlace": "Tamil Nadu, India",
+    "originNote": "A short-coated Tamil dog used on boar and as a guard. Sometimes called a sighthound, and stockier than the Chippiparai.",
+    "recognition": "Kennel Club of India and ICAR-NBAGR. Not FCI. Filed here as contested because the job is as much catch-and-guard as gazehound.",
+    "summary": "The Kombai is a reddish, curled-tail hound of Tamil Nadu with more substance than a Chippiparai and a reputation for boar and for guarding. It is in this encyclopedia because Indian sources call it a sighthound, and the card says the classification is contested.",
+    "temperament": "Brave, territorial, and sharper than a Greyhound. Not a beginner's off-leash dog.",
+    "size": "Medium and muscular. Shorter-coupled than a Mudhol.",
+    "weight": "Heavier in type than the slim Tamil sighthounds. See NBAGR or KCI for a figure.",
+    "coat": "Short, usually red or brown. The tail curls.",
+    "lifespan": "Not established.",
+    "use": "Boar hunting and guarding.",
+    "sections": [
+      {"id": "why", "heading": "Why it is on a sighthound site", "paragraphs": ["NBAGR registers the Kombai, and Indian breed lists call it a sighthound and a guard. Looking at the dog, the sighthound outline is there and so is a catch dog's chest and a guard dog's tail. A complete list that only included the Greyhound-shaped animals would drop a dog Indians themselves put in this family. A list that called it a pure gazehound would be selling a cleaner story than the uses support.", "The photograph shows a red dog with a curled tail in a field. That matches published Kombai images. It does not look like a Greyhound, and the caption should not force it to."]}
+    ],
+    "facts": ["NBAGR and KCI.", "Boar and guard work, not only coursing.", "Curled tail and a red coat are the usual picture.", "Contested on purpose. The page is not a promotion into Group 10."],
+    "sources": [
+      {"title": "ICAR-NBAGR, dog breeds of India", "url": "https://nbagr.res.in/dog"},
+      {"title": "English Wikipedia, Kombai dog", "url": "https://en.wikipedia.org/wiki/Kombai_dog"}
+    ]
+  },
+  {
+    "slug": "mahratta-greyhound",
+    "name": "Mahratta Greyhound",
+    "aka": ["Mahratta Hound"],
+    "status": "brief",
+    "category": "historical",
+    "regions": ["South Asia"],
+    "originPlace": "Maharashtra, historical",
+    "originNote": "A sighthound described in British Indian sporting literature from the Maratha country. Not a living, standardized breed with a modern club verified for this edition.",
+    "recognition": "None found. Treat as historical.",
+    "summary": "The Mahratta Greyhound is a name in colonial sporting writing for a sighthound of western India. It is not the Mudhol, and it is not clearly a population you can still find under that name. The page marks it historical so the list is complete without pretending there is a puppy market.",
+    "temperament": "Not knowable from the surviving English mentions.",
+    "size": "Described as a greyhound type. No standard.",
+    "weight": "Unknown.",
+    "coat": "Short, in the accounts.",
+    "lifespan": "Not applicable as a modern figure.",
+    "use": "Hunting, in the period sources.",
+    "sections": [
+      {"id": "status", "heading": "A name that outlived the paperwork", "paragraphs": ["Lists of Indian breeds include the Mahratta Greyhound as a sighthound of Maharashtra and give it no kennel-club recognition. That is the whole reliable summary. Later dogs in the same country were described under Mudhol, Caravan, and other names. Conflating them would be tidy and possibly wrong. Leaving the Mahratta name on a historical card keeps it findable."]}
+    ],
+    "facts": ["Historical. No verified modern registry.", "Not a synonym this site is willing to force onto the Mudhol.", "No licensed photograph was found."],
+    "sources": [{"title": "English Wikipedia, list of Indian dog breeds", "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds_from_India"}]
+  },
+  {
+    "slug": "kritikos-lagonikos",
+    "name": "Kritikos Lagonikos",
+    "aka": ["Cretan Hound", "Kritikos Ichnilatis"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["Mediterranean"],
+    "originPlace": "Crete, Greece",
+    "originNote": "The hare hound of Crete. Recognized by Greek kennel interests and not by the FCI.",
+    "recognition": "Not FCI. Nationally discussed in Greece. Do not print an FCI number.",
+    "summary": "A lean, prick-eared hare hound from Crete, worked on rocky ground in a way that recalls the Cirneco and the podencos more than the Greyhound. It is a living landrace with a thin paper trail outside Greece.",
+    "temperament": "Hunters describe a durable, independent dog. Companion write-ups in English are sparse.",
+    "size": "Medium and light. Quote a Greek club standard if you need centimeters.",
+    "weight": "Light.",
+    "coat": "Short. Colors vary.",
+    "lifespan": "Not established in English-language surveys.",
+    "use": "Hare on Crete.",
+    "sections": [
+      {"id": "photo", "heading": "No free photograph in this edition", "paragraphs": ["A Commons image often used for the breed carries a 'copyrighted free use' label, which is not a Creative Commons or public-domain license this project accepts. The page ships without a picture rather than with a doubtful one. The dog is still listed because Cretan hunters have a real sighthound-type hound and leaving it out would be a northern-European edit of the map."]}
+    ],
+    "facts": ["Cretan. Not FCI.", "Closer in work to a primitive warren hound than to a track Greyhound.", "No image, on purpose, until the license is actually free."],
+    "sources": [{"title": "English Wikipedia, Kritikos Lagonikos", "url": "https://en.wikipedia.org/wiki/Kritikos_Lagonikos"}]
+  },
+  {
+    "slug": "levriero-sardo",
+    "name": "Levriero Sardo",
+    "aka": ["Sardinian Greyhound", "Vertreddru"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["Mediterranean"],
+    "originPlace": "Sardinia, Italy",
+    "originNote": "A rare Sardinian sighthound, locally called vertreddru. Not the Cirneco, which is Sicilian.",
+    "recognition": "Not FCI. Not the Cirneco dell'Etna.",
+    "summary": "Sardinia has its own sighthound, small in numbers and easy to confuse with the Cirneco if you only look at a map of Italy. English sources are slight. Population figures that circulate in hobby articles are not repeated here, because they are not a census.",
+    "temperament": "Not well documented in English.",
+    "size": "A small-to-medium sighthound in the descriptions. No FCI height.",
+    "weight": "Unknown.",
+    "coat": "Short.",
+    "lifespan": "Unknown.",
+    "use": "Hunting on Sardinia.",
+    "sections": [
+      {"id": "careful", "heading": "A rare name, kept rare on purpose", "paragraphs": ["Vertreddru is the local name, a 'little hunting dog.' The Cirneco is the Sicilian dog with an FCI number. They share a country and a general type and not a standard. Until a breed club publishes a count, this page will not say how many Levrieri Sardi are left. 'Rare' is the word the sources support."]}
+    ],
+    "facts": ["Sardinia, not Sicily.", "Not an FCI breed.", "No verified population number.", "No licensed photograph in this edition."],
+    "sources": [{"title": "English Wikipedia, Sighthound (breed table)", "url": "https://en.wikipedia.org/wiki/Sighthound"}]
+  },
+  {
+    "slug": "xigou",
+    "name": "Xigou",
+    "aka": ["Xian Hound", "Shaanxi Xigou", "Xiquan", "Xiǎn"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["East Asia"],
+    "originPlace": "China, especially Shaanxi and neighboring provinces",
+    "originNote": "Xì gǒu means thin dog. The name covers related Chinese sighthound landraces rather than one kennel-club breed.",
+    "recognition": "Not FCI. A Chinese landrace with local names that do not line up into a single stud book.",
+    "summary": "The xigou is China's thin hunting hound, a sighthound landrace known by several provincial names. English articles sometimes pick one province and sound more precise than the dogs are. The licensed photograph on this page is a distant shot of a black dog identified as a Shaanxi xigou, and the caption admits the limits of the frame.",
+    "temperament": "Hunting accounts say fast and enduring. Pet literature in English is almost nonexistent.",
+    "size": "A medium sighthound. Local types vary. No FCI height.",
+    "weight": "Light.",
+    "coat": "Short. Black, fawn, and other colors occur.",
+    "lifespan": "Unknown.",
+    "use": "Coursing hare and other game in northern and central China.",
+    "sections": [
+      {"id": "name", "heading": "A name that means thin", "paragraphs": ["Xigou, xiquan, and the Shaanxi or Henan labels are overlapping local words for a sighthound-shaped hunting dog. Treating them as one page is more honest than minting four breeds from four romanizations. Treating them as a finished modern breed with a color chart would be the opposite mistake. The photograph is CC0 and real, and it is also a blurry dog in a field. Both of those sentences stay on the page."]}
+    ],
+    "facts": ["The name means thin dog.", "Not an FCI breed.", "Provincial names overlap. This page does not split them without evidence.", "The photo is distant and low-detail."],
+    "sources": [{"title": "English Wikipedia, Xigou", "url": "https://en.wikipedia.org/wiki/Xigou"}]
+  },
+  {
+    "slug": "sarail-hound",
+    "name": "Sarail Hound",
+    "aka": ["Sarail"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["South Asia"],
+    "originPlace": "Bangladesh",
+    "originNote": "A rare Bangladeshi sighthound. Conservation writing about it is recent and the population is small.",
+    "recognition": "Not FCI. Not a well-known kennel-club breed. A landrace under active local conservation.",
+    "summary": "The Sarail Hound is a sighthound of Bangladesh that barely appears in Western breed books. Reporting in 2021 described efforts by local keepers to stop it disappearing. This page records that, and it does not invent a standard the dogs do not have.",
+    "temperament": "Not documented here beyond 'hunting sighthound.'",
+    "size": "A sighthound of medium size in the photographs. No standard height is cited.",
+    "weight": "Unknown.",
+    "coat": "Short.",
+    "lifespan": "Unknown.",
+    "use": "Hunting.",
+    "sections": [
+      {"id": "thin", "heading": "A thin published record", "paragraphs": ["The English Wikipedia sighthound table lists the Sarail Hound of Bangladesh and points at a 2021 article about two brothers trying to keep the dog from extinction. That is enough to include the breed and not enough to write a false history of medieval courts. The long-form article should be built from Bangladeshi sources. The photograph in the repository is the Commons file associated with the breed."]}
+    ],
+    "facts": ["Bangladesh. Not FCI.", "Conservation concern is reported. A head count is not invented here.", "Full history still needs local sources."],
+    "sources": [
+      {"title": "English Wikipedia, Sighthound (Sarail row and its citation)", "url": "https://en.wikipedia.org/wiki/Sighthound"}
+    ]
+  },
+  {
+    "slug": "patagonian-greyhound",
+    "name": "Patagonian Greyhound",
+    "aka": ["Galgo Barbucho Patagónico", "Galgo Patagónico"],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["Americas"],
+    "originPlace": "Patagonia, Argentina",
+    "originNote": "A wire-haired hunting greyhound of Patagonia. The Kennel Club Argentino has published a standard. Not the Spanish Galgo's wire variety, though the word barbucho is shared.",
+    "recognition": "Kennel Club Argentino standard, cited from 2015. Not FCI.",
+    "summary": "The Patagonian barbucho is a hunting sighthound of southern Argentina, rough-coated for weather and work. It is a New World landrace in the galgo family, not a Spanish show dog who got cold.",
+    "temperament": "Working hunters. Companion temperament is not the point of the standard.",
+    "size": "See the Kennel Club Argentino standard. This page does not repeat a half-remembered conversion.",
+    "weight": "A working greyhound, not a toy.",
+    "coat": "Wire. Barbucho means the harsh coat.",
+    "lifespan": "Unknown.",
+    "use": "Hunting in Patagonia.",
+    "sections": [
+      {"id": "name", "heading": "Barbucho is a coat word", "paragraphs": ["Spanish uses barbucho for a wire-haired galgo. The Galgo Español has a barbucho variety inside the FCI breed. The Galgo Barbucho Patagónico is an Argentine hunting dog with its own KCA standard. Same adjective, different country, different page. No Commons photograph with an acceptable license was tied to a Wikipedia lead image for this edition, so the page is text until one is verified."]}
+    ],
+    "facts": ["Argentina, Kennel Club Argentino, not FCI.", "Wire-coated on purpose.", "Not the Spanish Galgo's wire variety.", "No verified photo in the repository yet."],
+    "sources": [{"title": "English Wikipedia, Sighthound, citing the Kennel Club Argentino standard", "url": "https://en.wikipedia.org/wiki/Sighthound"}]
+  },
+  {
+    "slug": "old-croatian-sighthound",
+    "name": "Old Croatian Sighthound",
+    "aka": ["Starohrvatski hrt"],
+    "status": "brief",
+    "category": "historical",
+    "regions": ["Europe"],
+    "originPlace": "Croatia and Bosnia-Herzegovina",
+    "originNote": "An extinct Balkan sighthound, marked with a dagger in breed lists. Included so the historical fauna of the encyclopedia is not only Egyptian.",
+    "recognition": "Extinct. No modern registry.",
+    "summary": "Breed lists record an Old Croatian Sighthound as extinct. There is not a living standard to quote and there is not a photograph in this repository. The page holds the name so a reader who finds it elsewhere can see that Foof noticed, and that noticing is not the same as a reconstruction project.",
+    "temperament": "Unknown.",
+    "size": "Not reliably published in the sources used here.",
+    "weight": "Unknown.",
+    "coat": "Unknown.",
+    "lifespan": "Extinct as a population.",
+    "use": "Hunting, historically.",
+    "sections": [
+      {"id": "extinct", "heading": "Extinct means extinct", "paragraphs": ["A reconstructed 'Old Croatian Sighthound' puppy is a new breeding project wearing an old name. This page does not endorse one. If a Croatian kennel club publishes a revival standard, the article can change status from historical to whatever the dogs actually are."]}
+    ],
+    "facts": ["Listed as extinct.", "No photo.", "A revival would be a new fact, not this page."],
+    "sources": [{"title": "English Wikipedia, Sighthound (breed table)", "url": "https://en.wikipedia.org/wiki/Sighthound"}]
+  },
+  {
+    "slug": "bakhmull",
+    "name": "Bakhmull",
+    "aka": [],
+    "status": "brief",
+    "category": "landrace",
+    "regions": ["Central Asia", "Middle East"],
+    "originPlace": "Afghanistan",
+    "originNote": "A name used for a feathered mountain sighthound of Afghanistan, discussed as part of the Afghan Hound's working background rather than as an FCI breed.",
+    "recognition": "Not an FCI breed. Not a separate AKC breed. A type name inside the Afghan sighthound complex.",
+    "summary": "Bakhmull turns up in Afghan Hound histories as a feathered mountain hound, distinct in those accounts from smoother desert tazi and from the later show Afghan. The evidence is specialist breed writing more than a kennel-club standard. This page refuses both extremes: pretending the word was never used, and pretending it is a fully separate modern breed with a stud book.",
+    "temperament": "Not separately standardized.",
+    "size": "Described with the Afghan mountain type. See the Afghan Hound page for the FCI heights of the show breed, and do not paste them onto the Bakhmull as if they were measured on it.",
+    "weight": "Unknown as a separate figure.",
+    "coat": "Feathered. That is the point of the name in the histories.",
+    "lifespan": "Unknown.",
+    "use": "Hunting in the Afghan highlands.",
+    "sections": [
+      {"id": "photo", "heading": "No portrait that is actually a Bakhmull", "paragraphs": ["The English Wikipedia material around this name resolves toward Afghan Hound photographs. Using a modern show Afghan and captioning it Bakhmull would be a visual lie. There is no picture on this page. Read it beside the Afghan Hound article, where Zardin and the show coat are handled on purpose."]}
+    ],
+    "facts": ["A type name, not an FCI number.", "Feathered mountain hound, in the histories that use the word.", "No verified photograph in this repository.", "The show Afghan is descended from this world and is not identical to it."],
+    "sources": [
+      {"title": "FCI Afghan Hound standard, for the neighboring breed", "url": "https://www.fci.be/Nomenclature/Standards/228g10-en.pdf"},
+      {"title": "English Wikipedia, Afghan Hound", "url": "https://en.wikipedia.org/wiki/Afghan_Hound"}
+    ]
+  },
+  {
+    "slug": "american-staghound",
+    "name": "American Staghound",
+    "aka": ["Staghound"],
+    "status": "brief",
+    "category": "mix",
+    "regions": ["Americas"],
+    "originPlace": "United States, especially the West",
+    "originNote": "A hunting longdog type for coyote, bred from Greyhound, Deerhound, Wolfhound, Borzoi, and other sighthounds. Not a kennel-club breed.",
+    "recognition": "None. Defined by performance. A 'pure Staghound' pedigree is a line of crosses, not an FCI book.",
+    "summary": "The American Staghound is the coyote hound of the North American West: a large sighthound cross, or a line of such crosses, selected to run and catch coyotes in open country. Looks vary because the standard is the catch.",
+    "temperament": "A hunting dog with serious prey drive. Not a generic family greyhound unless the individual has been raised that way, and even then the chase remains.",
+    "size": "Large. Breeders mix Greyhound speed with Deerhound or Wolfhound substance. There is no single height.",
+    "weight": "Varies with the cross. Big.",
+    "coat": "Smooth or broken, depending on the rough-coated ancestors. There is no required color.",
+    "lifespan": "Follows the giant and the Greyhound parents. Do not assume a long life if Wolfhound is close in the pedigree.",
+    "use": "Open-field hunting of coyotes. This page describes the tradition. It is not a how-to.",
+    "sections": [
+      {"id": "type", "heading": "A breed that refuses to be one", "paragraphs": ["Staghound people often keep detailed pedigrees and still refuse a closed stud book, because the next cross is a tool. Wikipedia's sighthound article lists Greyhound, Scottish Deerhound, Irish Wolfhound, Borzoi, Saluki, and Whippet among the dogs used. Any one litter might be two of those. The Kangaroo Dog in Australia is a parallel idea with different game and different law.", "No Commons photograph with a clear Creative Commons or public-domain license was accepted for this edition. A file whose only license label was the word 'Attribution,' with no license URL, was left out."]}
+    ],
+    "facts": ["A longdog tradition, not an AKC breed.", "Selected for coyote, so prey drive is the trait.", "Appearance is allowed to vary.", "No accepted photograph yet."],
+    "sources": [{"title": "English Wikipedia, Sighthound (American Staghound row)", "url": "https://en.wikipedia.org/wiki/Sighthound"}]
+  },
+  {
+    "slug": "kangaroo-hound",
+    "name": "Kangaroo Hound",
+    "aka": ["Kangaroo dog", "Kangaroo Greyhound"],
+    "status": "brief",
+    "category": "mix",
+    "regions": ["Australia"],
+    "originPlace": "Australia",
+    "originNote": "A historical Australian hunting cross, Greyhound and other large sighthounds, used on kangaroos. A type, not a modern standardized breed.",
+    "recognition": "Not a current kennel-club breed. A historical hunting type.",
+    "summary": "Colonial Australia bred large sighthound crosses to hunt kangaroos. The kangaroo dog or kangaroo hound is that type. It sits beside the American Staghound as a named longdog tradition. Hunting native wildlife with dogs is now heavily restricted, and this page is history, not advice.",
+    "temperament": "Historical hunting dogs. Not a temperament to infer for a modern pet without a specific dog in front of you.",
+    "size": "Large, in the illustrations and the accounts.",
+    "weight": "Unknown as a standard.",
+    "coat": "Usually smooth in the old pictures. Rough crosses existed.",
+    "lifespan": "Not a living standard.",
+    "use": "Historical hunting. Not a recommendation.",
+    "sections": [
+      {"id": "picture", "heading": "The picture is from 1915", "paragraphs": ["The image on this page is a 1915 illustration labeled as kangaroo greyhounds. It shows the type colonial writers meant: tall, tucked, Greyhound-shaped dogs. It is a drawing, not a photograph of a dog you can adopt. Modern Australia does not need a revived kangaroo-hunting breed, and this site will not sketch one."]}
+    ],
+    "facts": ["A historical longdog type, parallel to the staghound.", "The picture in the repository is a 1915 illustration.", "Not an FCI or ANKC breed with a current standard used here.", "The page is not a hunting guide."],
+    "sources": [{"title": "English Wikipedia, Sighthound (kangaroo hound row)", "url": "https://en.wikipedia.org/wiki/Sighthound"}]
+  },
+  {
+    "slug": "silken-windsprite",
+    "name": "Silken Windsprite",
+    "aka": ["Longhaired Whippet"],
+    "status": "brief",
+    "category": "modern",
+    "regions": ["Americas", "Europe"],
+    "originPlace": "United States, twentieth century",
+    "originNote": "A small feathered sighthound population once called the longhaired Whippet. Not a variety of the Whippet, and not the Silken Windhound.",
+    "recognition": "Not AKC, not FCI, and not a Whippet. Registries that accept them are small and should be named on the papers in your hand.",
+    "summary": "Silken Windsprite is the later name for a small, long-coated sighthound that some owners called a longhaired Whippet. The Whippet clubs rejected that name because the Whippet is smooth. The dogs are real. Their origin story is disputed, including how much non-Whippet blood is behind the coat. The Silken Windhound is a different breeding program and has its own page.",
+    "temperament": "Owners describe a gentle, athletic companion. Prey drive is the sighthound part. A disputed origin is not a temperament.",
+    "size": "Whippet-sized or a little different, depending on the line. There is no FCI number to quote.",
+    "weight": "Light.",
+    "coat": "Long and silky. That coat is the entire reason they are not Whippets.",
+    "lifespan": "Not separately surveyed at Greyhound scale. Assume a small-sighthound life unless a line has a known problem.",
+    "use": "Companionship, coursing, and sports. The 'longhaired Whippet' label was a bid for legitimacy that did not stick with the Whippet clubs.",
+    "sections": [
+      {"id": "dispute", "heading": "Say the dispute, then stop", "paragraphs": ["One account says the long coat appeared in Whippets and was preserved. Another says other breeds, including herding dogs, entered the foundation and the coat came with them. This edition does not pick a winner without a genetic paper in hand. What it will say is practical: do not register one as a Whippet, do not sell one as a Silken Windhound, and do not let a cute coat skip the question of health testing.", "No Commons lead image was found under a free license for this edition. The page is text."]}
+    ],
+    "facts": ["Not a Whippet variety.", "Not a Silken Windhound.", "The origin of the coat is disputed. This page keeps the dispute.", "No photograph yet."],
+    "sources": [
+      {"title": "International Silken Windhound Society, for the breed this is not", "url": "https://www.silkenwindhounds.org/"},
+      {"title": "FCI Whippet standard, which describes a short coat", "url": "https://www.fci.be/Nomenclature/Standards/162g10-en.pdf"}
+    ]
+  },
+  {
+    "slug": "podenco-canario",
+    "name": "Podenco Canario",
+    "aka": ["Canary Islands Hound", "Canarian Warren Hound"],
+    "status": "brief",
+    "category": "primitive",
+    "regions": ["Africa", "Mediterranean"],
+    "originPlace": "Canary Islands, Spain",
+    "originNote": "The rabbit hound of the Canary Islands. FCI Group 5. The islands are Spanish and sit off the African coast, which is why both regions are tagged.",
+    "recognition": "FCI Group 5, standard No. 329. Not Group 10.",
+    "summary": "A lean, erect-eared warren hound from the Canary Islands, used on rabbit in broken volcanic country. Like the Ibizan and the Pharaoh Hound, it hunts with more than its eyes and is filed as a primitive breed that sighthound people refuse to ignore.",
+    "temperament": "The standard describes a hunting dog of great endurance. They are active, vocal, and not a Greyhound's particular kind of calm.",
+    "size": "FCI: males 55–64 cm, females 53–60 cm, with 2 cm of deviation tolerated for the terrain the dog works.",
+    "weight": "Light and sinewy. The standard cares more about type than a kilogram.",
+    "coat": "Short and smooth, usually red or white or both.",
+    "lifespan": "Often 12–14 years in club talk. Not a giant-breed lifespan.",
+    "use": "Rabbit hunting. The standard says the dog adapts to irregular ground.",
+    "sections": [
+      {"id": "group", "heading": "Group 5, on purpose", "paragraphs": ["The FCI standard No. 329 gives the origin as Spain and the use as rabbit hunting, and it allows the height to flex by 2 cm because the islands are not one surface. The classification is Group 5. Galgos del Sol, the Spanish rescue listed on this page, takes podencos as well as galgos, which is the practical rescue door verified for this edition.", "An Egyptian-ancestor story gets told about Canary podencos too. The same rule applies: prick ears in ancient art are not a pedigree. The dogs on the islands are the subject."]}
+    ],
+    "facts": ["Heights: males 55–64 cm, females 53–60 cm, plus a small tolerance.", "Group 5, not Group 10.", "Rabbit in rough country, not a flat track.", "Galgos del Sol is the verified rescue that states it takes podencos."],
+    "sources": [
+      {"title": "FCI standard No. 329, Podenco Canario", "url": "https://www.fci.be/Nomenclature/Standards/329g05-en.pdf"},
+      {"title": "Galgos del Sol", "url": "https://galgosdelsol.org/"}
+    ]
+  },
+  {
+    "slug": "portuguese-podengo",
+    "name": "Portuguese Podengo",
+    "aka": ["Podengo Português"],
+    "status": "brief",
+    "category": "primitive",
+    "regions": ["Europe", "Mediterranean"],
+    "originPlace": "Portugal",
+    "originNote": "One FCI breed in three sizes and two coats. The grande is the sighthound-like hunter. The medio and pequeno work burrows and warrens.",
+    "recognition": "FCI Group 5. The grande, medio, and pequeno are sizes of one breed, not three breeds. Smooth and wire coats exist in each.",
+    "summary": "The Portuguese Podengo is a warren hound in three sizes. Only the grande spends its time as a running hunter in open country. The little ones go to ground. Listing the breed among sighthounds without that sentence is how people buy a pequeno and expect a Greyhound.",
+    "temperament": "Alert, hardy, and independent. The pequeno is also a noisy watchdog. None of the sizes is a Velcro toy.",
+    "size": "Three sizes: pequeno (small), medio, and grande (the large, most sighthound-like). Wire and smooth in each. See the FCI standard for the centimeter bands before you quote them.",
+    "weight": "Scales with size. A pequeno is a small dog. A grande is not.",
+    "coat": "Smooth or wire. The wire is harsh. The photograph on this page is wire-haired and does not state the size.",
+    "lifespan": "The smaller sizes often live longer. Give the range for the size you actually have.",
+    "use": "Rabbit. Grandes course. Smaller dogs hunt above and below ground.",
+    "sections": [
+      {"id": "sizes", "heading": "Say the size first", "paragraphs": ["A Podengo conversation that does not start with pequeno, medio, or grande is unfinished. The grande is the one that looks like a small primitive sighthound and runs the field. The medio is a general rabbit dog. The pequeno is a warren dog and a companion with opinions. FCI Group 5 holds all three. Coursing people who want a gazehound are talking about the grande, and they should say so in the ad.", "The breed is old in Portuguese hunting practice and standardized in the modern system like the other podencos. It does not need an Egyptian prologue to be interesting. The interesting part is a single breed that legitimately contains a lap-sized burrower and a running hound."]}
+    ],
+    "facts": ["Three sizes, two coats, one breed.", "Only the grande is the sighthound-shaped hunter.", "Group 5.", "The photo may not tell you the size. Ask."],
+    "sources": [
+      {"title": "English Wikipedia, Portuguese Podengo", "url": "https://en.wikipedia.org/wiki/Portuguese_Podengo"},
+      {"title": "FCI Group 10 page, as the classification contrast", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html"}
+    ]
+  },
+  {
+    "slug": "podenco-andaluz",
+    "name": "Podenco Andaluz",
+    "aka": ["Andalusian Hound", "Podenco Andaluz Maneto (the short-legged variety is related, not this whole breed)"],
+    "status": "brief",
+    "category": "primitive",
+    "regions": ["Europe", "Mediterranean"],
+    "originPlace": "Andalusia, Spain",
+    "originNote": "The warren hound of Andalusia. Recognized by the Spanish kennel club and not by the FCI. Several sizes and coats.",
+    "recognition": "Real Sociedad Canina de España. Not FCI. The Maneto is a short-legged Andalusian hunting variety and is not given a separate sighthound page here.",
+    "summary": "Andalusia's podenco is a hunting landrace in more than one size, used on rabbit in country that also produced the galgo. Spanish paperwork recognizes it. The FCI does not. Galgos del Sol rehomes podencos and is the verified rescue connection.",
+    "temperament": "A working warren hound: energetic, vocal, and independent.",
+    "size": "Several sizes, from small warren dogs to large running hounds. The Maneto is the short-legged form and is a poor mental picture of the whole breed.",
+    "weight": "Depends on the size.",
+    "coat": "Smooth or wire, in the Spanish standard's varieties.",
+    "lifespan": "Not a single figure.",
+    "use": "Rabbit hunting in Andalusia.",
+    "sections": [
+      {"id": "paper", "heading": "Spanish recognition, FCI silence", "paragraphs": ["The Podenco Andaluz is a real Spanish hunting dog with an RSCE standard and without an FCI number. That is a common situation for Iberian podencos and it confuses English readers who think FCI is the only list. It should be read next to the Ibizan, which is the Balearic podenco the FCI did accept, and next to the Galgo Español, which is the Group 10 dog of the same country.", "No free lead photograph was attached for this edition. The page is text. The Maneto, a short-legged Andalusian hunter, is mentioned so it is not forgotten and is not promoted to its own sighthound chapter."]}
+    ],
+    "facts": ["RSCE yes. FCI no.", "Several sizes. Do not picture only the Maneto.", "Same hunting world as the galgo, different body and different group.", "No verified photo yet."],
+    "sources": [
+      {"title": "Galgos del Sol, galgos and podencos", "url": "https://galgosdelsol.org/"},
+      {"title": "English Wikipedia, Sighthound (Andalusian Hound in the controversial list)", "url": "https://en.wikipedia.org/wiki/Sighthound"}
+    ]
+  },
+  {
+    "slug": "peruvian-inca-orchid",
+    "name": "Peruvian Inca Orchid",
+    "aka": ["Perro Sin Pelo del Perú", "Peruvian Hairless Dog"],
+    "status": "brief",
+    "category": "contested",
+    "regions": ["Americas"],
+    "originPlace": "Peru",
+    "originNote": "A hairless (and coated) primitive breed of Peru. Some kennel clubs park it near sighthounds and pariahs. It was not bred as a gazehound.",
+    "recognition": "FCI Group 5. AKC Miscellaneous or Hound placement has varied with the club's rules; it is a recognized hairless breed, not a Group 10 sighthound. Included because sighthound taxonomies sometimes sweep it in with pariah breeds.",
+    "summary": "The Peruvian Inca Orchid is a hairless dog from Peru, with a coated variety that is easy to forget. It is on this site only in the contested file: UKC-style sighthound-and-pariah thinking sometimes collects it, and a reader looking for 'all the dogs people call sighthounds' will search for it. It does not course hares for a living.",
+    "temperament": "Alert, affectionate with its people, and wary of cold. Hairless dogs need skin care and sunscreen. That is the practical fact.",
+    "size": "Three sizes in the FCI standard, from small to large. Quote that standard rather than a single height.",
+    "weight": "Scales with size.",
+    "coat": "Hairless, with a coated variety that is part of the same breed. Skin can be any color.",
+    "lifespan": "Often 12–14 years in club material. Teeth and skin are the care issues.",
+    "use": "Companion. Historically a household dog in Peru, not a Greyhound.",
+    "sections": [
+      {"id": "why", "heading": "Why it is here, in one paragraph", "paragraphs": ["Sighthound lists that include every breed a coursing club or a pariah group has ever waved through will eventually name the Peruvian hairless dog. The FCI does not put it in Group 10. It has no history as a specialized running hound. The honest page is a short one that says so, shows a licensed photograph of a standing dog, and points back to the breeds that actually hunt by speed. Hairlessness is a genetic trait shared with other American hairless dogs. It is not a sighthound feature."]}
+    ],
+    "facts": ["Contested placement. Not a gazehound by job.", "Hairless and coated varieties are one breed.", "Three sizes.", "Skin care is the welfare issue, not lure coursing."],
+    "sources": [{"title": "English Wikipedia, Sighthound (controversial list)", "url": "https://en.wikipedia.org/wiki/Sighthound"}]
+  },
+  {
+    "slug": "rhodesian-ridgeback",
+    "name": "Rhodesian Ridgeback",
+    "aka": ["African Lion Hound"],
+    "status": "brief",
+    "category": "contested",
+    "regions": ["Africa"],
+    "originPlace": "Southern Africa",
+    "originNote": "A South African hunting dog with a ridge of reverse hair, used to find and hold lions and other game. Sight and scent. FCI Group 6, not Group 10.",
+    "recognition": "FCI Group 6. AKC Hound Group. Not a sighthound in the FCI sense. Listed because some coursing discussions and the 'lion hound' nickname pull it into the argument.",
+    "summary": "The Rhodesian Ridgeback is a powerful African hound that hunts with its eyes and its nose and was asked to bay lion until the hunter arrived. It is not a sighthound. It is in the contested section so the nickname does not win by default.",
+    "temperament": "Dignified, reserved with strangers, and strong. A Ridgeback who has not been taught manners is a large problem.",
+    "size": "A large hound. Males often 63–69 cm and females 61–66 cm in the usual standards. Confirm the current text.",
+    "weight": "A substantial dog, often 30–40 kg depending on sex. Not a fine sighthound weight.",
+    "coat": "Short, wheaten shades, with the ridge of hair growing the wrong way along the spine. Dermoid sinus is associated with the ridge and is the breed-specific surgical issue.",
+    "lifespan": "Often 10–12 years.",
+    "use": "Hunting and guarding in southern Africa. Companion and conformation dog now. Some clubs allow Ridgebacks to try lure coursing; that invitation is not a change of group.",
+    "sections": [
+      {"id": "not", "heading": "The lion hound is still not a Greyhound", "paragraphs": ["Colonial hunters in southern Africa wanted a dog who could track, keep up, and hold a lion at bay without being killed immediately. The Ridgeback, built from European hunting dogs and local dogs, was one answer. The work uses speed and it uses scent. FCI Group 6 is the hound group for that kind of dog. Writers who define sighthound as 'hunts with the eyes at all' will sometimes drag the breed across the line. This page leaves it on the contested side of the line.", "A breed-club rescue exists in the United States through the Rhodesian Ridgeback Club of the United States, but the specific rescue URL checked for this edition did not resolve. The club homepage did. Rather than link the general club as if it were a rescue listing, the rescue directory omits it until a working rescue page is confirmed."]}
+    ],
+    "facts": ["Group 6, not Group 10.", "The ridge is the marker and also the dermoid-sinus risk.", "Lion hunting is historical work, not a modern sport this site will describe how to do.", "No rescue URL passed the link check, so none is listed."],
+    "sources": [
+      {"title": "Rhodesian Ridgeback Club of the United States (club site; rescue path not verified)", "url": "https://rrcus.org/"},
+      {"title": "English Wikipedia, Sighthound (controversial list)", "url": "https://en.wikipedia.org/wiki/Sighthound"}
+    ]
+  },
+  {
+    "slug": "thai-ridgeback",
+    "name": "Thai Ridgeback",
+    "aka": ["Mah Thai Lang Ahn"],
+    "status": "brief",
+    "category": "contested",
+    "regions": ["East Asia"],
+    "originPlace": "Thailand",
+    "originNote": "A primitive Thai dog with a ridge, used as a hunter and a guard. FCI Group 5. Not a sighthound by specialty, included because ridgeback and primitive lists get mixed into sighthound talk.",
+    "recognition": "FCI Group 5. Not Group 10.",
+    "summary": "The Thai Ridgeback is an old Thai hunting and guard dog with the same kind of spinal ridge as the Rhodesian dog and a different history. It is muscular, prick-eared, and short-coated. It is in the contested file for the same reason as the other ridgeback: people sorting 'primitive hunters' sometimes drop it into a sighthound pile.",
+    "temperament": "Reserved, protective, and energetic. A poor choice for someone who wanted a Greyhound's off-switch.",
+    "size": "Medium. Males often around 56–61 cm and females a little less in club standards. Check the current FCI text.",
+    "weight": "Athletic, not giant.",
+    "coat": "Short. The ridge is required. Colors include red, black, blue, and fawn.",
+    "lifespan": "Often 12–14 years in breed descriptions.",
+    "use": "Hunting and guarding in Thailand.",
+    "sections": [
+      {"id": "file", "heading": "Primitive, ridged, and not Group 10", "paragraphs": ["The FCI places the Thai Ridgeback with primitive breeds. The photograph shows the short red coat, erect ears, and a tail carried in a curve. The ridge itself may be hard to see from the side, which the caption says. Nothing in the dog's job description is 'outrun a hare on the open down.' Keeping the page short is the point. A reader who arrived from a sighthound list gets the correction without a fake coursing history."]}
+    ],
+    "facts": ["Group 5. Ridge required.", "Guard and hunt, not specialized coursing.", "Do not treat it as a small Rhodesian Ridgeback. The histories differ.", "The side-view photo may hide the ridge."],
+    "sources": [{"title": "English Wikipedia, Thai Ridgeback", "url": "https://en.wikipedia.org/wiki/Thai_Ridgeback"}]
+  },
+  {
+    "slug": "tesem",
+    "name": "Tesem",
+    "aka": ["Ancient Egyptian hunting dog"],
+    "status": "brief",
+    "category": "historical",
+    "regions": ["Africa", "Middle East"],
+    "originPlace": "Ancient Egypt",
+    "originNote": "A prick-eared, curled-tail hunting dog pictured in Egyptian art for thousands of years. Extinct as a living breed. Not a Pharaoh Hound and not a Basenji, though both have been recruited as its heir.",
+    "recognition": "None. It is an archaeological and art-historical type, not a standard.",
+    "summary": "Tesem is the name used for the sighthound-like dog in ancient Egyptian images: erect ears, a curled tail, a light body. It is the picture behind a lot of modern marketing. The picture is real. The claim that any living breed is an unchanged Tesem is not.",
+    "temperament": "Unknown. Art is not a temperament test.",
+    "size": "Variable in the art. Do not convert a wall painting into centimeters.",
+    "weight": "Unknown.",
+    "coat": "Depicted short and smooth, often with a light color and a tightly curled tail.",
+    "lifespan": "Extinct as a population.",
+    "use": "Hunting, in the scenes: gazehounds accompanying hunters, sometimes on leads, sometimes in the field.",
+    "culture": [{ "href": "/culture#egypt", "label": "What Egyptian art does and does not prove" }],
+    "sections": [
+      {"id": "art", "heading": "Art, then a long silence", "paragraphs": ["Egyptian tombs and objects show a consistent hunting dog for a very long time: square-ish, prick-eared, tail curled over the back. Modern writers named that type Tesem. It is reasonable to call it a sighthound in the functional sense that the pictures are about the chase. It is not reasonable to point at a Maltese rabbit dog or a Congolese Basenji and declare the portrait solved. Both living breeds have been given that honor. Neither comes with a three-thousand-year pedigree.", "The drawing on this page is a line illustration of the type, not a photograph and not a museum object. It is here so the historical page has a picture that is actually licensed, with the caption keeping the distance."]}
+    ],
+    "facts": ["An art-historical type, not a breed you can buy.", "The curled tail and prick ears are the markers in the images.", "Pharaoh Hound and Basenji have both been cast as the Tesem. Both claims fail.", "The image in the repository is a drawing."],
+    "sources": [
+      {"title": "English Wikipedia, Tesem", "url": "https://en.wikipedia.org/wiki/Tesem"},
+      {"title": "FCI Pharaoh Hound standard, origin Malta, for the contrast", "url": "https://www.fci.be/Nomenclature/Standards/248g05-en.pdf"}
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import { breeds, countries, rescues, usStates } from '../lib/content';
+---
+<Base
+  title="Rescue directory"
+  description="Sighthound and breed rescue organizations verified against their own websites, filterable by breed, country, and US state."
+>
+  <div class="wrap">
+    <p class="kicker">Directory · checked 3 December 2026</p>
+    <h1>Rescues</h1>
+    <p class="lede">
+      {rescues.length} organizations. Each link was opened and matched to the group named here. US groups are tagged with the states their own sites describe. Empty states are omitted rather than filled with guesses. Greyhound coverage is the deepest. Most landraces have no verified breed rescue.
+    </p>
+    <div class="filters">
+      <label class="meta-label" for="breed">Breed</label>
+      <select id="breed">
+        <option value="all">All breeds</option>
+        <option value="sighthound-general">Broader sighthound groups</option>
+        {breeds.map((breed) => (
+          <option value={breed.slug}>{breed.name}</option>
+        ))}
+      </select>
+      <label class="meta-label" for="country">Country</label>
+      <select id="country">
+        <option value="all">All countries</option>
+        {countries.map((country) => <option value={country}>{country}</option>)}
+      </select>
+      <label class="meta-label" for="state">US state</label>
+      <select id="state">
+        <option value="all">All states</option>
+        {usStates.map((state) => <option value={state}>{state}</option>)}
+      </select>
+      <p class="count" id="rescue-count" aria-live="polite"></p>
+    </div>
+    <div id="rescue-list">
+      {rescues.map((rescue) => (
+        <article
+          class="rescue-card"
+          data-rescue
+          data-breeds={rescue.breeds.join(' ')}
+          data-general={rescue.generalSighthound ? 'yes' : 'no'}
+          data-country={rescue.country}
+          data-states={rescue.states.join('|')}
+        >
+          <h2><a href={rescue.url}>{rescue.name}</a></h2>
+          <p>{rescue.summary}</p>
+          <p class="credit">
+            {rescue.country}{rescue.states.length ? ` · ${rescue.states.join(', ')}` : ''} · {rescue.area} · Verified {rescue.lastVerified}
+          </p>
+        </article>
+      ))}
+    </div>
+    <p class="empty" id="rescue-empty" hidden>No verified rescue matches those filters.</p>
+  </div>
+</Base>
+<script>
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-rescue]')];
+  const breed = document.querySelector<HTMLSelectElement>('#breed');
+  const country = document.querySelector<HTMLSelectElement>('#country');
+  const state = document.querySelector<HTMLSelectElement>('#state');
+  const count = document.querySelector('#rescue-count');
+  const empty = document.querySelector<HTMLElement>('#rescue-empty');
+
+  function apply() {
+    let shown = 0;
+    for (const card of cards) {
+      const breeds = (card.dataset.breeds || '').split(' ');
+      const breedValue = breed?.value || 'all';
+      const breedOk =
+        breedValue === 'all' ||
+        (breedValue === 'sighthound-general' && card.dataset.general === 'yes') ||
+        breeds.includes(breedValue);
+      const countryOk = !country || country.value === 'all' || card.dataset.country === country.value;
+      const states = (card.dataset.states || '').split('|').filter(Boolean);
+      const stateOk = !state || state.value === 'all' || states.includes(state.value);
+      const visible = breedOk && countryOk && stateOk;
+      card.hidden = !visible;
+      if (visible) shown += 1;
+    }
+    if (count) count.textContent = `${shown} of ${cards.length} shown`;
+    if (empty) empty.hidden = shown !== 0;
+  }
+
+  breed?.addEventListener('change', apply);
+  country?.addEventListener('change', apply);
+  state?.addEventListener('change', apply);
+  apply();
+</script>

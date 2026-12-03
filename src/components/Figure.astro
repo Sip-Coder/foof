@@ -1,0 +1,20 @@
+---
+import type { ImageCredit } from '../lib/types';
+interface Props {
+  image: ImageCredit;
+  alt: string;
+  caption?: string;
+}
+const { image, alt, caption } = Astro.props;
+const note = caption || image.description || `Photograph of ${alt}.`;
+---
+<figure class="figure">
+  <img src={image.src} alt={alt} width="1200" height="800" />
+  <figcaption>
+    {note}
+    <span class="credit">
+      Photo: {image.author}. License: <a href={image.licenseUrl || image.sourceUrl}>{image.license}</a>.
+      File: <a href={image.sourceUrl}>{image.file}</a> on Wikimedia Commons.
+    </span>
+  </figcaption>
+</figure>
