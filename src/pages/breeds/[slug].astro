@@ -44,21 +44,26 @@ const related = relatedBreedsFor(breed);
       </div>
     )}
     <div class="layout">
+      <aside class="reading-rail" aria-label="Article tools">
+        <details class="toc-panel" open>
+          <summary>On this page</summary>
+          <nav class="toc" aria-label="On this page">
+            <ol>
+              {breed.sections.map((section) => (
+                <li><a href={`#${section.id}`}>{section.heading}</a></li>
+              ))}
+              <li><a href="#facts">Details that surprise people</a></li>
+              {gallery.length > 0 && <li><a href="#photo-gallery">Photo gallery</a></li>}
+              <li><a href="#related">Related breeds</a></li>
+              {breed.gsod && <li><a href="#scream">The scream of death</a></li>}
+              <li><a href="#rescues">Rescues</a></li>
+              <li><a href="#sources">Sources</a></li>
+            </ol>
+          </nav>
+        </details>
+        <FactBox breed={breed} />
+      </aside>
       <div class="prose">
-        <nav class="toc" aria-label="On this page">
-          <h2>On this page</h2>
-          <ol>
-            {breed.sections.map((section) => (
-              <li><a href={`#${section.id}`}>{section.heading}</a></li>
-            ))}
-            <li><a href="#facts">Details that surprise people</a></li>
-            {gallery.length > 0 && <li><a href="#photo-gallery">Photo gallery</a></li>}
-            <li><a href="#related">Related breeds</a></li>
-            {breed.gsod && <li><a href="#scream">The scream of death</a></li>}
-            <li><a href="#rescues">Rescues</a></li>
-            <li><a href="#sources">Sources</a></li>
-          </ol>
-        </nav>
         {breed.sections.map((section) => (
           <section id={section.id}>
             <h2>{section.heading}</h2>
@@ -95,7 +100,6 @@ const related = relatedBreedsFor(breed);
           </ol>
         </section>
       </div>
-      <FactBox breed={breed} />
     </div>
   </article>
 </Base>

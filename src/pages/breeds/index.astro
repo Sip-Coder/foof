@@ -33,7 +33,7 @@ const categories = Object.entries(categoryLabel);
       </div>
       <p class="count" id="breed-count" aria-live="polite"></p>
     </div>
-    <div class="card-grid" id="breed-grid">
+    <div class="card-grid breed-grid" id="breed-grid">
       {breeds.map((breed) => {
         const image = images[breed.slug];
         return (
