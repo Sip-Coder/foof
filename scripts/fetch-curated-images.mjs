@@ -11,7 +11,6 @@ const leads = {
   bakhmull: 'Christopher-el-Bark.jpg',
   chippiparai: 'Nipper. 14 months old Chippiparai dog.jpg',
   'kritikos-lagonikos': 'The female Kritikos Lagonikos Artemis.jpg',
-  'mahratta-greyhound': 'Pashmi Hound Dog Show 2026 Ooty May26 A7CR 10774.jpg',
   'podenco-andaluz': 'Podenco andaluz.jpg',
   'silken-windsprite': 'Windsprite-red1.jpg',
 };
@@ -97,6 +96,9 @@ const galleries = {
     'Silkenwindhoundsilken-b&w1.jpg',
     'Silkenwindhoundsilken-r&w2.jpg',
   ],
+  'mudhol-hound': [
+    'Pashmi Hound Dog Show 2026 Ooty May26 A7CR 10774.jpg',
+  ],
   culture: [
     'A Greyhound in a Landscape.jpg',
     'Carl Reichert Persian Greyhounds.jpg',
@@ -112,6 +114,7 @@ const captionOverrides = {
   'Carl Reichert Persian Greyhounds.jpg': 'Persian Greyhounds, painted by Carl Reichert.',
   'Hi Dad.jpg': 'A first-cross Greyhound–Collie lurcher.',
   'Custer Staghounds.jpg': 'General Custer with documented American Staghounds in the foreground.',
+  'Pashmi Hound Dog Show 2026 Ooty May26 A7CR 10774.jpg': 'A Pashmi (feathered Mudhol/Caravan) hound at a 2026 Ooty dog show.',
 };
 
 const authorOverrides = {
@@ -234,7 +237,10 @@ const gallery = {};
 for (const [key, files] of Object.entries(galleries)) {
   gallery[key] = [];
   for (const [index, file] of files.entries()) {
-    const destination = path.join('public/images/gallery', `${key}-${index + 1}.webp`);
+    const filename = key === 'mudhol-hound'
+      ? 'mudhol-hound-pashmi-ooty.webp'
+      : `${key}-${index + 1}.webp`;
+    const destination = path.join('public/images/gallery', filename);
     const item = await download(file, destination);
     if (key === 'culture') item.kind = 'artwork';
     gallery[key].push(item);

@@ -400,7 +400,7 @@
     "file": "Kaikadi.jpg",
     "description": "Digital drawing of a Kaikadi. This dog breed belongs to the Terrier group, but it shows some similarities with the Whippet.",
     "wikipediaTitle": "Kaikadi dog",
-    "kind": "photograph",
+    "kind": "illustration",
     "width": 1620,
     "height": 2160,
     "bytes": 135046
@@ -592,17 +592,17 @@
     "bytes": 145124
   },
   "mahratta-greyhound": {
-    "src": "/images/breeds/mahratta-greyhound.webp",
-    "kind": "photograph",
-    "author": "Timothy A. Gonsalves",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pashmi_Hound_Dog_Show_2026_Ooty_May26_A7CR_10774.jpg",
-    "file": "Pashmi Hound Dog Show 2026 Ooty May26 A7CR 10774.jpg",
-    "description": "Pashmi hound, Dog Show 2026, Govt Arts College, Ooty, The Nilgiris, Tamil Nadu, India",
-    "width": 1600,
-    "height": 1280,
-    "bytes": 357330
+    "src": "/images/illustrations/mahratta-greyhound-illustration.webp",
+    "description": "Interpretive natural-history illustration of the short-coated historical Mahratta Greyhound type described in nineteenth-century sporting accounts.",
+    "kind": "illustration",
+    "author": "Illustration generated for Foof",
+    "license": "Original illustration",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "file": "mahratta-greyhound-illustration.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 307068
   },
   "podenco-andaluz": {
     "src": "/images/breeds/podenco-andaluz.webp",

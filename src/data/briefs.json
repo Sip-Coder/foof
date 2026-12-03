@@ -261,7 +261,7 @@
   {
     "slug": "mahratta-greyhound",
     "name": "Mahratta Greyhound",
-    "aka": ["Mahratta Hound", "Maratha Hound", "Pashmi"],
+    "aka": ["Mahratta Hound"],
     "status": "brief",
     "category": "historical",
     "regions": ["South Asia"],
@@ -278,7 +278,7 @@
     "sections": [
       {"id": "status", "heading": "A name that outlived the paperwork", "paragraphs": ["Lists of Indian breeds include the Mahratta Greyhound as a sighthound of Maharashtra and give it no kennel-club recognition. That is the whole reliable summary. Later dogs in the same country were described under Mudhol, Caravan, and other names. Conflating them would be tidy and possibly wrong. Leaving the Mahratta name on a historical card keeps it findable."]}
     ],
-    "facts": ["Historical. No verified modern registry.", "Not a synonym this site is willing to force onto the Mudhol.", "The lead photograph is identified as a Pashmi Hound, an alternate name used for this entry."],
+    "facts": ["Historical. No verified modern registry.", "Not a synonym this site is willing to force onto the Mudhol.", "No licensed photograph was found."],
     "sources": [{"title": "English Wikipedia, list of Indian dog breeds", "url": "https://en.wikipedia.org/wiki/List_of_dog_breeds_from_India"}]
   },
   {

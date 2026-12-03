@@ -16,6 +16,10 @@ const illustrations = {
     src: '/images/illustrations/patagonian-greyhound-illustration.webp',
     description: 'Editorial illustration of a wire-coated Patagonian hunting sighthound in open steppe; no licensed verified breed photograph was found.',
   },
+  'mahratta-greyhound': {
+    src: '/images/illustrations/mahratta-greyhound-illustration.webp',
+    description: 'Interpretive natural-history illustration of the short-coated historical Mahratta Greyhound type described in nineteenth-century sporting accounts.',
+  },
 };
 
 const descriptionOverrides = {
@@ -40,14 +44,13 @@ for (const [slug, credit] of Object.entries(images)) {
   delete credit.downloadUrl;
   delete credit.commonsCategories;
   credit.kind ||= 'photograph';
-  if (slug === 'kangaroo-hound' || slug === 'tesem') credit.kind = 'illustration';
+  if (slug === 'kangaroo-hound' || slug === 'tesem' || slug === 'kaikadi') credit.kind = 'illustration';
   if (credit.license === 'Public domain') credit.licenseUrl = PUBLIC_DOMAIN_URL;
   if (credit.sourceUrl) {
     credit.sourceUrl = credit.sourceUrl
       .replace('http://commons.wikimedia.org/', 'https://commons.wikimedia.org/')
       .replace('/wiki/File%3A', '/wiki/File:');
   }
-  if (slug === 'mahratta-greyhound') credit.author = 'Timothy A. Gonsalves';
   credit.description ||= descriptionOverrides[slug] || credit.file.replace(/\.[^.]+$/, '').replaceAll('_', ' ');
   const file = path.join('public', credit.src.replace(/^\//, ''));
   const metadata = await sharp(file).metadata();
