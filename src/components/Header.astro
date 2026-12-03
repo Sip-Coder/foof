@@ -1,5 +1,6 @@
 ---
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+import { stripBase, withBase } from '../lib/paths';
+const path = stripBase(Astro.url.pathname);
 const links = [
   ['/breeds', 'Breeds'],
   ['/about', 'About'],
@@ -14,13 +15,13 @@ function current(href: string) {
 ---
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="/">
+    <a class="brand" href={withBase("/")}>
       <span class="wordmark">FOOF</span>
       <small>Sighthound field notes</small>
     </a>
     <nav class="nav" aria-label="Primary">
       {links.map(([href, label]) => (
-        <a href={href} aria-current={current(href) ? 'page' : undefined}>{label}</a>
+        <a href={withBase(href)} aria-current={current(href) ? 'page' : undefined}>{label}</a>
       ))}
     </nav>
     <span class="tape" aria-hidden="true"><span class="rec"></span> REC · TAPE 01</span>

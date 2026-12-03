@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/paths';
 import type { ImageCredit } from '../lib/types';
 interface Props {
   image: ImageCredit;
@@ -9,7 +10,7 @@ const { image, alt, caption } = Astro.props;
 const note = caption || image.description || `Photograph of ${alt}.`;
 ---
 <figure class="figure">
-  <img src={image.src} alt={alt} width="1200" height="800" />
+  <img src={withBase(image.src)} alt={alt} width="1200" height="800" />
   <figcaption>
     {note}
     <span class="credit">

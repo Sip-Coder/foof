@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../../lib/paths';
 import Base from '../../layouts/Base.astro';
 import Figure from '../../components/Figure.astro';
 import FactBox from '../../components/FactBox.astro';
@@ -20,7 +21,7 @@ const alt = image?.description || `${breed.name}, a sighthound`;
 ---
 <Base title={breed.name} description={breed.summary}>
   <article class="wrap">
-    <p class="breadcrumb"><a href="/breeds">Breeds</a> / {breed.name}</p>
+    <p class="breadcrumb"><a href={withBase("/breeds")}>Breeds</a> / {breed.name}</p>
     <p class="kicker">{labelFor(breed)} · {breed.status === 'full' ? 'Long-form entry' : 'Short entry'}</p>
     <h1>{breed.name}</h1>
     {breed.aka.length > 0 && <p class="lede">Also called {breed.aka.join(', ')}.</p>}

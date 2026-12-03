@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../../lib/paths';
 import Base from '../../layouts/Base.astro';
 import { breeds, images, labelFor } from '../../lib/content';
 import { categoryLabel, regions } from '../../lib/types';
@@ -43,9 +44,9 @@ const categories = Object.entries(categoryLabel);
             data-category={breed.category}
             data-regions={breed.regions.join('|')}
           >
-            <a href={`/breeds/${breed.slug}`}>
+            <a href={withBase(`/breeds/${breed.slug}`)}>
               {image ? (
-                <img src={image.src} alt="" />
+                <img src={withBase(image.src)} alt="" />
               ) : (
                 <div class="ph">No verified photo</div>
               )}
