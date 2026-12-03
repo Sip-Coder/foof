@@ -11,7 +11,10 @@ const note = caption || image.description || `Photograph of ${alt}.`;
 const isIllustration = image.kind === 'illustration';
 ---
 <figure class="figure">
-  <img src={withBase(image.src)} alt={alt} width={image.width} height={image.height} decoding="async" />
+  <div class="media-frame">
+    <img src={withBase(image.src)} alt={alt} width={image.width} height={image.height} decoding="async" />
+    <span class="screen-lines" aria-hidden="true"></span>
+  </div>
   <figcaption>
     {isIllustration && <strong>Illustration, not a photograph.</strong>} {note}
     <span class="credit">

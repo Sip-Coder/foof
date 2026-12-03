@@ -17,14 +17,17 @@ const { images, name, id = 'photo-gallery', heading = 'Photo gallery' } = Astro.
     <div class="gallery-grid">
       {images.map((image) => (
         <figure>
-          <img
-            src={withBase(image.src)}
-            alt={`${name}: ${image.description}`}
-            width={image.width}
-            height={image.height}
-            loading="lazy"
-            decoding="async"
-          />
+          <div class="gallery-screen">
+            <img
+              src={withBase(image.src)}
+              alt={`${name}: ${image.description}`}
+              width={image.width}
+              height={image.height}
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="screen-lines" aria-hidden="true"></span>
+          </div>
           <figcaption>
             {image.description}
             <span class="credit">
