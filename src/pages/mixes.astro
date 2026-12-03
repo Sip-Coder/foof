@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import { breeds, images } from '../lib/content';
+
+const slugs = ['lurcher', 'longdog', 'american-staghound', 'kangaroo-hound', 'silken-windhound', 'silken-windsprite'];
+const picks = slugs.map((slug) => breeds.find((breed) => breed.slug === slug)).filter((breed) => breed !== undefined);
+---
+<Base
+  title="Lurchers and mixes"
+  description="Lurchers, longdogs, staghounds, and the modern feathered sighthounds that are not varieties of the Whippet."
+>
+  <article class="wrap prose">
+    <p class="kicker">Crosses and created breeds</p>
+    <h1>Lurchers, longdogs, and the dogs people confuse with them.</h1>
+    <p>
+      A lurcher is a sighthound crossed with a dog who is not a sighthound. A longdog is a sighthound crossed with another sighthound. Those two sentences are the whole classification, and classified ads ignore them every day. The American Staghound and the historical kangaroo dog are named longdog traditions, tied to a place and a quarry. The Silken Windhound is not a cross you make in a barn this year. It is a breed with a founder, a stud book, and a UKC recognition. The Silken Windsprite is a different small feathered dog, once marketed as a longhaired Whippet, which it is not.
+    </p>
+    <p>
+      None of the crosses have an FCI standard. That is not a gap to be fixed by inventing one. The moment the lurcher has one height and one coat, it has stopped being the tool hunters actually breed. Rescue, in Britain, is where a lot of these dogs end up. <a href="/rescues">Forever Hounds Trust</a> is the organization verified for greyhounds, lurchers, and other sighthounds.
+    </p>
+    <div class="card-grid">
+      {picks.map((breed) => {
+        const image = images[breed.slug];
+        return (
+          <article class="card">
+            <a href={`/breeds/${breed.slug}`}>
+              {image ? <img src={image.src} alt="" /> : <div class="ph">No verified photo</div>}
+              <div class="card-body">
+                <h2>{breed.name}</h2>
+                <p>{breed.summary}</p>
+              </div>
+            </a>
+          </article>
+        );
+      })}
+    </div>
+  </article>
+</Base>

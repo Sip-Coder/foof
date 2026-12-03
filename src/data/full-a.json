@@ -1,0 +1,426 @@
+[
+  {
+    "slug": "greyhound",
+    "name": "Greyhound",
+    "aka": ["English Greyhound"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["British Isles"],
+    "originPlace": "Great Britain",
+    "originNote": "The FCI names Great Britain as the country of origin. The type is much older than the modern kennel club and was already the coursing hound of medieval Europe.",
+    "recognition": "FCI Group 10, standard No. 158, definitive. Also recognized by the AKC, The Kennel Club, and racing registries that are separate from the show stud book.",
+    "summary": "The Greyhound is the sighthound reduced to a job: see the quarry, close the distance, and finish the chase. Show dogs, track dogs, and retired racers are the same breed on paper and often quite different animals in the hand.",
+    "temperament": "Kennel profiles describe a gentle, quiet house dog with a strong chase reflex. Many ex-racers have never climbed stairs, met a glass door, or been asked to live with a cat.",
+    "size": "FCI ideal height: males 71–76 cm, females 68–71 cm.",
+    "weight": "Not set in the FCI standard. Fit adults are often around 27–32 kg; condition matters more than a target weight.",
+    "coat": "Short, fine, and close. Almost any color is accepted, including particolor and brindle.",
+    "lifespan": "Commonly described as about 10–14 years. Bone cancer and dental disease show up often in retired racing dogs.",
+    "use": "Coursing hare, then oval-track racing, lure coursing, and companionship. The chase instinct does not retire when the dog does.",
+    "gsod": true,
+    "culture": [
+      { "href": "/culture#medieval", "label": "Medieval greyhounds and forest law" },
+      { "href": "/culture#britain", "label": "Chaucer, Shakespeare, and the slips" },
+      { "href": "/culture#modern", "label": "Track racing and the couch" }
+    ],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Where it comes from",
+        "paragraphs": [
+          "The FCI standard gives the Greyhound's origin as Great Britain. That is the modern patron country, not the first time a dog of this shape ran. Roman writers already described a Celtic coursing hound, the vertragus, and skeletal remains from early medieval Central Europe have been compared genetically with living Greyhounds. The breed people show and race today was shaped in Britain, where coursing clubs and, later, the kennel clubs wrote down what a Greyhound ought to be.",
+          "The English name is older than the kennel club too. Old English had grighund. Later writers argued about whether the first syllable meant Greek, or dog, or something else. The argument is not settled, and it does not need to be: by the later Middle Ages a greyhound was a specific kind of hunting dog, lean and fast, and in some forest laws it was a dog of people with status."
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "History",
+        "paragraphs": [
+          "For centuries the work was open-field coursing, usually hare, with the dogs slipped in pairs and judged on how they ran as much as on whether they killed. That sport produced the show Greyhound when dog shows arrived in the nineteenth century. Track racing is a different invention. A mechanical lure, widely traced to Owen Patrick Smith's experiments in the early twentieth century, let a dog chase a fake quarry around an oval while a crowd bet on the result. Racing Greyhounds and bench Greyhounds drifted apart. A dog who has run on a track may be the right height and the right shape and still have no manners a show handler would recognize.",
+          "When tracks closed, the dogs did not vanish. Adoption groups in the United States, Britain, Ireland, Australia, and New Zealand built a second life for ex-racers: dental work, a soft bed, and a household that had to be taught that a Greyhound can clear a fence after a squirrel without meaning anything personal by it. That is why this site's rescue directory is thickest on the Greyhound page. The breed's modern story is as much about retirement as it is about the race."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "Body, coat, and temperament",
+        "paragraphs": [
+          "The standard wants a dog built to gallop: long legs, a deep chest, a tucked waist, a long second thigh, and a back that can flex. In a double-suspension gallop there are two moments with no paw on the ground, a gathered one and a fully extended one. Greyhounds make the extended float obvious. The coat is short enough that weather goes straight through it. A racing jacket or a house coat is not a costume; thin dogs get cold.",
+          "In the house the reputation is earned. Greyhounds sleep a lot. They are often friendly with people and selective about other dogs, and a great many of them cannot be trusted with cats or small dogs unless they have been carefully tested. The quiet is part of the surprise. A dog who barely barks can still produce the high scream described below."
+        ]
+      },
+      {
+        "id": "facts",
+        "heading": "What is easy to get wrong",
+        "paragraphs": [
+          "Greyhound bloodwork does not use the same reference intervals as a Labrador's. A review of sighthound clinical pathology describes higher red-cell values, lower platelet counts, and thyroid numbers that look low on a generic panel. A vet who does not know the breed can chase a disease the dog does not have. The same paper is a better source for that claim than folklore about Greyhounds being a different species.",
+          "Show, race, and adoption Greyhounds are one breed and several populations. Buying a puppy from show lines and adopting a four-year-old racer are both legitimate ways to live with a Greyhound. They are not the same experience. And a Greyhound who screams is not, by that sound alone, dying. Read the scream section, and still call a vet if the pain stays."
+        ]
+      }
+    ],
+    "facts": [
+      "The FCI height is 71–76 cm for males and 68–71 cm for females. Weight is not in that standard.",
+      "Track racing and show breeding split the breed into populations that can look similar and behave differently.",
+      "Sighthound blood panels need sighthound reference ranges. Low platelets or a 'low' thyroid on a generic chart may be normal.",
+      "The greyhound scream of death is a real, well-named overreaction. It is not a diagnosis, and a scream plus a real injury still needs a vet.",
+      "Chaucer's Monk keeps greyhounds 'as swift as fowel in flight.' Shakespeare's Henry V lines the soldiers up 'like greyhounds in the slips.'"
+    ],
+    "sources": [
+      { "title": "FCI standard No. 158, Greyhound", "url": "https://www.fci.be/Nomenclature/Standards/158g10-en.pdf" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" },
+      { "title": "American Kennel Club, Greyhound", "url": "https://www.akc.org/dog-breeds/greyhound/" },
+      { "title": "Zaldívar-López et al., Clinical pathology of Greyhounds and other sighthounds, Veterinary Clinical Pathology, 2011", "url": "https://doi.org/10.1111/j.1939-165X.2011.00360.x" },
+      { "title": "Greyhounds As Pets NSW, The Greyhound Scream of Death", "url": "https://www.gapnsw.com.au/news/2022-05-15/the-greyhound-scream-of-death-gsod" },
+      { "title": "Greyhound Rescue (Sydney), Greyhound glossary", "url": "https://greyhoundrescue.com.au/2023/04/12/greyhound-glossary-part-one/" }
+    ]
+  },
+  {
+    "slug": "whippet",
+    "name": "Whippet",
+    "aka": ["Snapdog"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["British Isles"],
+    "originPlace": "Great Britain, especially northern England",
+    "originNote": "A Victorian sporting dog of miners and mill towns, built to race a short straight or a bend, then go home to a small house.",
+    "recognition": "FCI Group 10, standard No. 162, definitive. Recognized by the AKC and The Kennel Club.",
+    "summary": "The Whippet is a small sighthound invented for amateur racing, not a Greyhound that was shrunk. The outline rhymes with the Greyhound. The scale, the people who made the breed, and the way it lives now do not.",
+    "temperament": "Club descriptions say affectionate, quiet indoors, and fast enough outdoors that a fence is not optional. Many are content apartment dogs if they get a real chance to sprint.",
+    "size": "FCI desirable height: dogs 47–51 cm, bitches 44–47 cm.",
+    "weight": "Not fixed in the FCI standard. A fit Whippet looks lighter than its rib spring suggests.",
+    "coat": "Short, fine, and close. Any color or mixture.",
+    "lifespan": "Often given as 12–15 years, longer than the giant sighthounds.",
+    "use": "Straight and oval amateur racing, lure coursing, and companionship. The old job was rag racing: a short dash after a waved cloth.",
+    "culture": [{ "href": "/culture#britain", "label": "The poor man's racehorse" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Where it comes from",
+        "paragraphs": [
+          "The Whippet is a British breed of the nineteenth century, associated with the industrial north of England. Workers who could not keep a Greyhound or a coursing kennel wanted a dog who could race on a path, a track between houses, or a marked straight. Small Greyhound-type dogs, terriers, and whatever else ran fast were in the mixture. By the time kennel clubs wrote a standard, the Whippet was its own breed, not a size class of Greyhound.",
+          "The name is disputed in the pleasant way of dog etymology. One story is that handlers whipped a rag to urge the dog on, and the dog became a Whippet. Another links the word to an older term for a small yelping dog. Either way, 'snapdog' survives as a nickname for the short-race animal."
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "History",
+        "paragraphs": [
+          "Rag racing was a poor man's sport and a serious one. Dogs were handicapped by weight or by distance, slipped, and judged on who hit the rag. When formal dog shows and amateur racing clubs took the breed up, the Whippet gained a standard and lost some of the roughness of the path races. It never became a fragile toy. The FCI standard still describes a muscular dog of power and balance, moderate size, and a short close coat.",
+          "In the twentieth century the Whippet became one of the most successful dual-purpose sighthounds: a dog who can win a coursing title and also sleep through a dinner party. A longhaired dog sold as a 'longhaired Whippet' is not this breed. That animal is a separate and argued-over population, covered on the Silken Windsprite page. The Whippet standard is a smooth coat."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "What the dog is like",
+        "paragraphs": [
+          "Dogs stand 47–51 cm and bitches 44–47 cm in the FCI standard. That is small enough for a terraced house and large enough that a loose dog in a park is a hazard to anything that moves. The chest is deep, the waist is tucked, and the back can arch in the gallop the way a Greyhound's does. They feel the cold. A coat on a Whippet in January is ordinary care, not spoiling.",
+          "Temperament write-ups from breed clubs emphasize affection and a low indoor volume. They also emphasize prey drive. A Whippet who is 'good with the cat' was selected and introduced, not born that way by breed right. The same sighthound bloodwork quirks that affect Greyhounds are worth mentioning to a vet, even though the research is strongest for the larger racing dog."
+        ]
+      }
+    ],
+    "facts": [
+      "The breed was made for rag racing in industrial Britain, which is why it is sometimes called the poor man's racehorse.",
+      "It is not a miniature Greyhound. The standards are separate, and the desirable heights do not overlap.",
+      "A long coat is not a Whippet variety. See Silken Windsprite and Silken Windhound.",
+      "They are often quiet indoors and extremely fast for about twenty seconds, which is the whole plot."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 162, Whippet", "url": "https://www.fci.be/Nomenclature/Standards/162g10-en.pdf" },
+      { "title": "American Whippet Club, finding a Whippet", "url": "https://www.americanwhippetclub.org/about-whippets/how-to-find-a-whippet/" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  },
+  {
+    "slug": "italian-greyhound",
+    "name": "Italian Greyhound",
+    "aka": ["Piccolo Levriero Italiano"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Europe", "Mediterranean"],
+    "originPlace": "Italy",
+    "originNote": "The FCI name is Piccolo Levriero Italiano. Small greyhound-type companions appear in southern European art long before the modern standard, which is Italian.",
+    "recognition": "FCI Group 10, standard No. 200, definitive. Recognized by the AKC in the Toy Group, which already tells you the modern job.",
+    "summary": "A toy in the AKC and a sighthound in the FCI. The Italian Greyhound is a very small coursing type that has lived as a companion for centuries, with bones and a coat that were never meant for a rough yard.",
+    "temperament": "Playful, attached to people, and often nervous if undersocialized. They are sighthounds in the chase and lap dogs in the furniture.",
+    "size": "FCI height at the withers: 32–38 cm for both sexes.",
+    "weight": "FCI maximum: 5 kg for males and females.",
+    "coat": "Short, fine, and silky. All colors are accepted in the FCI standard except those it lists as undesirable in the full text; the dog should look elegant, not coarse.",
+    "lifespan": "Often 12–15 years, with broken legs and dental trouble as the practical health themes.",
+    "use": "Companionship first. Some compete in lure coursing scaled to their size. They are not racing Greyhounds.",
+    "culture": [{ "href": "/culture#medieval", "label": "Small hounds in court art" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Where it comes from",
+        "paragraphs": [
+          "The FCI gives the origin as Italy and the name as Piccolo Levriero Italiano. Small, fine sighthounds turn up in Italian and wider European portraits from the Renaissance onward, sitting on cushions and laps. How direct the line is from any one painted dog to the modern stud book is the usual sighthound problem: the shape is old, the closed breed is not.",
+          "English speakers have muddied this for a long time by calling any small Greyhound an Italian greyhound. The standardized breed is the one with the FCI number, the 32–38 cm height, and the 5 kg ceiling. A skinny Whippet is not an Italian Greyhound, and a rescued racing Greyhound is not a 'big IG.'"
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "History",
+        "paragraphs": [
+          "Courts liked a dog who looked like a hunter and lived like a pet. The Italian Greyhound's recorded European life is that compromise. By the nineteenth century it was a fashionable companion, fragile enough that breeders and vets have spent the years since arguing about how light is too light. The FCI answered part of that by capping weight at 5 kg and height at 38 cm, and by calling anything outside 32–38 cm a disqualifying fault.",
+          "The AKC files the breed with the toys. That classification annoys people who course them, and it is also a fair description of how most of them live. They are allowed on sofas. They are not well designed for being sat on."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "A body with very little margin",
+        "paragraphs": [
+          "There is almost no fat and not much coat. They shiver when they are cold, excited, or both, and the shiver is not automatically fear. They break legs jumping from furniture more often than a sturdier dog of the same ambition. Houses that live with them learn to block the gap behind the couch and to keep a coat by the door.",
+          "The sighthound reflexes are still there at 4 kg. A rustling leaf can start a sprint that ends in a wall. They are often intensely attached to their people and can be sharp or timid with strangers if they have not met many. Anesthesia and drug doses need a vet who treats small sighthounds on purpose; this is a practical warning, not a claim that they cannot be anesthetized."
+        ]
+      }
+    ],
+    "facts": [
+      "The FCI maximum weight is 5 kg. A heavier dog is outside the standard even if it looks like the breed.",
+      "Shivering is common and is not, by itself, proof that the dog is afraid.",
+      "Broken legs from furniture jumps are a routine part of living with the breed.",
+      "AKC Toy Group and FCI sighthound group are both official. They are describing the same dog from different rooms."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 200, Italian Sighthound", "url": "https://www.fci.be/Nomenclature/Standards/200g10-en.pdf" },
+      { "title": "Italian Greyhound Club of America, rescue pointer", "url": "https://italiangreyhound.org/find-an-ig/rescue/" },
+      { "title": "Italian Greyhound Rescue Foundation", "url": "https://www.igrescue.com/" }
+    ]
+  },
+  {
+    "slug": "saluki",
+    "name": "Saluki",
+    "aka": ["Persian Greyhound", "Gazelle Hound", "Tazi (as a regional name, not the Kazakh Tazy breed)"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Middle East"],
+    "originPlace": "Middle East, under FCI patronage",
+    "originNote": "The FCI does not pin the Saluki to one modern state. Feathered and smooth dogs of this type were kept across the Middle East for coursing gazelle and hare, often with falcons.",
+    "recognition": "FCI Group 10, standard No. 269, section for long-haired or fringed sighthounds. The standard explicitly includes a fringed variety and a smooth variety.",
+    "summary": "A desert coursing hound whose age is real and whose legends are larger than the archaeology. Feathered and smooth Salukis are one breed. The word tazi, used from Persia into Central Asia, is a name for this kind of dog and also, now, the name of a separate FCI breed from Kazakhstan.",
+    "temperament": "Reserved with strangers, attached to their own people, and built to chase. They are not the clowning house Greyhound.",
+    "size": "FCI: average height 58–71 cm, bitches proportionally smaller.",
+    "weight": "Not a fixed standard weight. Desert-bred and show dogs vary with the work they were kept for.",
+    "coat": "Smooth, or feathered on ears, tail, backs of the legs, and sometimes the thighs. Both are Salukis.",
+    "lifespan": "Often 12–14 years. Some lines are notably long-lived for sighthounds; that is a tendency, not a promise.",
+    "use": "Coursing gazelle, hare, and fox, frequently with a hawk. Today also lure coursing and companionship.",
+    "culture": [
+      { "href": "/culture#near-east", "label": "Desert hounds and the tent" },
+      { "href": "/culture#persia", "label": "Falconry and the tazi" }
+    ],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Where it comes from",
+        "paragraphs": [
+          "The FCI standard's origin line is 'Middle East,' with the federation holding patronage rather than a single country. That matches the dog. Saluki-type hounds were the hunting dogs of Bedouin and of Persian, Arab, and wider Southwest Asian courts. They were run at gazelle and hare in open country where a scent hound's nose is less useful than a long view and a burst of speed. Hunting with falcons put the dog and the bird on the same quarry.",
+          "A skeleton from Tell Brak, in Syria, is often cited as an early sighthound-shaped dog, about 4,000 years old and roughly Saluki-sized. It is evidence of an old type, not a pedigree back to a named Saluki. The names Saluki and Sloughi are both sometimes linked to the Seleucid world or to the Yemeni place-name Saluq. Linguists do not all agree. Treat the pretty etymology as a story with a source, not as a fact you can put on a map."
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "History, feathers, and the tent",
+        "paragraphs": [
+          "A story repeated across breed histories says that to the Bedouin the Saluki was a clean animal and a gift, allowed in the tent when other dogs were not. It is a widely reported tradition, and it explains why Western travelers wrote about these hounds differently from pariah dogs. It is still a generalization about many communities over a long time. The useful part is that the Saluki was a valued hunting partner, not a discarded village dog, and that people bred for the run rather than for a kennel-club outline.",
+          "European and American show culture met the Saluki in the early twentieth century and did what it usually does: it froze a variety of working dogs into a standard. The FCI kept both the fringed and the smooth coat, which is more honest than many breed splits. 'Persian Greyhound' is an English alias that points at the right region and the wrong precision. A Saluki is not a Greyhound, and Persia was one home among several."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "The dog in front of you",
+        "paragraphs": [
+          "The standard allows a wide height band, 58–71 cm on average, because the working dogs were not one size. The head is long and narrow, the ears are mobile, and the body is dry rather than the Greyhound's more loaded thigh. Feathering, when it is there, is not the Afghan's blanket of hair. It is furnishings on a short coat. Smooth Salukis can be mistaken for a small Greyhound by people who have only seen the feathered variety on a calendar.",
+          "They are often aloof. A Saluki who does not greet your guest is frequently doing the breed correctly. They need room to run and a fence that assumes they can jump. Cats and small dogs are quarry until proven otherwise. Show Salukis and dogs imported from desert lines can look like cousins rather than clones; both sit inside a breed that was always a landrace with a job."
+        ]
+      },
+      {
+        "id": "names",
+        "heading": "Saluki, Sloughi, Tazi, Tazy",
+        "paragraphs": [
+          "These names get welded together in English and they should not be. The Sloughi is the North African short-coated sighthound, FCI No. 188, patron Morocco. The Saluki is the Middle Eastern hound above. Tazi, or tazy, is a Persian and Central Asian word for a sighthound of Saluki type. In 2024 the FCI provisionally recognized the Kazakh Tazy as its own breed, No. 372. Calling every feathered steppe hound a Saluki, or every Saluki a Tazy, hides a real split that kennel clubs have now written down."
+        ]
+      }
+    ],
+    "facts": [
+      "Feathered and smooth are one FCI breed, not two.",
+      "The Tell Brak skeleton is an early sighthound-shaped dog, not a registered Saluki.",
+      "The tent story is a reported Bedouin tradition, not a law of biology.",
+      "Kazakh Tazy is now its own provisional FCI breed. The shared word is not a shared stud book.",
+      "They were coursed with falcons. The bird and the dog were a hunting unit."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 269, Saluki", "url": "https://www.fci.be/Nomenclature/Standards/269g10-en.pdf" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" },
+      { "title": "FCI Kazakh Tazy, provisional recognition", "url": "https://www.fci.be/en/nomenclature/KAZAKH-TAZY-372.html" },
+      { "title": "Saluki Welfare (UK), rehoming", "url": "https://salukiwelfare.org.uk/re-homing/" },
+      { "title": "STOLA, US Saluki rescue", "url": "https://www.stola.org/" }
+    ]
+  },
+  {
+    "slug": "afghan-hound",
+    "name": "Afghan Hound",
+    "aka": ["Sag-e Tāzī", "Tāzī"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Central Asia", "Middle East"],
+    "originPlace": "Afghanistan",
+    "originNote": "A mountain and desert sighthound of Afghanistan. The modern show coat is one end of a tradition that also includes shorter-haired working dogs.",
+    "recognition": "FCI Group 10, standard No. 228, long-haired or fringed sighthounds. Origin: Afghanistan.",
+    "summary": "The Afghan Hound is a sighthound from Afghanistan whose show version wears an extraordinary coat. Working dogs in the country of origin were, and where they still exist are, athletes first. The glamorous hair is real, and it is not the whole breed.",
+    "temperament": "Independent, often aloof with strangers, and strongly prey-driven. They are not obedience generalists.",
+    "size": "FCI ideal height: males 68–74 cm, females 63–69 cm.",
+    "weight": "Not the point of the standard. The dog should look light enough to gallop and strong enough for rough ground.",
+    "coat": "Long and fine, with a silky topknot. The show coat needs hours of care and mats if it is neglected.",
+    "lifespan": "Often 12–14 years. The coat hides weight loss, so hands matter more than a glance.",
+    "use": "Hunting in Afghan mountains and plains, later the show ring and the sofa. They can course, and many would rather invent the exercise.",
+    "culture": [{ "href": "/culture#central-asia", "label": "Mountain hounds and the show coat" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Where it comes from",
+        "paragraphs": [
+          "The FCI names Afghanistan. Sighthounds there were used on hare, gazelle, and other quarry in country that is not a racetrack: rock, cold, altitude, and long views. Local names include forms of tazi. Dogs varied. Some were heavily coated, suited to cold highlands; some were smoother. English-language writers sometimes use Bakhmull for a feathered mountain type. That name is treated on its own short page because it is not an FCI breed and it is not the same sentence as a modern champion's coat.",
+          "The dog who fixed the look in Britain was Zardin, imported and shown at the Kennel Club in 1907. He was a particular animal, admired because he matched what British fanciers wanted to call an Afghan Hound. A single imported dog is a powerful founder and a narrow sample."
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "From a hunting dog to a coat",
+        "paragraphs": [
+          "Through the twentieth century the Afghan became a fashion dog twice over: in the decades after Zardin, and again when long hair and a narrow head photographed well. The standard followed the photographs. A correct show Afghan has a saddle of shorter hair, long furnishings, and a gait that covers ground with a style the standard calls unique. None of that cancels the sighthound underneath. They still see movement and leave.",
+          "War and displacement have been hard on dogs in Afghanistan, and Western kennels are now where most pedigreed Afghans live. That is a fact about the stud book, not a claim that the country stopped having sighthounds. Aboriginal or working types and the show breed are related conversations. Collapsing them into one champion photo loses both."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "Living with the hair",
+        "paragraphs": [
+          "The ideal heights are 68–74 cm for males and 63–69 cm for females. Under the coat is a lean hound. People who only brush the outside miss mats against the skin and miss ribs that have disappeared for the wrong reason. Grooming is a weekly practice, not a bath before a show.",
+          "The temperament cliché — independent, clownish at home, dignified in public — is close enough to be useful. They are often not biddable in a recall-off-leash way. A sighted lure, a flirt pole in a fenced field, or a very fast friend will get more honesty out of them than a repeated sit-stay. Cats are not a beginner project."
+        ]
+      }
+    ],
+    "facts": [
+      "Zardin, shown in Britain in 1907, anchored the early English standard. He was one dog, not a survey.",
+      "The show coat is a highland answer to weather that became a beauty requirement.",
+      "Bakhmull is a related name for a feathered mountain type, not a second FCI breed.",
+      "The hair hides the sighthound. The dog can still clear a fence after a squirrel."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 228, Afghan Hound", "url": "https://www.fci.be/Nomenclature/Standards/228g10-en.pdf" },
+      { "title": "Afghan Hound Club of America National Rescue", "url": "https://www.afghanhound.net/" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  },
+  {
+    "slug": "borzoi",
+    "name": "Borzoi",
+    "aka": ["Russkaya Psovaya Borzaya", "Russian Hunting Sighthound", "Russian Wolfhound"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Europe", "Central Asia"],
+    "originPlace": "Russia",
+    "originNote": "A long-haired sighthound of the Russian hunt, run at wolf and other game from horseback, often as a brace.",
+    "recognition": "FCI Group 10, standard No. 193. The AKC once registered the breed as Russian Wolfhound and later used Borzoi.",
+    "summary": "The Borzoi is the aristocratic Russian sighthound: tall, long-coated, and built to take a wolf in company with a horse and a second dog. The sofa version is real. The hunting version is why the body looks like that.",
+    "temperament": "Quiet, sensitive, and reserved. Prey drive is not optional. They are often good with people and not negotiable about running animals.",
+    "size": "FCI desirable height: males 75–85 cm, females 68–78 cm.",
+    "weight": "A large male is a heavy dog to lift and a light dog for his height. The standard describes proportion, not a single weight.",
+    "coat": "Silky, long or wavy, with a shorter face and a furnished tail and hindquarters. The curl of the tail is characteristic.",
+    "lifespan": "Often about 9–13 years. Bloat and heart disease are the health subjects owners learn.",
+    "use": "Wolf, fox, and hare in the Russian hunt; now lure coursing and companionship.",
+    "culture": [{ "href": "/culture#russia", "label": "The wolf hunt in Tolstoy" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Where it comes from",
+        "paragraphs": [
+          "The FCI origin is Russia, and the formal name is Russkaya Psovaya Borzaya. Psovaya refers to the long, wavy coat; borzaya means a swift hunting dog. The breed belonged to a mounted hunt. Hunters rode, a brace of Borzoi was slipped when the quarry broke, and the dogs were expected to hold a wolf until the rider arrived. That is a specific job. It asks for size, a strong neck and jaw, and a coat that survives a Russian winter, not just speed on a track.",
+          "The Hortaya Borzaya is the other famous Russian sighthound and is not this dog. Hortaya means short-haired. The Borzoi is the long-coated psovaya. English used to call both sorts of eastern hound a Russian wolfhound and made a mess that the AKC eventually cleaned up by adopting the name Borzoi."
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "Kennels, 1917, and export",
+        "paragraphs": [
+          "Imperial hunting kennels and private estates kept large numbers of Borzoi. The 1917 revolution broke those kennels up. The breed survived in any numbers outside Russia because dogs had already been exported to western Europe and North America in the late nineteenth and early twentieth centuries. Later Soviet and Russian breeding continued at home. A Borzoi in a European show ring may be many generations away from a wolf hunt and still be judged against the outline that hunt produced.",
+          "Tolstoy's wolf hunt in War and Peace is fiction and also a careful picture of how this sport looked to the class that practiced it: horses, huntsmen, and borzoi as a social machine. It is not a breed origin story. It is the best-known literary document of the work."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "A tall dog who is still a sighthound",
+        "paragraphs": [
+          "Desirable height is 75–85 cm for males and 68–78 cm for females. The head is long and Roman-nosed, the chest deep, the loin arched, and the tail long and sickle-shaped, carried low in repose. The coat parts naturally and should not be trimmed into a sculpture. A washed-out, over-groomed coat can hide a dog who is not actually built to run.",
+          "They are often calm in the house to a degree that fools people. The same dog can cover a field in silence when something runs. Small pets are a management problem, not a training slogan. Because they are deep-chested and large, bloat is an emergency their owners are told to learn by name. That is ordinary giant-dog husbandry, stated here so it is not a surprise."
+        ]
+      }
+    ],
+    "facts": [
+      "Psovaya means the long coat. Hortaya, the other Russian sighthound, means short-haired. They are not varieties of one breed.",
+      "The wolf hunt was a mounted hunt with a brace of dogs, not a single dog killing a wolf for sport in a painting.",
+      "Exports before 1917 are a practical reason the breed still exists in Western kennels.",
+      "The AKC name changed from Russian Wolfhound to Borzoi. Old books use the earlier name.",
+      "War and Peace is a source for the social shape of the hunt, not for the genetics."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 193, Borzoi", "url": "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf" },
+      { "title": "National Borzoi Rescue Foundation", "url": "https://www.rescueborzoi.org/" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  },
+  {
+    "slug": "irish-wolfhound",
+    "name": "Irish Wolfhound",
+    "aka": [],
+    "status": "full",
+    "category": "fci",
+    "regions": ["British Isles"],
+    "originPlace": "Ireland",
+    "recognition": "FCI Group 10, standard No. 160, rough-haired sighthounds. The modern dog is a nineteenth-century restoration.",
+    "summary": "The tallest sighthound, and a reconstructed one. The Irish Wolfhound of the show ring descends from Captain George Augustus Graham's Victorian program, which used Deerhounds and other breeds to rebuild a type that had nearly disappeared. The giant hounds of Irish legend are a cultural ancestor, not a pedigree.",
+    "temperament": "The standard and the clubs describe a gentle, dignified dog. They are still sighthounds, and they are large enough that politeness has to be taught because leaning is a lot of weight.",
+    "size": "FCI desired minimum height: males 79 cm, females 71 cm. Bigger is accepted if the dog remains proportionate.",
+    "weight": "FCI minimum expected: about 54.5 kg for a 79 cm male and 40.5 kg for a 71 cm female, rising as height rises.",
+    "coat": "Rough and hard, with a beard and hair over the eyes. Not the Afghan's silk and not the Deerhound's exact coat, though the Deerhound is in the recipe.",
+    "lifespan": "Short for a dog of such presence. Many live 6–10 years. Heart disease and bone cancer are the diseases owners plan around.",
+    "use": "Historically, wolves and the Irish hunt. The wolf has been gone from Ireland for centuries. The modern dog courses, shows, and keeps people company.",
+    "originNote": "Ireland, in the FCI sense. The dog you can buy was reassembled in the nineteenth century from Deerhound, Great Dane, Borzoi, and other blood on whatever Irish hounds remained.",
+    "culture": [{ "href": "/culture#ireland", "label": "Cú Chulainn, Bran, and the name of the hound" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "A type, a collapse, a restoration",
+        "paragraphs": [
+          "Large rough hounds used on wolves and big game are part of Irish history and of a great deal of Irish literature. By the eighteenth and early nineteenth centuries that type was scarce to the point that serious writers called it extinct or nearly so. Captain George Augustus Graham, from the 1860s onward, set out to restore it. He crossed remaining large Irish and Scottish hounds with Deerhounds, Great Danes, Borzoi, and other dogs who could add bone or coat. The breed standard and the stud book follow from that project.",
+          "So the Irish Wolfhound is both old and new. The job and the name are old. The genealogy of the dog in front of you runs through a Victorian breeding program that was honest about using foreign breeds. Pretending otherwise is how myth eats history."
+        ]
+      },
+      {
+        "id": "legend",
+        "heading": "The hounds in the stories",
+        "paragraphs": [
+          "Cú Chulainn's name means the hound of Culann, from a boyhood story in which he kills a guard dog and takes its job. Finn's hounds Bran and Sceólang are giant hunting dogs in the Fenian tales. Later readers, especially in the nineteenth century, wanted those hounds to be Irish Wolfhounds in the modern sense. They are literary dogs. They tell you that a great hound mattered in Irish imagination. They do not tell you the coefficient of inbreeding of a puppy born this year.",
+          "Graham and his successors were working inside that imagination on purpose. The restoration was a cultural project as well as a genetic one. That does not make it a fraud. It makes the breed a documented reconstruction, which is a more interesting thing to be."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "Size, kindness, and a short life",
+        "paragraphs": [
+          "The FCI asks for a minimum of 79 cm and about 54.5 kg in males, 71 cm and about 40.5 kg in females, and it says the weight should rise with height. Many dogs are taller. The outline is a rough Greyhound enlarged: deep chest, tucked belly, long legs, and a coat that is harsh rather than fluffy. A soft coat is a fault for a reason. The breed was supposed to work in weather.",
+          "The famous temperament is real enough that rescue groups can talk about a gentle giant without blushing, and it is not a guarantee. A dog this large who is shy, or who chases, is a management problem measured in kilograms. Lifespan is the part sales pages soften. Six to ten years is the range people who have owned several of them tend to recognize, with dilated cardiomyopathy and osteosarcoma as the named fears. Breed clubs publish health guidance; a puppy price that does not mention hearts is an incomplete sentence."
+        ]
+      }
+    ],
+    "facts": [
+      "The modern breed is Graham's nineteenth-century restoration, using Deerhound, Great Dane, Borzoi, and other crosses.",
+      "Bran, Sceólang, and the hound of Culann are literature. They are not AKC numbers.",
+      "Minimum heights are 79 cm for males and 71 cm for females. There is no maximum in the same spirit.",
+      "A gentle temperament does not cancel sighthound chase, or the breed's short lifespan.",
+      "The coat should be rough. A silky 'Wolfhound' may be a Deerhound cross or a different groom, and the standard cares which."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 160, Irish Wolfhound", "url": "https://www.fci.be/Nomenclature/Standards/160g10-en.pdf" },
+      { "title": "Irish Wolfhound Club of America, rescue", "url": "https://iwclubofamerica.org/rescue" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  }
+]

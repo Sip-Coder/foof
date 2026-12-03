@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import Figure from '../../components/Figure.astro';
+import FactBox from '../../components/FactBox.astro';
+import Gsod from '../../components/Gsod.astro';
+import RescueGroups from '../../components/RescueGroups.astro';
+import { breeds, images, labelFor } from '../../lib/content';
+import { captions } from '../../data/captions';
+
+export function getStaticPaths() {
+  return breeds.map((breed) => ({ params: { slug: breed.slug } }));
+}
+
+const { slug } = Astro.params;
+const breed = breeds.find((item) => item.slug === slug);
+if (!breed) throw new Error(`Missing breed ${slug}`);
+const image = images[breed.slug];
+const caption = captions[breed.slug];
+const alt = image?.description || `${breed.name}, a sighthound`;
+---
+<Base title={breed.name} description={breed.summary}>
+  <article class="wrap">
+    <p class="breadcrumb"><a href="/breeds">Breeds</a> / {breed.name}</p>
+    <p class="kicker">{labelFor(breed)} · {breed.status === 'full' ? 'Long-form entry' : 'Short entry'}</p>
+    <h1>{breed.name}</h1>
+    {breed.aka.length > 0 && <p class="lede">Also called {breed.aka.join(', ')}.</p>}
+    <p class="lede">{breed.summary}</p>
+    {breed.status === 'brief' && (
+      <p class="banner">
+        This is a structured short entry: origin, recognition, and the facts that could be checked. The long-form article is still to be written. Nothing below is padded to look finished.
+      </p>
+    )}
+    {image ? (
+      <Figure image={image} alt={alt} caption={caption} />
+    ) : (
+      <div class="ph" role="img" aria-label={`No verified photograph of the ${breed.name} yet`}>
+        No verified photograph yet
+      </div>
+    )}
+    <div class="layout">
+      <div class="prose">
+        <nav class="toc" aria-label="On this page">
+          <h2>On this page</h2>
+          <ol>
+            {breed.sections.map((section) => (
+              <li><a href={`#${section.id}`}>{section.heading}</a></li>
+            ))}
+            <li><a href="#facts">Details that surprise people</a></li>
+            {breed.gsod && <li><a href="#scream">The scream of death</a></li>}
+            <li><a href="#rescues">Rescues</a></li>
+            <li><a href="#sources">Sources</a></li>
+          </ol>
+        </nav>
+        {breed.sections.map((section) => (
+          <section id={section.id}>
+            <h2>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+          </section>
+        ))}
+        <section id="facts">
+          <h2>Details that surprise people</h2>
+          <ul class="facts">
+            {breed.facts.map((fact) => <li>{fact}</li>)}
+          </ul>
+        </section>
+        {breed.gsod && <Gsod />}
+        <RescueGroups slug={breed.slug} name={breed.name} />
+        <section id="sources">
+          <h2>Sources</h2>
+          <ol class="source-list">
+            {breed.sources.map((source) => (
+              <li>
+                {source.url ? <a href={source.url}>{source.title}</a> : source.title}
+                {source.note && <span class="credit"> {source.note}</span>}
+              </li>
+            ))}
+          </ol>
+        </section>
+      </div>
+      <FactBox breed={breed} />
+    </div>
+  </article>
+</Base>

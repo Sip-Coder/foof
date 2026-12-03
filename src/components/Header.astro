@@ -1,0 +1,28 @@
+---
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const links = [
+  ['/breeds', 'Breeds'],
+  ['/about', 'About'],
+  ['/culture', 'Culture'],
+  ['/mixes', 'Mixes'],
+  ['/rescues', 'Rescues'],
+];
+function current(href: string) {
+  if (href === '/breeds') return path === '/breeds' || path.startsWith('/breeds/');
+  return path === href;
+}
+---
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="wordmark">FOOF</span>
+      <small>Sighthound field notes</small>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      {links.map(([href, label]) => (
+        <a href={href} aria-current={current(href) ? 'page' : undefined}>{label}</a>
+      ))}
+    </nav>
+    <span class="tape" aria-hidden="true"><span class="rec"></span> REC · TAPE 01</span>
+  </div>
+</header>

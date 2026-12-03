@@ -1,0 +1,657 @@
+[
+  {
+    "slug": "scottish-deerhound",
+    "name": "Scottish Deerhound",
+    "aka": ["Deerhound"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["British Isles"],
+    "originPlace": "Scotland",
+    "originNote": "The FCI lists Great Britain. The breed is the Highland hound that coursed red deer.",
+    "recognition": "FCI Group 10, standard No. 164, rough-haired sighthounds.",
+    "summary": "A rough-coated sighthound built to run red deer in the Highlands. Quieter in reputation than the Wolfhound, and one of the breeds used to rebuild that dog. The beard, the harsh coat, and the grey color are the picture; the chest and the loin are the point.",
+    "temperament": "Gentle, dignified, and often sensitive. Chase drive remains. They are not a calm breed in a field of deer, which is the original brief.",
+    "size": "FCI minimum desirable height: males 76 cm, females 71 cm.",
+    "weight": "FCI: about 45.5 kg for males and 36.5 kg for females.",
+    "coat": "Harsh and wiry, 5 to 10 cm, with a beard and a softer undercoat. Blue-grey is the classic color; other dark greys, brindles, and yellows exist.",
+    "lifespan": "Often 8–11 years. Heart disease and bone cancer shadow the breed, as they do other giant sighthounds.",
+    "use": "Coursing red deer for Highland hunts. The deer are still there; the legal and ethical frame of hunting them with dogs is not the nineteenth century's.",
+    "culture": [{ "href": "/culture#britain", "label": "Scott and the Highland hound" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "The deer and the clan",
+        "paragraphs": [
+          "A hound who could catch or pull down a red deer had to be faster than a mastiff and stronger than a Greyhound. The Deerhound is that compromise, made in Scotland and kept by people who had both the deer forests and the right to hunt them. When the clan system broke and land ownership changed, the dogs went with the estates that remained. Victorian fanciers then gathered what was left into a breed.",
+          "Sir Walter Scott kept Highland deerhounds and put that world into the romantic image of Scotland. His famous dog Maida is described by biographers as a deerhound cross, not a pure specimen in the later standard's sense. The literary Deerhound and the FCI Deerhound overlap without being the same animal."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "Wolfhound, cousin, not copy",
+        "paragraphs": [
+          "The two rough giants are easy to confuse in a photograph and easy to separate in a ring. The Deerhound is lighter, often grey, with a harsher coat and a head that is less heavy. Minimum heights are 76 cm for males and 71 cm for females, a step under the Wolfhound's minimums, with weights around 45.5 and 36.5 kg. Graham used Deerhounds when he rebuilt the Wolfhound, so the resemblance is genealogical.",
+          "They are indoor quiet and outdoor serious. A Deerhound on a sofa looks like a misplaced piece of weather. A Deerhound who sees a deer is doing the only thing the body was drawn for. Fences, or a leash, are the whole of responsible ownership in country that still has deer."
+        ]
+      }
+    ],
+    "facts": [
+      "The coat is harsh, not silky. Soap and over-grooming fight the texture the standard wants.",
+      "Maida, Scott's dog, is a deerhound cross in the biographical record, which is a better story than a fake purebred.",
+      "The breed is in the Wolfhound's restoration. Comparing them as unrelated 'big grey dogs' misses that.",
+      "Minimum size is a floor. A small Deerhound is a fault against the work, not a handy apartment variant."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 164, Deerhound", "url": "https://www.fci.be/Nomenclature/Standards/164g10-en.pdf" },
+      { "title": "Scottish Deerhound Club of America, rescue and placement", "url": "https://deerhound.org/about-the-sdca/rescue-and-placement/" }
+    ]
+  },
+  {
+    "slug": "sloughi",
+    "name": "Sloughi",
+    "aka": ["Arabian Greyhound (a misleading English alias)"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Africa", "Middle East"],
+    "originPlace": "Morocco, as FCI patron; the type is wider North Africa",
+    "originNote": "A short-coated North African sighthound. The FCI standard names Morocco and gives the Maghreb as the home range in its historical text.",
+    "recognition": "FCI Group 10, standard No. 188, short-haired sighthounds.",
+    "summary": "The Sloughi is the smooth desert sighthound of North Africa. English has spent a century calling it an Arabian Greyhound and mixing it up with the Saluki. The coat, the head, and the standard are the way out of that tangle.",
+    "temperament": "Reserved, loyal to its people, and not a greeter of strangers. The standard wants a dog who is aloof without being spooky.",
+    "size": "FCI: males 66–72 cm (26–29 in), females 61–68 cm (24–27 in).",
+    "weight": "Not a single published target. The dog should look dry and racy, with visible structure and no Greyhound bulk.",
+    "coat": "Short and smooth, no feather. Sand to fawn, with or without a black mask, brindling, or a small white patch on the chest.",
+    "lifespan": "Often cited around 12–16 years. Population data are thinner than for Greyhounds.",
+    "use": "Coursing hare, fox, and jackal in the Maghreb. Also a guardian of the camp in older accounts, which is more than a track dog does.",
+    "culture": [{ "href": "/culture#near-east", "label": "Why the names keep colliding" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "North Africa, not a Saluki with the hair scissored off",
+        "paragraphs": [
+          "The FCI patron country is Morocco. The Sloughi was the sighthound of the Maghreb: Morocco, Algeria, Tunisia, and Libya in the older range. It hunted by sight in open country and lived with nomadic and rural people as a valued dog. The short coat fits heat. There is no feather to confuse with a Saluki, and the head is drier and more reserved in expression than a Greyhound's.",
+          "The alias 'Arabian Greyhound' is how English catalogued a dog it did not want to learn the name of. The Sloughi is not a Greyhound, and its historical center is North Africa rather than the Arabian Peninsula, where the Saluki type was the more usual hunting hound. Shared desert work created similar bodies. It did not create one breed."
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "A standard written around a landrace",
+        "paragraphs": [
+          "As with the Azawakh and the Saluki, writing a European standard meant choosing which of a range of working dogs would count. The FCI Sloughi is the short-coated sand-to-fawn hound of the heights above, with a black mask welcomed and a parti-color coat not the point. Dogs in North Africa can sit near that description without belonging to a European kennel club. The standard is a snapshot that became a border.",
+          "In the show ring the Sloughi stays rarer than the Saluki or the Greyhound. That rarity is not the same thing as fragility. The breed's oddity, to people who only know coated sighthounds, is the bare neck and the serious face. They do not perform friendliness."
+        ]
+      }
+    ],
+    "facts": [
+      "No feather. If it has furnishings, it is not a Sloughi in the FCI sense.",
+      "Morocco is the patron country. The older range is the Maghreb.",
+      "Arabian Greyhound is an English nickname that points the wrong direction.",
+      "Aloof is the temperament in the standard, not a dog who failed socialization by default."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 188, Sloughi", "url": "https://www.fci.be/Nomenclature/Standards/188g10-en.pdf" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  },
+  {
+    "slug": "azawakh",
+    "name": "Azawakh",
+    "aka": ["Idii n'Illeli"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Africa"],
+    "originPlace": "The Azawakh valley: northern Mali and Niger, also Burkina Faso",
+    "originNote": "The FCI origin line begins with the northern borders of Mali and Niger, on the slopes of the Azawakh valley. Sahelian pastoralists kept the dogs as both hunters and camp guardians.",
+    "recognition": "FCI Group 10, standard No. 307. Patron country in the nomenclature: Mali.",
+    "summary": "A very fine Sahelian sighthound. Visible ribs and hip bones on a fit Azawakh are the breed, not a welfare case. The show standard describes a narrower dog than the full range of sighthounds in the Sahel, and that gap is an argument the breed still has in public.",
+    "temperament": "Reserved to the point of suspicion with strangers, often devoted to one household. They are watchful as well as fast, which is the camp-guardian half of the job.",
+    "size": "FCI: males 64–74 cm, females 60–70 cm, with 2 cm of tolerance.",
+    "weight": "FCI: males 20–25 kg, females 15–20 kg.",
+    "coat": "Short and fine. The classic show color is clear sand to brindled, with white limited to a bib and the extremities. Parti-color and wider white markings exist in the country of origin and are the center of a standard fight.",
+    "lifespan": "Not as well surveyed as Greyhounds. Club material often says 12–15 years.",
+    "use": "Hare, gazelle, and other game, and guarding the camp. Not a dog bred only to chase a lure and then switch off.",
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "The valley and the people",
+        "paragraphs": [
+          "The Azawakh is named for a dry valley on the edge of the Sahara. Tuareg, Fulani, and other Sahelian communities kept fine sighthounds who could course game and also warn the camp. The FCI standard's origin is that landscape: the northern borders of Mali and Niger. Burkina Faso sits in the same cultural range and is usually named alongside them. The dog is West African. Calling it an Arabian hound repeats the Sloughi's problem.",
+          "In the communities that bred them, a good dog was a working partner with a place in the household economy. Export to Europe from the later twentieth century took a slice of that population into a written standard. The slice was real. It was not the whole population."
+        ]
+      },
+      {
+        "id": "standard",
+        "heading": "Ribs, color, and the argument",
+        "paragraphs": [
+          "The FCI weights are light for the height: 20–25 kg for a male who may stand 74 cm. Skin is thin. Bones show. A fit Azawakh can upset people who have learned what 'healthy' looks like from a Labrador. Condition is still a real question — a dull coat and a dog who will not run is not 'type' — but a visible waist is the design.",
+          "Color is the fight. The classic standard favored clear sand, red, and brindle, with white kept to the feet, tail tip, and a chest patch. Dogs in the Sahel also come in particolor and with more white. Breeders who want the standard to admit that variety, and breeders who want to protect the narrow show type, are not inventing the disagreement. When you read an Azawakh page that sounds certain about 'the only correct color,' notice which committee it is speaking for."
+        ]
+      }
+    ],
+    "facts": [
+      "Visible ribs on a running-fit Azawakh are type. Visible ribs on a dull, unwilling dog are a health problem. The difference is movement and coat, not a slogan.",
+      "The FCI weight ceiling for females is 20 kg. This is a tall, light dog.",
+      "The show-color debate is about whether the standard sampled the Sahel or edited it.",
+      "They guard as well as course. A visitor may not be greeted."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 307, Azawakh", "url": "https://www.fci.be/Nomenclature/Standards/307g10-en.pdf" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  },
+  {
+    "slug": "pharaoh-hound",
+    "name": "Pharaoh Hound",
+    "aka": ["Kelb tal-Fenek"],
+    "status": "full",
+    "category": "primitive",
+    "regions": ["Mediterranean"],
+    "originPlace": "Malta",
+    "originNote": "The Maltese rabbit dog, Kelb tal-Fenek. FCI Group 5, not Group 10. The ancient-Egyptian origin story was a twentieth-century romance.",
+    "recognition": "FCI Group 5 (spitz and primitive types), standard No. 248. AKC Hound Group. Not an FCI sighthound, and constantly discussed as one.",
+    "summary": "A Maltese hunting dog who chases rabbits by sight and scent, blushes when excited, and was sold to the show world as a living Egyptian statue. The blush is real. The pharaoh is marketing.",
+    "temperament": "Affectionate, vocal, and keen. They hunt with ears, eyes, and nose, and they will tell you about it.",
+    "size": "FCI height: males 56–63.5 cm, females 53–61 cm.",
+    "weight": "Not a single FCI target in the height block. They are medium, fine-boned, and athletic rather than toy-like.",
+    "coat": "Short and glossy, rich tan to chestnut, with white permitted on the chest, toes, and a tail star. The nose is flesh-colored and blends with the coat.",
+    "lifespan": "Often 12–14 years.",
+    "use": "Rabbit hunting on Malta, in rocky country, sometimes with a ferret. Also lure coursing, where several clubs accept them with sighthounds.",
+    "culture": [{ "href": "/culture#egypt", "label": "The Egyptian story, and why it does not hold" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Malta, and the rabbit",
+        "paragraphs": [
+          "The FCI origin is Malta. The Maltese name, Kelb tal-Fenek, means rabbit dog. Farmers hunted rabbits in dry-stone country with these hounds, often in a small pack, using sight when the rabbit bolted and scent and hearing when it did not. That is already a different job from a Greyhound slipped on a hare in the open. The large ears are tools. The amber eyes and the flesh-colored nose are the look.",
+          "The breed entered the modern show system in the twentieth century and acquired an English name, Pharaoh Hound, that did a lot of selling. Promoters compared the dog to dogs painted in ancient Egyptian tombs and told a story of Phoenician sailors carrying an unchanged breed across the sea. Historians of the breed and the genetics of dog breeds do not support an unbroken line from the Nile to Malta. Egyptian art has prick-eared dogs. So do a lot of places. The documented dog is Maltese."
+        ]
+      },
+      {
+        "id": "blush",
+        "heading": "The blush",
+        "paragraphs": [
+          "When a Pharaoh Hound is excited or happy, the nose and the insides of the ears can flush a deeper rose. It is the detail everyone remembers, and it is visible enough that it is not a myth. It does not prove Egyptian ancestry. It proves the skin is thin and the dog has circulation. Combined with a voice that carries, it makes a dog who is hard to ignore in a small flat and excellent company on a rocky walk.",
+          "Classification is the other useful oddity. FCI Group 5 puts the Pharaoh Hound with primitive types, beside the Ibizan and the Cirneco, not in Group 10 with the Greyhound. Some coursing organizations still run them as sighthounds because of how they hunt when the rabbit is in view. Both facts can be true. This encyclopedia files them with the primitive hunters and says so on the card."
+        ]
+      }
+    ],
+    "facts": [
+      "Kelb tal-Fenek means rabbit dog. That is the job description.",
+      "The ears and nose blush pink when the dog is excited. It is a party trick with a circulatory explanation.",
+      "The pharaoh story is twentieth-century promotion. The FCI origin line says Malta.",
+      "They hunt by sight and by scent. A pure Group 10 definition does not fit, which is why the FCI agrees."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 248, Pharaoh Hound (Group 5)", "url": "https://www.fci.be/Nomenclature/Standards/248g05-en.pdf" },
+      { "title": "Pharaoh Hound Club of America, rescue", "url": "https://ph-club.org/phca-rescue/" }
+    ]
+  },
+  {
+    "slug": "ibizan-hound",
+    "name": "Ibizan Hound",
+    "aka": ["Podenco Ibicenco", "Ca Eivissenc"],
+    "status": "full",
+    "category": "primitive",
+    "regions": ["Mediterranean", "Europe"],
+    "originPlace": "The Balearic Islands, especially Ibiza, and the Spanish mainland",
+    "originNote": "A podenco of the Balearics, also long kept in Catalonia and Valencia. FCI Group 5. The Egyptian sailor story is the same myth told about the Pharaoh Hound.",
+    "recognition": "FCI Group 5, Podenco Ibicenco. AKC Hound Group. Smooth and wire coats are one breed.",
+    "summary": "A tall, enormous-eared rabbit hound from Ibiza and the Spanish coast. It jumps, it listens, and it hunts a warren as much as it runs a straight. Show literature gave it pharaohs. The islands gave it rabbits.",
+    "temperament": "Even-tempered with people, independent at work, and loud when they feel like it. They are clever in a way that is not the same as obedient.",
+    "size": "A tall, nearly square hound. Published FCI ranges put males roughly in the mid-to-high 60s of centimeters and females a little lower; check the current No. 89 standard before quoting a cutoff in a dispute.",
+    "weight": "Light for the height. The bone is fine and the chest is deep without being a Greyhound barrel.",
+    "coat": "Smooth or wire, both correct. Red, white, or a mix. The ears are the first thing anyone draws.",
+    "lifespan": "Often 12–14 years.",
+    "use": "Rabbit in rough cover, alone or in a small group, using sight, scent, and hearing. Also lure coursing.",
+    "culture": [{ "href": "/culture#egypt", "label": "The shared Egyptian myth" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Ibiza, not the Nile",
+        "paragraphs": [
+          "Podenco Ibicenco is the FCI name. The dogs belong to the Balearic Islands and to rabbit-hunting districts of the Spanish east coast. Hunters use them in country where a rabbit vanishes into rock. The dog must hear, smell, leap, and only sometimes sprint in the open. A vertical jump from a standstill is the feat the breed is famous for, and people who have hunted with them do not describe it as a trick. They describe it as how you get a rabbit off a ledge.",
+          "The Egyptian origin story traveled with the breed into British and American show culture, in parallel with the Pharaoh Hound. Prick ears in a tomb painting are not a pedigree. The FCI classifies the Ibizan in Group 5 with other primitive hunting types. That is the accurate file, with a note that coursing clubs often welcome them anyway."
+        ]
+      },
+      {
+        "id": "coats",
+        "heading": "Two coats, one hound",
+        "paragraphs": [
+          "Smooth and wire are both Podenco Ibicenco. The wire coat is harsh, not long. Color is white, red, or both. The ears are large, thin, and mobile, and a flesh-colored nose matches the Pharaoh Hound's for the same practical reason: it is a Mediterranean hunting type, not because one is the ancestor of the other in a straight line.",
+          "They are independent workers. A recall in an unfenced place is a hope, not a system. They can live as companion dogs if the companion understands that 'quiet hound on the couch' and 'dog who must hunt something every day' take turns. Rescue listings are fewer than for Greyhounds because the population in Britain and America is smaller, which is not the same as there being no dogs who need homes."
+        ]
+      }
+    ],
+    "facts": [
+      "Smooth and wire are one breed.",
+      "The famous jump is a hunting tool in rocky cover, not a circus bit.",
+      "Group 5, not Group 10. Coursing clubs may still run them.",
+      "The pharaoh story is shared with the Maltese Kelb tal-Fenek and has the same weakness."
+    ],
+    "sources": [
+      { "title": "Ibizan Hound Club of the United States, rescue", "url": "https://ihcus.org/rescue/" },
+      { "title": "FCI Group nomenclature (the Podenco Ibicenco is Group 5, standard No. 89)", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html", "note": "Group 10 is linked here as the sighthound contrast. The Ibizan is not in that group." },
+      { "title": "Galgos del Sol, which rehomes podencos as well as galgos", "url": "https://galgosdelsol.org/" }
+    ]
+  },
+  {
+    "slug": "cirneco",
+    "name": "Cirneco dell'Etna",
+    "aka": ["Cirneco"],
+    "status": "full",
+    "category": "primitive",
+    "regions": ["Mediterranean"],
+    "originPlace": "Sicily, especially the slopes of Etna",
+    "originNote": "A small Sicilian warren hound. FCI Group 5. The name's etymology is disputed and is not proof of a North African origin.",
+    "recognition": "FCI Group 5, standard No. 199. Recognized by the AKC in the 2010s.",
+    "summary": "Sicily's small prick-eared hound, square in outline, used on rabbit and hare on volcanic ground. People file it next to the Pharaoh and the Ibizan because the ears match. The standard files it as a primitive hunter, and the place files it as Sicilian.",
+    "temperament": "Lively, affectionate with its people, and independent when hunting. Less aloof than a Sloughi, less enormous than an Ibizan.",
+    "size": "FCI: males 46–50 cm, females 44–48 cm, with 2 cm of tolerance either side.",
+    "weight": "FCI: males 10–13 kg, females 8–11 kg.",
+    "coat": "Short and fine, from light sand to dark tan, with limited white. The ears are erect and the outline is almost square.",
+    "lifespan": "Often 12–14 years.",
+    "use": "Rabbit and hare on the slopes of Etna, using sight, scent, and a talent for rough ground.",
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "Etna",
+        "paragraphs": [
+          "The FCI origin is Italy, and every serious description puts the dog in Sicily. Hunters used the Cirneco on the lava and scrub of Etna, where a heavy hound is a liability and a small, tough, sharp-eared one can work all day. The standard makes the body nearly square: length about equal to height. That is not the Greyhound's long rectangle. It is a dog for broken ground.",
+          "The name has been linked by some writers to Cyrenaica, in modern Libya, which would be a handsome ancient connection. It is an etymology, not a documented import. Treat it the way this site treats the Pharaoh Hound's tomb paintings: interesting, and not a pedigree."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "A small primitive hound, on purpose",
+        "paragraphs": [
+          "Heights are 46–50 cm for males and 44–48 cm for females, weights 10–13 kg and 8–11 kg. The coat is short and the color is a Sicilian tan. They are affectionate house dogs in modern descriptions and still hunting dogs in the standard's use line. The AKC recognition in the 2010s made them easier to find in the United States and did not move them into FCI Group 10.",
+          "They belong in a sighthound encyclopedia because everyone who makes one puts them in it, and because they hunt by sight as part of a broader primitive style. The card on this page says primitive, not Group 10. That is the distinction worth keeping when a puppy ad lists them as 'an Italian Greyhound mix' or 'a tiny Pharaoh.' They are neither."
+        ]
+      }
+    ],
+    "facts": [
+      "The outline is nearly square. A long-cast little Greyhound is a different breed.",
+      "Weight bands are in the standard: 10–13 kg males, 8–11 kg females.",
+      "The Cyrenaica etymology is not a migration map.",
+      "AKC recognition did not change the FCI group."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 199, Cirneco dell'Etna (Group 5)", "url": "https://www.fci.be/Nomenclature/Standards/199g05-en.pdf" }
+    ]
+  },
+  {
+    "slug": "galgo-espanol",
+    "name": "Galgo Español",
+    "aka": ["Spanish Greyhound", "Galgo"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Europe", "Mediterranean"],
+    "originPlace": "Spain",
+    "originNote": "The Iberian coursing greyhound, smooth or wire-haired. Not the same breed as the English Greyhound, though the two have been crossed.",
+    "recognition": "FCI Group 10, standard No. 285.",
+    "summary": "Spain's hare hound, older than the modern English show Greyhound and still used, legally and illegally, in ways that have produced one of the starkest rescue stories in the dog world. The breed page and the rescue page are the same subject.",
+    "temperament": "Reserved with strangers, gentle with its own people, and enduring rather than only explosive. A galgo is often described as more rustic and more reserved than a racing Greyhound.",
+    "size": "FCI: males 62–70 cm, females 60–68 cm, with 2 cm extra allowed on a perfectly proportioned dog.",
+    "weight": "Not a fixed number. They are lighter and often more angular than an English track Greyhound.",
+    "coat": "Short and smooth, or wire (barbucho). Both are Galgos Españoles.",
+    "lifespan": "Adopted galgos often live into their teens if they survive the hunting system. The hazard is not the breed's joints first. It is the end of the season.",
+    "use": "Hare coursing in Spain. Also, now, a large European rescue population.",
+    "culture": [{ "href": "/culture#iberia", "label": "The galgo and the hunting calendar" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "An Iberian greyhound",
+        "paragraphs": [
+          "The FCI origin is Spain. Galgos were the coursing dogs of the peninsula, used on hare in open country, and they appear in Spanish hunting tradition long before British dog shows. The English Greyhound later influenced some lines, especially where speed on a straight was wanted. The Spanish standard still describes its own dog: a rustic sighthound, longer than it is tall in a functional way, with either a smooth coat or a wire one called barbucho.",
+          "Heights are 62–70 cm for males and 60–68 cm for females. That overlaps the smaller end of an English Greyhound and does not make them the same breed. Head, bone, and coat tell the difference, and so does the culture around the dog."
+        ]
+      },
+      {
+        "id": "season",
+        "heading": "The season, and what happens after it",
+        "paragraphs": [
+          "In parts of Spain the galgo is still a hunting tool tied to the hare season. Rescue groups document what happens to dogs who are slow, injured, or simply no longer wanted when the season ends: abandonment, and abuse that Spanish law has been slow and uneven about punishing. Galgos del Sol and SOS Galgos, both listed on this page, exist because that pattern is large enough to need kennels, vets, and adoption networks across Europe. This is not a rumor from a fundraising leaflet. It is the daily work published by those charities.",
+          "A galgo in a home is often a quiet, affectionate, slightly solemn dog who wants a soft place and a long walk more than a second career as a racer. Adopters should still assume prey drive, thin skin, and a dog who may never have lived indoors. The wire-coated barbucho is the same breed and sometimes easier to mistake for a lurcher. It is not one."
+        ]
+      }
+    ],
+    "facts": [
+      "Smooth and barbucho (wire) are both in the standard.",
+      "Not an English Greyhound. Overlap in height is not identity.",
+      "The end of the Spanish hunting season is why galgo rescues exist. The charities' own sites are the source, and they are blunt.",
+      "The Patagonian barbucho is a different, Argentine hunting type. It has its own page."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 285, Spanish Greyhound", "url": "https://www.fci.be/Nomenclature/Standards/285g10-en.pdf" },
+      { "title": "Galgos del Sol", "url": "https://galgosdelsol.org/" },
+      { "title": "SOS Galgos", "url": "https://sosgalgos.org/en" }
+    ]
+  },
+  {
+    "slug": "magyar-agar",
+    "name": "Magyar Agár",
+    "aka": ["Hungarian Greyhound", "Hungarian Agar"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Europe"],
+    "originPlace": "Hungary",
+    "originNote": "The Hungarian greyhound, used on hare and other game in the Carpathian basin. Smooth and wire coats exist; the FCI treats the breed as one.",
+    "recognition": "FCI Group 10, standard No. 240.",
+    "summary": "Hungary's sighthound: a strong, slightly more substantial greyhound type, less extreme in tuck than a track Greyhound, and rare outside its own country. The name agár is the Hungarian word for this kind of hound.",
+    "temperament": "Reserved, tractable for a sighthound, and built to work rather than to sparkle in a studio.",
+    "size": "FCI ideal height: dogs 65–70 cm, bitches 62–67 cm. The standard says balance matters more than the exact centimeter.",
+    "weight": "Not a single target. More bone than a fine Galgo, less bulk than a Wolfhound.",
+    "coat": "Short and dense, or a harsher wire coat in the variety the standard allows. Colors are the usual sighthound range.",
+    "lifespan": "Not tightly surveyed in English-language veterinary papers. Club descriptions often say 12–14 years.",
+    "use": "Hare and other game on the Hungarian plain. Also a farm hound who could catch what a farmer could eat.",
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "The Hungarian plain",
+        "paragraphs": [
+          "The FCI origin is Hungary. Magyar agár simply means Hungarian greyhound. The dog belongs to the same European family as the Galgo, the Greyhound, and the Chart Polski: a short-coated coursing hound shaped by local game and local taste. Hungarian descriptions emphasize strength and endurance over the track Greyhound's single burst. The standard's heights, 65–70 cm for dogs and 62–67 cm for bitches, sit in the middle of that family.",
+          "A wire-haired variety is part of the breed's history and is easy to lose in English articles that only show the smooth dog. If you are comparing photographs, check the coat before you decide you are looking at a lurcher."
+        ]
+      },
+      {
+        "id": "today",
+        "heading": "Rare, and not a Greyhound with an accent",
+        "paragraphs": [
+          "Outside Hungary the Magyar Agár is a rare show dog. Inside the standard it is its own breed, with a body the text wants slightly longer than tall and a head that is not a copy of the English one. People who import one should not expect a ready supply of rescue dogs in Ohio. The honest rescue note for this breed is that no breed-specific organization was verified for this edition. A UK sighthound charity is listed as a fallback, not as a Hungarian specialist.",
+          "The breed is a good reminder that 'greyhound' in Europe is a job description shared by several standards. Using the English breed's name for all of them hides the Chart, the Galgo, and the Agár, which is why this site gives them separate pages."
+        ]
+      }
+    ],
+    "facts": [
+      "Agár means greyhound in Hungarian. The breed name is not an exoticism. It is the ordinary word.",
+      "The standard explicitly prefers overall balance to a fetish about centimeters.",
+      "Wire and smooth are not two breeds.",
+      "Do not expect a Greyhound-sized rescue network. The dog is scarce abroad."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 240, Hungarian Greyhound", "url": "https://www.fci.be/Nomenclature/Standards/240g10-en.pdf" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  },
+  {
+    "slug": "chart-polski",
+    "name": "Chart Polski",
+    "aka": ["Polish Greyhound"],
+    "status": "full",
+    "category": "fci",
+    "regions": ["Europe"],
+    "originPlace": "Poland",
+    "originNote": "The Polish greyhound, a strong short-coated sighthound rebuilt in the late twentieth century after it had become very rare.",
+    "recognition": "FCI Group 10, standard No. 333, publication of the valid standard listed as 1999 in the nomenclature.",
+    "summary": "Poland's sighthound: short-coated, substantial, and taller than a Galgo, with a standard that allows dogs bigger than the ideal if the type holds. It nearly disappeared in the twentieth century and was re-established rather than continuously shown.",
+    "temperament": "Confident, reserved with strangers, and a hunting dog first. Not a soft-eyed couch Greyhound by default.",
+    "size": "FCI ideal: males 70–80 cm, females 68–75 cm. Taller dogs are allowed if the morphology stays typical. Slightly smaller is not, by itself, eliminating.",
+    "weight": "A strong sighthound, heavier in bone than a fine desert hound. No single kilogram target in the height clause.",
+    "coat": "Short and springy, close to the body. Polish weather is in that choice. This is not a Borzoi coat.",
+    "lifespan": "Poorly quantified in English sources. Assume a large-sighthound life, not a toy-dog life, and ask the breeder about hearts and eyes rather than trusting a round number.",
+    "use": "Hare, fox, and larger game in Polish hunting tradition. The modern dog is also a show and coursing hound.",
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "A Polish hunting hound",
+        "paragraphs": [
+          "The FCI origin is Poland. The Chart Polski is the country's short-haired sighthound, used on hare and on larger game in open country. It is not a Borzoi who lost the coat, and it is not an English Greyhound who moved east. The ideal heights, 70–80 cm for males and 68–75 cm for females, make a tall dog, and the standard lets bigger dogs stand if they still look like the breed. That flexibility is unusual next to the Greyhound's tight band, and it matches a working type that was never a single racetrack shape.",
+          "The breed became very rare in the twentieth century. Wars are hard on kennels. A revived population and an FCI standard published in 1999 are what a person outside Poland is actually meeting. 'Ancient Polish breed' and 'modern reconstitution' are both fair sentences if you keep them in the same paragraph."
+        ]
+      },
+      {
+        "id": "body",
+        "heading": "How to look at one",
+        "paragraphs": [
+          "Look for a short, hard coat, a strong back, and a head with more length than a Deerhound and less feather than anything Russian and long-haired. The body in a free stand is meant to be level from withers to croup. Movement should cover ground. A Chart who only looks good stacked and cannot trot is failing the only test that connects the standard to the hunt.",
+          "Outside Poland, rescue is not an organized breed network in the way Greyhound or Borzoi rescue is. This page does not invent a Polish club rescue. If you need to rehome one, national sighthound groups and the breed club in the dog's country are the real path, and they should be checked at the time rather than assumed from this list."
+        ]
+      }
+    ],
+    "facts": [
+      "Ideal males are 70–80 cm. Bigger can still be correct. That is written into the standard.",
+      "The coat is short. A feathered 'Polish borzoi' is a different conversation.",
+      "The late-twentieth-century standard is a revival document as well as a description.",
+      "Not a color variety of the Greyhound."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 333, Polish Greyhound", "url": "https://www.fci.be/Nomenclature/Standards/333g10-en.pdf" },
+      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+    ]
+  },
+  {
+    "slug": "kazakh-tazy",
+    "name": "Kazakh Tazy",
+    "aka": ["Tazy", "Kazakhskaya Tazy"],
+    "status": "full",
+    "category": "provisional",
+    "regions": ["Central Asia"],
+    "originPlace": "Kazakhstan",
+    "originNote": "The sighthound of the Kazakh steppe, hunted with and without birds of prey. Provisional FCI recognition on 3 September 2024.",
+    "recognition": "FCI Group 10, standard No. 372, long-haired or fringed sighthounds. Provisional, not yet definitive. No mandatory working trial in the nomenclature.",
+    "summary": "The newest FCI sighthound, and one of the oldest jobs on this site. The Kazakh Tazy is a feathered steppe hound used on hare, fox, and larger game, including in company with a hawk. It is not a Saluki who was renamed, even though tazi is a word those dogs share.",
+    "temperament": "The standard describes a hunting dog of balance and endurance. Steppe hounds are typically reserved with strangers and steady at home. Import dogs and show dogs of a brand-new standard will vary more than a century-old stud book.",
+    "size": "FCI desirable height: males 63–70 cm, females 58–65 cm, with 2 cm of deviation if proportion holds.",
+    "weight": "Not a single target in the height clause. Lighter and more enduring than a Wolfhound, more coated than a Sloughi.",
+    "coat": "Soft, with feathering. The FCI put the breed in the long-haired or fringed section, with the Saluki, Afghan, and Borzoi.",
+    "lifespan": "Not established in a large published survey. Ask for health records on any import; a new standard is not a health study.",
+    "use": "Hunting and coursing. The standard's own use line says searching, chasing, and catching game, and it notes hunting with birds of prey as part of the traditional value of the dog.",
+    "culture": [{ "href": "/culture#central-asia", "label": "Hawks, horses, and the steppe hound" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "A steppe hound with a new number",
+        "paragraphs": [
+          "The FCI standard, published in its official English version on 3 September 2024, gives the origin as Kazakhstan and says the hunting sighthound has been known there since ancient times, tied to nomadic life across a historical range that was once wider than the modern border. The dog hunts hare, fox, and hoofed game, alone or in a group, and is especially valued when hunted with a bird. That last point is the Central Asian pattern also told about Salukis: the hawk and the hound as one outfit.",
+          "Provisional recognition is not a small print detail. It means the breed can be shown toward certain FCI titles and cannot yet receive the CACIB, the usual international beauty championship point. The stud book and the standard are young even though the dogs are not. Anyone buying a 'Kazakh Tazy' puppy in another country should ask which registry, which generation of exports, and which standard the seller means."
+        ]
+      },
+      {
+        "id": "names",
+        "heading": "Tazy, Tazi, Taigan",
+        "paragraphs": [
+          "Tazi is a widespread name. In Persian it can mean a Saluki-type hound. In Kazakhstan it is this breed. The Taigan of Kyrgyzstan is the mountain neighbor, recognized by the Russian Kynological Federation and not by the FCI. They are related conversations in a shared region. They are not synonyms. The Hortaya is the short-haired steppe borzoi farther west. A feathered Tazy, a smooth Hortaya, and a heavy-coated Taigan can all be called 'borzoi' by a traveler and still be three populations.",
+          "The desirable heights are 63–70 cm for males and 58–65 cm for females. That is Saluki-sized, not Borzoi-sized. The feathering is why Group 10, section 1 was the FCI's choice. A smooth dog sold as a Tazy is a question for the seller, not an automatic yes."
+        ]
+      }
+    ],
+    "facts": [
+      "Provisional FCI recognition: 3 September 2024. Standard No. 372.",
+      "Hunting with a bird of prey is in the historical summary of the standard, not only in folklore.",
+      "The Taigan is the Kyrgyz mountain hound and is not this breed.",
+      "Provisional status means no CACIB yet. 'FCI recognized' without that adjective is incomplete."
+    ],
+    "sources": [
+      { "title": "FCI standard No. 372, Kazakh Tazy", "url": "https://www.fci.be/Nomenclature/Standards/372g10-en.pdf" },
+      { "title": "FCI nomenclature entry, provisional status", "url": "https://www.fci.be/en/nomenclature/KAZAKH-TAZY-372.html" }
+    ]
+  },
+  {
+    "slug": "silken-windhound",
+    "name": "Silken Windhound",
+    "aka": [],
+    "status": "full",
+    "category": "modern",
+    "regions": ["Americas"],
+    "originPlace": "United States",
+    "originNote": "A late-twentieth-century breed founded in the United States by Francie Stull, from Borzoi and Whippet lines, to make a small-to-medium feathered sighthound.",
+    "recognition": "Recognized by the United Kennel Club. Not an FCI breed and not an AKC breed. The International Silken Windhound Society is the parent club.",
+    "summary": "A modern American sighthound with a silky coat, made on purpose from Borzoi and Whippet blood so that a smaller dog could have the feathered outline. Not a longhaired Whippet, and not a Silken Windsprite. Those are separate arguments with separate dogs.",
+    "temperament": "The parent club describes an affectionate, athletic companion who will course, race, and also participate in ordinary dog sports. Prey drive is still the sighthound clause.",
+    "size": "Smaller than a Borzoi and larger than a Whippet, with a range rather than one FCI number. Check the current ISWS standard before quoting centimeters, because this is a young breed and the text is theirs.",
+    "weight": "Light and racy. A Silken who is built like a coated herding dog has left the point of the breed.",
+    "coat": "Silky, moderate length, feathered. Any color. The coat is not the Afghan's volume and not the Whippet's smooth skin.",
+    "lifespan": "A young breed with a long expected span in club material, often compared with Whippets rather than Wolfhounds. There is not a century of mortality studies.",
+    "use": "Lure coursing, amateur racing, and companionship. The breed was designed so those could be the same dog.",
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "A breed with a founder and a date",
+        "paragraphs": [
+          "The Silken Windhound is not a landrace that kennel clubs finally noticed. It is a created breed. Francie Stull, in the United States, bred toward a medium-small feathered sighthound using Borzoi and Whippet. The International Silken Windhound Society dates the project to the 1980s and exists to hold the stud book. The United Kennel Club recognizes the breed. The FCI and the AKC do not. That is a fact about politics and numbers, and it does not make the dogs imaginary.",
+          "Because the founding is recent and documented, the right way to tell it is with names and registries, not with a myth of ancient silk dogs. If a seller cannot say ISWS or UKC and starts the story in antiquity, you are hearing advertising."
+        ]
+      },
+      {
+        "id": "not-the-same",
+        "heading": "Not the Windsprite, not the Whippet",
+        "paragraphs": [
+          "A second population of small feathered sighthounds has been called longhaired Whippet and, later, Silken Windsprite. It is a different breeding community, with a disputed history that has included arguments about whether Whippets alone produced the coat. This page does not merge the two. A Silken Windhound is the Stull / ISWS dog. A Windsprite is the other one. A Whippet, in every major standard, is smooth-coated.",
+          "The dogs themselves are sighthounds in behavior: they see movement and they want it. The coat needs more care than a Whippet's and less than a show Afghan's. They are often kept by people who course and also do agility or obedience, which was part of the design. Health programs on the ISWS site, including heart testing, are the grown-up half of a young breed. A 'health and rescue' menu label on that site was not, when checked, a standalone rescue charity, so this page does not list one."
+        ]
+      }
+    ],
+    "facts": [
+      "Founder breed: Francie Stull, United States, from Borzoi and Whippet lines.",
+      "UKC yes. FCI no. AKC no.",
+      "Silken Windsprite / longhaired Whippet is a different population. Do not buy one under the other name.",
+      "No separate rescue charity was verified. The parent club's health pages are not a rescue listing."
+    ],
+    "sources": [
+      { "title": "International Silken Windhound Society", "url": "https://www.silkenwindhounds.org/" },
+      { "title": "ISWS health pages (not listed here as a rescue)", "url": "https://silkenwindhounds.org/health-and-rescue/" }
+    ]
+  },
+  {
+    "slug": "basenji",
+    "name": "Basenji",
+    "aka": ["Congo dog", "Barkless dog"],
+    "status": "full",
+    "category": "primitive",
+    "regions": ["Africa"],
+    "originPlace": "Central Africa, especially the Congo basin",
+    "originNote": "A primitive hunting dog of Central Africa. FCI Group 5. The UKC places it in the Sighthound and Pariah Group, which is why it is in this encyclopedia, with the group conflict on the card.",
+    "recognition": "FCI Group 5. AKC Hound Group. UKC Sighthound and Pariah Group. Not an FCI sighthound.",
+    "summary": "The Basenji hunts with eyes and nose, lives without a typical bark, and carries a genetic disease, Fanconi syndrome, that has a DNA test. It is in this site because major registries and sighthound writers group it with primitive hunters. It is not a Greyhound.",
+    "temperament": "Alert, independent, cat-clean, and intense with its own people. They are not a biddable first dog, and they are not stoic Greyhounds.",
+    "size": "Small and square. FCI ideals are about 43 cm for males and 40 cm for females. Confirm the current standard if you are judging.",
+    "weight": "Around 9–12 kg in ordinary descriptions. Light enough to get onto a counter, which they will.",
+    "coat": "Short and fine. Chestnut, black, tricolor, or brindle, with white points and a curled tail. Wrinkles on the forehead are part of the expression.",
+    "lifespan": "Often 12–14 years. Fanconi syndrome, a kidney disease, is the breed-specific genetic issue. PRA and other eye diseases also matter. Buyers should ask for test results, not for reassurance.",
+    "use": "Hunting in the Congo basin, driving game into nets as well as chasing by sight. Companion dog in the West since the twentieth century.",
+    "culture": [{ "href": "/culture#africa", "label": "The Congo dog in Western books" }],
+    "sections": [
+      {
+        "id": "origin",
+        "heading": "A hunting dog from the forest edge",
+        "paragraphs": [
+          "Basenjis come from Central Africa, where they were kept as hunting dogs: sharp-eyed, sharp-nosed, and small enough to live with people rather than in a kennel of gazehounds. Western importers in the late nineteenth and early twentieth centuries brought dogs to Europe, and the modern breed was established in Britain and then America, with Veronica Tudor-Williams among the people who fixed the type in the British fancy. The curled tail, the wrinkled forehead, and the short coat are the show picture of that imported type.",
+          "They are 'barkless' in the way that matters to neighbors and misleading in the way that matters to accuracy. They do not bark in the ordinary dog register. They yodel, scream, and chortle. A Basenji house is not a silent house."
+        ]
+      },
+      {
+        "id": "why-here",
+        "heading": "Why this encyclopedia includes them",
+        "paragraphs": [
+          "The UKC's Sighthound and Pariah Group is a real classification, and sighthound writers have argued for decades about primitive breeds who hunt with their eyes without being built like a Greyhound. The Basenji is the test case. FCI Group 5 is also a real classification. This page reports both and does not pretend the dog courses hares in the English style. People who want only Group 10 can use the filter. People who were told Basenjis are sighthounds deserve the footnote.",
+          "The health footnote is not optional. Fanconi syndrome in Basenjis is a genetic kidney disease, and a DNA test exists. Responsible rescue groups, including Basenji Rescue and Transport, test young dogs. A breeder who calls the test a fad is a reason to leave. Females typically cycle once a year, which is another real oddity and not a failure to come into season."
+        ]
+      }
+    ],
+    "facts": [
+      "The yodel is the voice. 'Barkless' means something specific, not silence.",
+      "Fanconi syndrome has a DNA test. Use it.",
+      "Many females cycle only once a year.",
+      "UKC sighthound-and-pariah and FCI Group 5 are both official. The dog did not change.",
+      "They are fastidious and escape-prone. The cat comparison is about cleanliness and climbing, not about being easy."
+    ],
+    "sources": [
+      { "title": "Basenji Rescue and Transport", "url": "https://www.basenjirescue.org/" },
+      { "title": "FCI Group 10 page, for the contrast in classification", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" },
+      { "title": "English Wikipedia, Basenji (overview of the Congo origin and the barkless reputation)", "url": "https://en.wikipedia.org/wiki/Basenji" }
+    ]
+  },
+  {
+    "slug": "lurcher",
+    "name": "Lurcher",
+    "aka": [],
+    "status": "full",
+    "category": "mix",
+    "regions": ["British Isles"],
+    "originPlace": "Britain and Ireland",
+    "originNote": "Not a breed. A lurcher is a sighthound crossed with something that is not a sighthound: often a herding dog or a terrier, sometimes a bull breed.",
+    "recognition": "No FCI standard and no AKC breed. Some working registries and coursing clubs have classes. The type is defined by the cross and the job.",
+    "summary": "The lurcher is the British hunting cross: sighthound speed, plus a coat, a brain, or a bite from another kind of dog. Longdogs are the other cross, sighthound with sighthound, and the names get swapped by people who have not had to feed either.",
+    "temperament": "As variable as the parents. The sighthound half contributes chase and often a quiet house. The other half contributes whatever it was chosen for: biddability, noise, coat, or grit.",
+    "size": "Whatever the cross produces. A Whippet-terrier lurcher and a Deerhound-collie lurcher do not share a height.",
+    "weight": "Not standardized.",
+    "coat": "Often broken or rough, which hides the outline in bracken. Smooth lurchers exist. The coat was frequently the point of the cross.",
+    "lifespan": "Follows the parents. A giant lurcher inherits giant-dog years. A small one may not.",
+    "use": "Hunting rabbits, hares, and other game, often quietly and often outside the legal sporting establishment. The folk name is the poacher's dog, which is social history.",
+    "culture": [{ "href": "/culture#britain", "label": "Poachers, keepers, and the dog in between" }],
+    "sections": [
+      {
+        "id": "what",
+        "heading": "What the word means",
+        "paragraphs": [
+          "In British and Irish usage a lurcher is a cross between a sighthound and a dog of another type. The classic recipes are Greyhound or Whippet with collie, Bedlington, or terrier. Hunters wanted speed plus a dog who would listen, or a coat that would not shine in the open, or the toughness to go into cover. A longdog is the cross of two sighthounds, Greyhound with Saluki, Deerhound with Greyhound, and so on. Calling every skinny cross a lurcher is how the words died in classified ads. This site keeps them apart.",
+          "There will never be a single standard, which is the feature. The moment a club freezes 'the lurcher' into one height and one coat, it has started a breed and left the type behind. Clubs that run lurchers judge the run, or they sort by height, and they still argue about parents."
+        ]
+      },
+      {
+        "id": "history",
+        "heading": "Poachers and everybody else",
+        "paragraphs": [
+          "The poacher's dog is the nickname that stuck, and it is not only romance. In eighteenth- and nineteenth-century Britain, game laws made a formal Greyhound a visible possession of people who were allowed to course. A rough-coated cross was a hunting dog that did not announce itself. Keepers knew the type anyway. The romance and the prosecutions are the same history.",
+          "Most lurchers now are pets who happen to be crosses, or hunting dogs in places where lamping and ferreting are ordinary rural work. Rescue kennels in Britain are full of them, because a dog bred to run and think is a bad fit for a backyard with a broken fence. Forever Hounds Trust, listed here, takes greyhounds, lurchers, and other sighthounds and is the verified general door for this type."
+        ]
+      }
+    ],
+    "facts": [
+      "Lurcher: sighthound × non-sighthound. Longdog: sighthound × sighthound. The difference is the definition.",
+      "There is no honest 'purebred lurcher.' A multi-generation line of lurchers is a breeding program, still not an FCI breed.",
+      "The broken coat is often deliberate camouflage and weather protection.",
+      "The poacher story is real social history and also a brand. Both can be true."
+    ],
+    "sources": [
+      { "title": "Forever Hounds Trust, greyhounds, lurchers, and other sighthounds", "url": "https://foreverhoundstrust.org/about-forever-hounds-trust/" },
+      { "title": "English Wikipedia, Sighthound (crossbreed table)", "url": "https://en.wikipedia.org/wiki/Sighthound" }
+    ]
+  },
+  {
+    "slug": "longdog",
+    "name": "Longdog",
+    "aka": ["Long dog"],
+    "status": "full",
+    "category": "mix",
+    "regions": ["British Isles", "Americas", "Australia"],
+    "originPlace": "Wherever sighthounds were crossed with each other",
+    "originNote": "A type, not a breed: the offspring of two sighthounds of different breeds. The name is British. The practice is wider.",
+    "recognition": "Not a breed in any major kennel club. Coursing and hunting people use the word precisely. Advertisers often do not.",
+    "summary": "A longdog is what you get when a Greyhound is bred to a Saluki, a Whippet to a Greyhound, a Deerhound to a Borzoi, or any other sighthound-to-sighthound cross. The aim is usually a particular distance, coat, or climate. The result is still a sighthound in behavior, which is why the page sits with the lurchers and not with random mixes.",
+    "temperament": "Sighthound on both sides: chase, a quiet house if you are lucky, and a body that wants to run. The details follow the parents.",
+    "size": "The size of the cross. A Whippet-Greyhound longdog and a Wolfhound-Greyhound longdog should not share a crate.",
+    "weight": "Not standardized.",
+    "coat": "Whatever the parents throw. A Saluki cross may feather. A Greyhound-Whippet cross usually stays smooth.",
+    "lifespan": "Follows the larger or shorter-lived parent. A Wolfhound cross should not be sold as a fifteen-year dog.",
+    "use": "Hunting and coursing where a purebred was not quite the tool: more stamina than a track Greyhound, more speed than a Deerhound, a coat for colder country, a lighter frame for heat.",
+    "sections": [
+      {
+        "id": "word",
+        "heading": "The word",
+        "paragraphs": [
+          "British hunters needed a word for a dog who was all sighthound and still not a breed. Longdog is that word. It is not a romantic synonym for lurcher. A collie in the pedigree makes a lurcher even if the dog looks like a Greyhound. Two sighthounds make a longdog even if the coat is rough because one parent was a Deerhound. The test is the pedigree, or an honest description of it, not the silhouette.",
+          "American Staghounds and Australian kangaroo dogs are specialized longdog traditions with their own pages. They are included there because communities used those names for a purpose and a place. A one-off Borzoi-Whippet cross is a longdog and does not need a new breed name."
+        ]
+      },
+      {
+        "id": "why",
+        "heading": "Why anyone bothers",
+        "paragraphs": [
+          "Purebred sighthounds were selected for different contracts. A track Greyhound is a short explosion. A Saluki was asked to stay with a gazelle. A Deerhound was asked to deal with an animal the size of a deer. Crossing them is how hunters edit the contract: a Greyhound-Saluki for more staying power, a Greyhound-Whippet for a handy rabbit dog who is still all gazehound, a Deerhound cross for rough ground and a bigger bite. The dogs are not 'impure' in a way that matters to the work. They are impure in a way that matters to a stud book.",
+          "Pet buyers meet longdogs in rescues when a litter was accidental or a hunting dog aged out. Forever Hounds Trust is the verified organization on this page because it takes sighthounds and lurchers in Britain and a longdog is, in practice, in that door. There is no Longdog Club of America rescue, and this site will not invent one. Judge the individual dog by the parents you can actually name."
+        ]
+      }
+    ],
+    "facts": [
+      "Two sighthound parents: longdog. One non-sighthound parent: lurcher.",
+      "Staghounds and kangaroo dogs are named traditions inside this idea. They are not every longdog.",
+      "The coat does not decide the word. The pedigree does.",
+      "Lifespan and health follow the parents. A giant cross is a giant."
+    ],
+    "sources": [
+      { "title": "Forever Hounds Trust", "url": "https://foreverhoundstrust.org/about-forever-hounds-trust/" },
+      { "title": "English Wikipedia, Sighthound (longdog in the crossbreed table)", "url": "https://en.wikipedia.org/wiki/Sighthound" }
+    ]
+  }
+]
