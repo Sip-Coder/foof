@@ -90,7 +90,7 @@
     ],
     "sources": [
       { "title": "FCI standard No. 188, Sloughi", "url": "https://www.fci.be/Nomenclature/Standards/188g10-en.pdf" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   },
   {
@@ -136,7 +136,7 @@
     ],
     "sources": [
       { "title": "FCI standard No. 307, Azawakh", "url": "https://www.fci.be/Nomenclature/Standards/307g10-en.pdf" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   },
   {
@@ -230,7 +230,7 @@
     ],
     "sources": [
       { "title": "Ibizan Hound Club of the United States, rescue", "url": "https://ihcus.org/rescue/" },
-      { "title": "FCI Group nomenclature (the Podenco Ibicenco is Group 5, standard No. 89)", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html", "note": "Group 10 is linked here as the sighthound contrast. The Ibizan is not in that group." },
+      { "title": "FCI Group 10 guidelines (the Podenco Ibicenco is Group 5, standard No. 89)", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf", "note": "Group 10 is linked here as the sighthound contrast. The Ibizan is not in that group." },
       { "title": "Galgos del Sol, which rehomes podencos as well as galgos", "url": "https://galgosdelsol.org/" }
     ]
   },
@@ -370,7 +370,7 @@
     ],
     "sources": [
       { "title": "FCI standard No. 240, Hungarian Greyhound", "url": "https://www.fci.be/Nomenclature/Standards/240g10-en.pdf" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   },
   {
@@ -416,7 +416,7 @@
     ],
     "sources": [
       { "title": "FCI standard No. 333, Polish Greyhound", "url": "https://www.fci.be/Nomenclature/Standards/333g10-en.pdf" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   },
   {
@@ -463,7 +463,7 @@
     ],
     "sources": [
       { "title": "FCI standard No. 372, Kazakh Tazy", "url": "https://www.fci.be/Nomenclature/Standards/372g10-en.pdf" },
-      { "title": "FCI nomenclature entry, provisional status", "url": "https://www.fci.be/en/nomenclature/KAZAKH-TAZY-372.html" }
+      { "title": "FCI Kazakh Tazy standard and provisional status", "url": "https://www.fci.be/Nomenclature/Standards/372g10-en.pdf" }
     ]
   },
   {
@@ -557,7 +557,7 @@
     ],
     "sources": [
       { "title": "Basenji Rescue and Transport", "url": "https://www.basenjirescue.org/" },
-      { "title": "FCI Group 10 page, for the contrast in classification", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" },
+      { "title": "FCI Group 10 guidelines, for the contrast in classification", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" },
       { "title": "English Wikipedia, Basenji (overview of the Congo origin and the barkless reputation)", "url": "https://en.wikipedia.org/wiki/Basenji" }
     ]
   },

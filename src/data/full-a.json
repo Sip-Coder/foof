@@ -65,7 +65,7 @@
     ],
     "sources": [
       { "title": "FCI standard No. 158, Greyhound", "url": "https://www.fci.be/Nomenclature/Standards/158g10-en.pdf" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" },
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" },
       { "title": "American Kennel Club, Greyhound", "url": "https://www.akc.org/dog-breeds/greyhound/" },
       { "title": "Zaldívar-López et al., Clinical pathology of Greyhounds and other sighthounds, Veterinary Clinical Pathology, 2011", "url": "https://doi.org/10.1111/j.1939-165X.2011.00360.x" },
       { "title": "Greyhounds As Pets NSW, The Greyhound Scream of Death", "url": "https://www.gapnsw.com.au/news/2022-05-15/the-greyhound-scream-of-death-gsod" },
@@ -125,7 +125,7 @@
     "sources": [
       { "title": "FCI standard No. 162, Whippet", "url": "https://www.fci.be/Nomenclature/Standards/162g10-en.pdf" },
       { "title": "American Whippet Club, finding a Whippet", "url": "https://www.americanwhippetclub.org/about-whippets/how-to-find-a-whippet/" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   },
   {
@@ -203,7 +203,7 @@
     "use": "Coursing gazelle, hare, and fox, frequently with a hawk. Today also lure coursing and companionship.",
     "culture": [
       { "href": "/culture#near-east", "label": "Desert hounds and the tent" },
-      { "href": "/culture#persia", "label": "Falconry and the tazi" }
+      { "href": "/culture#near-east", "label": "Falconry and the tazi" }
     ],
     "sections": [
       {
@@ -247,8 +247,8 @@
     ],
     "sources": [
       { "title": "FCI standard No. 269, Saluki", "url": "https://www.fci.be/Nomenclature/Standards/269g10-en.pdf" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" },
-      { "title": "FCI Kazakh Tazy, provisional recognition", "url": "https://www.fci.be/en/nomenclature/KAZAKH-TAZY-372.html" },
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" },
+      { "title": "FCI Kazakh Tazy standard and provisional recognition", "url": "https://www.fci.be/Nomenclature/Standards/372g10-en.pdf" },
       { "title": "Saluki Welfare (UK), rehoming", "url": "https://salukiwelfare.org.uk/re-homing/" },
       { "title": "STOLA, US Saluki rescue", "url": "https://www.stola.org/" }
     ]
@@ -306,7 +306,7 @@
     "sources": [
       { "title": "FCI standard No. 228, Afghan Hound", "url": "https://www.fci.be/Nomenclature/Standards/228g10-en.pdf" },
       { "title": "Afghan Hound Club of America National Rescue", "url": "https://www.afghanhound.net/" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   },
   {
@@ -363,7 +363,7 @@
     "sources": [
       { "title": "FCI standard No. 193, Borzoi", "url": "https://www.fci.be/Nomenclature/Standards/193g10-en.pdf" },
       { "title": "National Borzoi Rescue Foundation", "url": "https://www.rescueborzoi.org/" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   },
   {
@@ -420,7 +420,7 @@
     "sources": [
       { "title": "FCI standard No. 160, Irish Wolfhound", "url": "https://www.fci.be/Nomenclature/Standards/160g10-en.pdf" },
       { "title": "Irish Wolfhound Club of America, rescue", "url": "https://iwclubofamerica.org/rescue" },
-      { "title": "FCI Group 10 nomenclature", "url": "https://www.fci.be/en/nomenclature/10-Sighthounds.html" }
+      { "title": "FCI Group 10 guidelines", "url": "https://www.fci.be/medias/EXP-JUG-DIR-SOL-RAM-TAB-G10-17257.pdf" }
     ]
   }
 ]
