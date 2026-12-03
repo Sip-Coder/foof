@@ -1,6 +1,6 @@
 # Foof
 
-Foof is an English-language encyclopedia of sighthounds for [foof.com](https://foof.com). It covers FCI Group 10, the provisional Kazakh Tazy, primitive hunters that are conventionally discussed with sighthounds, regional landraces, historical types, and sighthound crosses. Long-form articles are written where the record is solid. Other breeds have a structured short entry and are labeled as such on the page.
+Foof is an English-language encyclopedia of sighthounds, published at [sip-coder.github.io/foof](https://sip-coder.github.io/foof/). It covers FCI Group 10, the provisional Kazakh Tazy, primitive hunters that are conventionally discussed with sighthounds, regional landraces, historical types, and sighthound crosses. Long-form articles are written where the record is solid. Other breeds have a structured short entry and are labeled as such on the page.
 
 ## Run
 
@@ -12,10 +12,13 @@ npm run dev
 The dev server listens on `0.0.0.0:4321`.
 
 ```bash
-npm run build    # static site in dist/
-npm run preview  # serve dist/
+npm run build       # static site in dist/ (defaults to the /foof project site)
+npm run preview     # serve dist/
 npm run check:images
+BASE=/foof npm run check:base
 ```
+
+`SITE` and `BASE` configure the build. Defaults are `https://sip-coder.github.io` and `/foof`, which is what GitHub Pages serves. Local preview is then `http://127.0.0.1:4321/foof/`.
 
 ## What’s in the site
 
@@ -37,18 +40,11 @@ The Greyhound page explains the greyhound scream of death and includes a player 
 
 ## Deploy
 
-GitHub Pages fits a static Astro site and a custom domain.
+The live site is the GitHub Pages project URL: `https://sip-coder.github.io/foof/`.
 
-1. On GitHub, set the repository’s Pages source to GitHub Actions.
-2. Merge to `main`. `.github/workflows/pages.yml` builds `dist/` and deploys it.
-3. `public/CNAME` contains `foof.com` and is copied into the site root.
+The Pages workflow sets `SITE=https://sip-coder.github.io` and `BASE=/foof`, builds `dist/`, and deploys it. There is no `CNAME` file. Internal links, photographs, and the favicon are prefixed with that base.
 
-DNS at the registrar, once the Pages site exists:
-
-- Apex `foof.com`: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-- `www.foof.com`: CNAME to `<user>.github.io` (or the Pages hostname GitHub shows for the repository)
-
-GitHub’s custom-domain screen will request HTTPS after DNS resolves. The workflow does not run on pull requests, only on pushes to `main`.
+A custom domain is optional and not set up. If one is added later, point DNS at GitHub Pages, set the domain in the repository Pages settings, set `SITE` to `https://that-domain` and `BASE` to `/`, and add `public/CNAME` containing only that hostname. Do not add a CNAME before DNS resolves, or Pages will send visitors to a name that does not answer.
 
 ## Article status
 

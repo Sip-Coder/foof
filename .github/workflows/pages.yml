@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ASTRO_TELEMETRY_DISABLED: 1
+      SITE: https://sip-coder.github.io
+      BASE: /foof
     steps:
       - name: Checkout
         uses: actions/checkout@v4

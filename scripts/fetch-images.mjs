@@ -1,7 +1,7 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
-const UA = 'FoofEncyclopedia/0.1 (educational static site; https://foof.com)';
+const UA = 'FoofEncyclopedia/0.1 (educational static site; https://sip-coder.github.io/foof/)';
 const titles = {
   greyhound: ['Greyhound'],
   whippet: ['Whippet'],

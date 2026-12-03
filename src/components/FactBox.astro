@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/paths';
 import type { Breed } from '../lib/types';
 interface Props { breed: Breed }
 const { breed } = Astro.props;
@@ -28,7 +29,7 @@ const rows = [
       <h2>In culture</h2>
       <ul>
         {breed.culture.map((link) => (
-          <li><a href={link.href}>{link.label}</a></li>
+          <li><a href={withBase(link.href)}>{link.label}</a></li>
         ))}
       </ul>
     </div>

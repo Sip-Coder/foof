@@ -1,4 +1,5 @@
 ---
+import { withBase } from '../lib/paths';
 import Base from '../layouts/Base.astro';
 ---
 <Base
@@ -67,7 +68,7 @@ import Base from '../layouts/Base.astro';
             The type is old and it is not one family that conquered the world. A 2023 paper in <em>Molecular Biology and Evolution</em> by Li and colleagues argues that sighthounds have multiple origins and were mixed with each other later. That matches the map better than a story in which every prick-eared dog walked out of one Egyptian tomb.
           </p>
           <p>
-            The pieces, briefly: a sighthound-shaped dog at Tell Brak in Syria around 4,000 years ago; the Tesem in Egyptian art; Arrian, in the second century, describing the Celtic vertragus that coursed hares; medieval Europe treating the greyhound as a dog of status; Arab and Persian hunters running salukis with falcons; Russian hunts slipping borzoi from horseback at wolves; Highland deerhounds on red deer; Sahelian azawakh guarding a camp and coursing gazelle; Indian landraces on blackbuck; a Victorian Whippet racing for a rag in a mill town. The <a href="/culture">culture chapter</a> takes the ones with a text you can point at.
+            The pieces, briefly: a sighthound-shaped dog at Tell Brak in Syria around 4,000 years ago; the Tesem in Egyptian art; Arrian, in the second century, describing the Celtic vertragus that coursed hares; medieval Europe treating the greyhound as a dog of status; Arab and Persian hunters running salukis with falcons; Russian hunts slipping borzoi from horseback at wolves; Highland deerhounds on red deer; Sahelian azawakh guarding a camp and coursing gazelle; Indian landraces on blackbuck; a Victorian Whippet racing for a rag in a mill town. The <a href={withBase("/culture")}>culture chapter</a> takes the ones with a text you can point at.
           </p>
         </section>
         <section id="sport">
@@ -76,7 +77,7 @@ import Base from '../layouts/Base.astro';
             Open-field coursing is the old sport: a live hare, a pair of dogs, a judge scoring how they run. It survives only where the law still allows it, and in some places the law and the welfare argument have ended it. Lure coursing replaced the animal with a set of plastic bags on a string, pulled through pulleys in a field. The American Sighthound Field Association has run that sport in the United States since the 1970s, and the AKC runs its own version. The dogs still hunt a moving object with their eyes. Nothing dies, and the turn into the pulley is its own skill.
           </p>
           <p>
-            Oval-track racing is a third thing. A mechanical lure, associated with Owen Patrick Smith's early twentieth-century experiments, made betting possible. Racing Greyhounds became a population. When tracks close, the dogs become the adoption story on the <a href="/breeds/greyhound">Greyhound page</a>. Spain's galgo hunting season produced a different rescue story, told on the <a href="/breeds/galgo-espanol">Galgo Español page</a> with the charities that do the work. This site describes those sports. It does not explain how to course a live animal.
+            Oval-track racing is a third thing. A mechanical lure, associated with Owen Patrick Smith's early twentieth-century experiments, made betting possible. Racing Greyhounds became a population. When tracks close, the dogs become the adoption story on the <a href={withBase("/breeds/greyhound")}>Greyhound page</a>. Spain's galgo hunting season produced a different rescue story, told on the <a href={withBase("/breeds/galgo-espanol")}>Galgo Español page</a> with the charities that do the work. This site describes those sports. It does not explain how to course a live animal.
           </p>
         </section>
         <section id="lists">

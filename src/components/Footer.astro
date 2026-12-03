@@ -1,15 +1,18 @@
+---
+import { withBase } from '../lib/paths';
+---
 <footer class="site-footer">
   <div class="wrap">
     <nav aria-label="Footer">
-      <a href="/breeds">Breed index</a>
-      <a href="/about">About sighthounds</a>
-      <a href="/culture">Culture</a>
-      <a href="/mixes">Lurchers and mixes</a>
-      <a href="/rescues">Rescue directory</a>
+      <a href={withBase("/breeds")}>Breed index</a>
+      <a href={withBase("/about")}>About sighthounds</a>
+      <a href={withBase("/culture")}>Culture</a>
+      <a href={withBase("/mixes")}>Lurchers and mixes</a>
+      <a href={withBase("/rescues")}>Rescue directory</a>
     </nav>
     <p>
       Foof is an English-language encyclopedia of sighthounds, primitive hounds often grouped with them, and the crosses made from them. Photographs are stored in this site and credited with their Wikimedia Commons license. Rescue links were checked against each organization's own site on 3 December 2026.
     </p>
-    <p>foof.com · field tape 01</p>
+    <p><a href={withBase("/")}>sip-coder.github.io/foof</a> · field tape 01</p>
   </div>
 </footer>
