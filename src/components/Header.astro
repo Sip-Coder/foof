@@ -20,11 +20,14 @@ function current(href: string) {
       <span class="wordmark">FOOF</span>
       <small>Sighthound field notes</small>
     </a>
-    <nav class="nav" aria-label="Primary">
-      {links.map(([href, label]) => (
-        <a href={withBase(href)} aria-current={current(href) ? 'page' : undefined}>{label}</a>
-      ))}
-    </nav>
-    <span class="tape" aria-hidden="true"><span class="rec"></span> REC · TAPE 01</span>
+    <details class="nav-shell">
+      <summary class="nav-toggle">Browse the tape</summary>
+      <nav class="nav" aria-label="Primary">
+        {links.map(([href, label]) => (
+          <a href={withBase(href)} aria-current={current(href) ? 'page' : undefined}>{label}</a>
+        ))}
+      </nav>
+    </details>
+    <span class="tape" aria-hidden="true"><span class="rec"></span> REC · SP 00:12:34</span>
   </div>
 </header>
