@@ -5,7 +5,8 @@ import Figure from '../../components/Figure.astro';
 import FactBox from '../../components/FactBox.astro';
 import Gsod from '../../components/Gsod.astro';
 import RescueGroups from '../../components/RescueGroups.astro';
-import { breeds, images, labelFor, relatedBreedsFor } from '../../lib/content';
+import PhotoGallery from '../../components/PhotoGallery.astro';
+import { breeds, galleries, images, labelFor, relatedBreedsFor } from '../../lib/content';
 import { captions } from '../../data/captions';
 
 export function getStaticPaths() {
@@ -16,8 +17,11 @@ const { slug } = Astro.params;
 const breed = breeds.find((item) => item.slug === slug);
 if (!breed) throw new Error(`Missing breed ${slug}`);
 const image = images[breed.slug];
+const gallery = galleries[breed.slug] || [];
 const caption = captions[breed.slug];
-const alt = image?.description || `${breed.name}, a sighthound`;
+const alt = image?.kind === 'illustration'
+  ? `Illustration of the ${breed.name}`
+  : `${breed.name}: ${image?.description || 'sighthound in profile'}`;
 const related = relatedBreedsFor(breed);
 ---
 <Base title={breed.name} description={breed.summary}>
@@ -48,6 +52,7 @@ const related = relatedBreedsFor(breed);
               <li><a href={`#${section.id}`}>{section.heading}</a></li>
             ))}
             <li><a href="#facts">Details that surprise people</a></li>
+            {gallery.length > 0 && <li><a href="#photo-gallery">Photo gallery</a></li>}
             <li><a href="#related">Related breeds</a></li>
             {breed.gsod && <li><a href="#scream">The scream of death</a></li>}
             <li><a href="#rescues">Rescues</a></li>
@@ -66,6 +71,7 @@ const related = relatedBreedsFor(breed);
             {breed.facts.map((fact) => <li>{fact}</li>)}
           </ul>
         </section>
+        <PhotoGallery images={gallery} name={breed.name} />
         <section id="related">
           <h2>Related breeds</h2>
           <p>These entries share this breed's region, classification, or both.</p>

@@ -8,14 +8,16 @@ interface Props {
 }
 const { image, alt, caption } = Astro.props;
 const note = caption || image.description || `Photograph of ${alt}.`;
+const isIllustration = image.kind === 'illustration';
 ---
 <figure class="figure">
-  <img src={withBase(image.src)} alt={alt} width="1200" height="800" />
+  <img src={withBase(image.src)} alt={alt} width={image.width} height={image.height} decoding="async" />
   <figcaption>
-    {note}
+    {isIllustration && <strong>Illustration, not a photograph.</strong>} {note}
     <span class="credit">
-      Photo: {image.author}. License: <a href={image.licenseUrl || image.sourceUrl}>{image.license}</a>.
-      File: <a href={image.sourceUrl}>{image.file}</a> on Wikimedia Commons.
+      {isIllustration ? 'Credit' : 'Photo'}: {image.author}. License:{' '}
+      {image.licenseUrl ? <a href={image.licenseUrl}>{image.license}</a> : image.license}.
+      {image.sourceUrl && <> File: <a href={image.sourceUrl}>{image.file}</a> on Wikimedia Commons.</>}
     </span>
   </figcaption>
 </figure>

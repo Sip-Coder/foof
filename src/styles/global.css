@@ -306,6 +306,40 @@ a.panel p { color: var(--ink-soft); margin: 0; }
   border: 1px solid var(--line);
   border-radius: 6px;
 }
+.credit { display: block; margin-top: 0.3rem; }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.gallery-grid figure { margin: 0; min-width: 0; }
+.gallery-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ebe4d8;
+}
+.gallery-grid figcaption { margin-top: 0.45rem; }
+.credits-grid { display: grid; gap: 0.8rem; margin-top: 1.5rem; }
+.credit-card {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.75rem;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.credit-card img {
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.credit-card h2 { margin: 0 0 0.35rem; font-size: 1.2rem; }
+.credit-card p { margin: 0 0 0.35rem; }
 .fact-box { position: sticky; top: 5.2rem; }
 .fact-box h2 { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 0; color: var(--muted); }
 .fact-box dl { margin: 0; }
@@ -358,6 +392,10 @@ a.panel p { color: var(--ink-soft); margin: 0; }
   .hero .wrap, .layout, .grid-3, .card-grid { grid-template-columns: 1fr; }
   .fact-box { position: static; }
   .hero h1 { max-width: none; }
+}
+@media (max-width: 600px) {
+  .gallery-grid, .credit-card { grid-template-columns: 1fr; }
+  .credit-card img { width: 100%; height: auto; max-height: 280px; }
 }
 @media (min-width: 601px) and (max-width: 900px) {
   .card-grid, .grid-3 { grid-template-columns: 1fr 1fr; }

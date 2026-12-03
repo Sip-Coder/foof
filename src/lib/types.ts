@@ -38,12 +38,16 @@ export type Breed = {
 
 export type ImageCredit = {
   src: string;
+  kind?: 'photograph' | 'illustration' | 'artwork';
   author: string;
   license: string;
   licenseUrl: string;
   sourceUrl: string;
   file: string;
   description: string;
+  width: number;
+  height: number;
+  bytes?: number;
 };
 
 export type Rescue = {

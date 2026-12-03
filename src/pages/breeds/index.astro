@@ -46,7 +46,14 @@ const categories = Object.entries(categoryLabel);
           >
             <a href={withBase(`/breeds/${breed.slug}`)}>
               {image ? (
-                <img src={withBase(image.src)} alt="" />
+                <img
+                  src={withBase(image.src)}
+                  alt={`${breed.name}${image.kind === 'illustration' ? ' illustration' : ''}`}
+                  width={image.width}
+                  height={image.height}
+                  loading="lazy"
+                  decoding="async"
+                />
               ) : (
                 <div class="ph">No verified photo</div>
               )}

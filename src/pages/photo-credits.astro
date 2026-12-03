@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import { breeds, galleries, images } from '../lib/content';
+import { withBase } from '../lib/paths';
+
+const leads = breeds.map((breed) => ({
+  label: breed.name,
+  href: `/breeds/${breed.slug}`,
+  image: images[breed.slug],
+}));
+const extras = Object.entries(galleries).flatMap(([key, items]) =>
+  items.map((image, index) => ({
+    label: key === 'culture'
+      ? `Culture artwork ${index + 1}`
+      : key === 'mixes'
+        ? `Mixes photo ${index + 1}`
+        : `${breeds.find((breed) => breed.slug === key)?.name || key} gallery ${index + 1}`,
+    href: key === 'culture' ? '/culture' : key === 'mixes' ? '/mixes' : `/breeds/${key}`,
+    image,
+  })),
+);
+const credits = [...leads, ...extras];
+---
+<Base
+  title="Photo credits"
+  description="Credits, source pages, and licenses for every photograph, artwork, and illustration used by Foof."
+>
+  <article class="wrap">
+    <p class="kicker">Attribution ledger</p>
+    <h1>Photo credits</h1>
+    <p class="lede">
+      Every image used by Foof is listed here. Commons links point to the exact file page and license links point to the reuse terms. Generated editorial illustrations are identified explicitly and have no Commons source.
+    </p>
+    <p>{credits.length} images: {leads.length} lead images and {extras.length} gallery images.</p>
+    <div class="credits-grid">
+      {credits.map(({ label, href, image }) => (
+        <article class="credit-card">
+          <a href={withBase(href)}>
+            <img
+              src={withBase(image.src)}
+              alt=""
+              width={image.width}
+              height={image.height}
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+          <div>
+            <h2><a href={withBase(href)}>{label}</a></h2>
+            <p>
+              {image.kind === 'illustration'
+                ? <strong>Illustration, not a photograph.</strong>
+                : image.kind === 'artwork' ? 'Artwork.' : 'Photograph.'}{' '}
+              {image.description}
+            </p>
+            <p class="credit">
+              {image.author}.{' '}
+              {image.licenseUrl ? <a href={image.licenseUrl}>{image.license}</a> : image.license}.
+              {image.sourceUrl && <> <a href={image.sourceUrl}>Wikimedia Commons source</a>.</>}
+            </p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </article>
+</Base>

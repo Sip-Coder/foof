@@ -4,6 +4,7 @@ import fullA from '../data/full-a.json';
 import fullB from '../data/full-b.json';
 import briefs from '../data/briefs.json';
 import imagesJson from '../data/images.json';
+import galleryJson from '../data/gallery.json';
 import rescuesJson from '../data/rescues.json';
 
 export const breeds = [...(fullA as Breed[]), ...(fullB as Breed[]), ...(briefs as Breed[])].sort((a, b) =>
@@ -11,6 +12,7 @@ export const breeds = [...(fullA as Breed[]), ...(fullB as Breed[]), ...(briefs 
 );
 
 export const images = imagesJson as Record<string, ImageCredit>;
+export const galleries = galleryJson as Record<string, ImageCredit[]>;
 export const rescues = rescuesJson as Rescue[];
 
 export function getBreed(slug: string) {

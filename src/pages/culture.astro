@@ -1,6 +1,8 @@
 ---
 import { withBase } from '../lib/paths';
 import Base from '../layouts/Base.astro';
+import PhotoGallery from '../components/PhotoGallery.astro';
+import { galleries } from '../lib/content';
 ---
 <Base
   title="Sighthounds in culture"
@@ -12,6 +14,12 @@ import Base from '../layouts/Base.astro';
     <p class="lede">
       The dogs are older than the kennel clubs, and the stories are older than the dogs we can prove. This chapter stays with the texts and pictures that exist, and it says when a modern breed has been written back into them.
     </p>
+    <PhotoGallery
+      images={galleries.culture || []}
+      name="Sighthounds in art"
+      id="art-gallery"
+      heading="Hounds in art"
+    />
     <div class="layout">
       <div class="prose">
         <nav class="toc" aria-label="On this page">

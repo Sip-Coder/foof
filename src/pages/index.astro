@@ -28,7 +28,13 @@ const fullCount = breeds.filter((breed) => breed.status === 'full').length;
       </div>
       {hero && (
         <figure class="viewfinder">
-          <img src={withBase(hero.src)} alt="Grace, a female Greyhound, standing in profile on grass." />
+          <img
+            src={withBase(hero.src)}
+            alt="Grace, a female Greyhound, standing in profile on grass."
+            width={hero.width}
+            height={hero.height}
+            decoding="async"
+          />
           <div class="scanlines" aria-hidden="true"></div>
           <figcaption>
             Greyhound. {hero.author}. <a href={hero.licenseUrl}>{hero.license}</a>. <a href={hero.sourceUrl}>Source</a>.
@@ -73,7 +79,16 @@ const fullCount = breeds.filter((breed) => breed.status === 'full').length;
         return (
           <article class="card">
             <a href={withBase(`/breeds/${breed.slug}`)}>
-              {image ? <img src={withBase(image.src)} alt="" /> : <div class="ph">No verified photo</div>}
+              {image ? (
+                <img
+                  src={withBase(image.src)}
+                  alt={breed.name}
+                  width={image.width}
+                  height={image.height}
+                  loading="lazy"
+                  decoding="async"
+                />
+              ) : <div class="ph">No verified photo</div>}
               <div class="card-body">
                 <h3>{breed.name}</h3>
                 <p>{breed.originPlace}</p>
